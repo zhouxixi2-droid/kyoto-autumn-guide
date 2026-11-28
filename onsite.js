@@ -530,7 +530,7 @@ const ONSITE_GUIDES = {
   },
   "tofukuji": {
     "name": "东福寺",
-    "date": "11/29 · 午后",
+    "date": "12/04 · 上午",
     "duration": "两区约150–165分钟（含排队余量）",
     "entry": "普通日间通天桥拝观受付",
     "exit": "依秋季单向出口；方丈须另到其受付",
@@ -572,7 +572,7 @@ const ONSITE_GUIDES = {
       }
     ],
     "short": "约75–90分钟：只走通天桥、开山堂及当日开放顺路，省略另收费的方丈。",
-    "note": "11/29周日目标13:30到受付，先通天桥、再方丈；16:00停止受付、16:30闭门。若14:00后才到，优先通天桥；方丈按剩余时间决定。秋季导流、摄影限制及具体开放范围以现场为准。12/4只作未完成时的备用日。",
+    "note": "11/29改奈良，东福寺移回12/4上午，目标09:00到寺。通天桥、方丈分别购票，按现场导流；叶量临近复核。",
     "sources": [
       {
         "label": "东福寺官方境内图",
@@ -636,15 +636,168 @@ const ONSITE_GUIDES = {
     ],
     "map": "nanzenji",
     "mapkey": null
+  },
+  "isuien": {
+    "name": "依水园",
+    "date": "11/29 · 午后",
+    "duration": "55–65分钟",
+    "entry": "庭园入口及受付",
+    "exit": "回到原入口",
+    "map": "isuien",
+    "mapkey": null,
+    "sources": [
+      {
+        "label": "园方庭园介绍与境内图",
+        "url": "https://isuien.or.jp/garden"
+      },
+      {
+        "label": "园方开放与票价",
+        "url": "https://isuien.or.jp/access"
+      }
+    ],
+    "steps": [
+      {
+        "name": "入口 → 前园",
+        "time": "15分钟",
+        "walk": "入园后先看右手的前园，在三秀亭外侧开放观赏处停留。",
+        "look": "池、石组与庭边树色。",
+        "photo": "站池岸拍层次，不走上苔地。"
+      },
+      {
+        "name": "前园 → 后园入口",
+        "time": "10分钟",
+        "walk": "循挺秀轩、清秀庵附近连接小径走入后园，依现场箭头。",
+        "look": "由小庭到开阔池景的变化。",
+        "photo": "不堵住狭窄石径。"
+      },
+      {
+        "name": "后园池畔回游",
+        "time": "25–30分钟",
+        "walk": "沿开放池畔找氷心亭、水车小屋和柳生堂等地标；走一圈或在封闭处折返。",
+        "look": "红叶、池面和远山借景；不默认茶室可入内。",
+        "photo": "选允许停留的池岸，踏石湿滑时绕开。"
+      },
+      {
+        "name": "回入口 → 下一站",
+        "time": "5–10分钟",
+        "walk": "按园内指示回受付出口；美术馆若想细看需另加时间。",
+        "look": "回看前后两园不同风格。",
+        "photo": "出园后再开大仏池导航。"
+      }
+    ],
+    "short": "约35–40分钟：前园10分钟＋后园池畔20分钟＋进出；美术馆不展开。",
+    "note": "官方境内图为透视地标图，不是等比例导航。13:20左右入园；16:00停止入园、16:30闭园。按实际开放路段回游。",
+    "checked": "11/28"
+  },
+  "narapark": {
+    "name": "大仏池与南大门",
+    "date": "11/29 · 午后",
+    "duration": "约75–90分钟，含与依水园衔接",
+    "entry": "依水园出口，接东大寺西侧外围公共道路",
+    "exit": "南大门南侧参道",
+    "map": null,
+    "mapkey": "nara-pond",
+    "sources": [
+      {
+        "label": "奈良市观光协会赏叶点",
+        "url": "https://narashikanko.or.jp/feature/nara-autumnfoliage"
+      },
+      {
+        "label": "当期红叶报告",
+        "url": "https://narashikanko.or.jp/feature/naraautumnleaves"
+      }
+    ],
+    "steps": [
+      {
+        "name": "依水园 → 大仏池",
+        "time": "15–20分钟",
+        "walk": "沿大佛殿西侧外围公共道路往北，按大仏池定位走；不穿付费大佛殿入口。",
+        "look": "先找到池，不要只在南大门附近停下。",
+        "photo": "沿途以通行为主。"
+      },
+      {
+        "name": "大仏池开放池岸",
+        "time": "20–25分钟",
+        "walk": "在开放池岸沿路慢走，挑能望见大佛殿的方向；围栏或关闭区不进入。",
+        "look": "银杏、枫树、水面与大佛殿借景。",
+        "photo": "池边先拍横幅，风大时换树叶和建筑构图。"
+      },
+      {
+        "name": "池畔 → 南大门",
+        "time": "15–20分钟",
+        "walk": "沿大佛殿西侧外围公共道路向南返回，再接南大门参道，不穿堂内收费区。",
+        "look": "古寺外观与参道的空间变化。",
+        "photo": "路口按现场指示和导航确认。"
+      },
+      {
+        "name": "南大门参道看鹿",
+        "time": "15–20分钟",
+        "walk": "在宽阔公共区域停留，给鹿留退路，再向博物馆、浅茅原方向离开。",
+        "look": "鹿与秋色同框；鹿的位置不保证。",
+        "photo": "不追赶、不包围；喂食仅用鹿仙贝。"
+      }
+    ],
+    "short": "约45–55分钟：依水园出来后选大仏池或南大门其一，再按体力返站。",
+    "note": "地图虚线只连接地标，不代表可直穿建筑、院墙或池面。若入内参观大佛殿，另加时间并省略浮见堂。",
+    "checked": "11/28"
+  },
+  "ukimido": {
+    "name": "浮见堂与鹭池",
+    "date": "11/29 · 午后",
+    "duration": "25–35分钟，前站步行另约20–25分钟",
+    "entry": "浅茅原园地通往鹭池的公共步道",
+    "exit": "池西侧，往近铁奈良方向",
+    "map": null,
+    "mapkey": "nara-ukimido",
+    "sources": [
+      {
+        "label": "奈良市观光协会浮见堂赏叶介绍",
+        "url": "https://narashikanko.or.jp/feature/nara-autumnfoliage"
+      }
+    ],
+    "steps": [
+      {
+        "name": "浅茅原 → 鹭池池岸",
+        "time": "5分钟",
+        "walk": "从博物馆南侧周边公共道路穿过浅茅原，沿指示走向鹭池。",
+        "look": "先认清水中亭和连桥。",
+        "photo": "先在岸上找完整亭身的构图。"
+      },
+      {
+        "name": "池岸看倒影",
+        "time": "10–15分钟",
+        "walk": "沿开放池岸慢走；先拍亭子、树色与池水，再决定是否上桥。",
+        "look": "倒影、岸边红叶；有风时倒影会碎。",
+        "photo": "不为取景走入岸边封闭地带。"
+      },
+      {
+        "name": "桥头 → 浮见堂",
+        "time": "5–10分钟",
+        "walk": "从开放桥头走近亭子，桥面人多就稍等，依当日开放范围通行。",
+        "look": "亭中向外看池景，回看岸边树色。",
+        "photo": "不长期占桥中央。"
+      },
+      {
+        "name": "池西侧 → 返回车站",
+        "time": "5分钟离场，回站约20–30分钟",
+        "walk": "从池西侧接公共道路，按近铁奈良站导航返回；天色暗后不加园内支线。",
+        "look": "保留余裕回大阪。",
+        "photo": "脚累可在正规乘车点打车。"
+      }
+    ],
+    "short": "约15–20分钟：只在开放池岸拍亭与倒影，省略上桥。",
+    "note": "本次不延伸春日大社、若草山。晚到优先保留依水园、大仏池，本处可省。地图是地标示意，步行请沿实际道路。",
+    "checked": "11/28"
   }
 };
 
-const ONSITE_DAYS={1:['tofukuji'],2:['shinnyodo','tenjuan','kiyomizu'],3:['eikando','philosopher'],4:['jojakkoji','houkyoin'],5:['rurikoin','rengeji','enkoji']};
-let onsiteSelected='shinnyodo';
+const ONSITE_DAYS={1:['isuien','narapark','ukimido'],2:['shinnyodo','tenjuan','kiyomizu'],3:['eikando','philosopher'],4:['jojakkoji','houkyoin'],5:['rurikoin','rengeji','enkoji'],6:['tofukuji']};
+let onsiteSelected='isuien';
 function onsiteSequence(g){return `<div class="onsite-sequence" aria-label="建议游览顺序">${g.steps.map((s,i)=>`<span><b>${i+1}</b>${esc(s.name)}</span>`).join('')}</div><p class="onsite-caption">编号是本页建议顺序；境内图用于对照地标。无底图时仅示意先后，不代表比例或方位。</p>`}
-function renderOnsiteGuide(id,expanded=true){const g=ONSITE_GUIDES[id];if(!g)return '';return `<details class="onsite-guide" ${expanded?'open':''}><summary><span><small>${esc(g.date)}</small><strong>${esc(g.name)} · 景内怎么走</strong></span><span class="onsite-duration">${esc(g.duration)}<i>展开 / 收起</i></span></summary><div class="onsite-body"><div class="onsite-entry"><p><b>进入</b>${esc(g.entry)}</p><p><b>离开</b>${esc(g.exit)}</p></div><div class="onsite-layout"><div class="onsite-map-col">${g.map?`<button class="onsite-map-preview" data-onsitemap="${id}" aria-label="放大${esc(g.name)}官方境内图"><img src="assets/onsite/${g.map}.webp" alt="${esc(g.name)}境内图（官方来源，真如堂附中文标注），可放大；与下方步骤对照" loading="lazy"><span>境内图 · 点击放大 ⤢</span></button><p class="onsite-caption">${id==='philosopher'?'保胜会全段案内图；本次只走南端。':'境内图用于认地标；真如堂为官方底图加中文标注。图中地标号与下方步骤号不同。'}</p>`:`<div class="onsite-schematic"><small>游览顺序示意 · 非方位地图</small>${g.steps.map((s,i)=>`<div><b>${i+1}</b><span>${esc(s.name)}</span></div>`).join('')}</div>`}${g.map?onsiteSequence(g):''}<div class="onsite-short"><b>想轻松一点</b><p>${esc(g.short)}</p></div></div><ol class="onsite-steps">${g.steps.map((s,i)=>`<li><div class="onsite-step-head"><b>${i+1}</b><h4>${esc(s.name)}</h4><span>${esc(s.time)}</span></div><p><strong>怎么走</strong>${esc(s.walk)}</p><p><strong>看什么</strong>${esc(s.look)}</p><p class="onsite-photo"><strong>停留 / 拍摄</strong>${esc(s.photo)}</p></li>`).join('')}</ol></div><div class="onsite-note">${esc(g.note)}</div><div class="onsite-sources"><span>依据 · 11/27核对</span>${g.sources.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)} ↗</a>`).join('')}</div></div></details>`}
+function renderOnsiteGuide(id,expanded=true){const g=ONSITE_GUIDES[id];if(!g)return '';return `<details class="onsite-guide" ${expanded?'open':''}><summary><span><small>${esc(g.date)}</small><strong>${esc(g.name)} · 景内怎么走</strong></span><span class="onsite-duration">${esc(g.duration)}<i>展开 / 收起</i></span></summary><div class="onsite-body"><div class="onsite-entry"><p><b>进入</b>${esc(g.entry)}</p><p><b>离开</b>${esc(g.exit)}</p></div><div class="onsite-layout"><div class="onsite-map-col">${g.map?`<button class="onsite-map-preview" data-onsitemap="${id}" aria-label="放大${esc(g.name)}官方境内图"><img src="assets/onsite/${g.map}.webp" alt="${esc(g.name)}境内图（官方来源），可放大；与下方步骤对照" loading="lazy"><span>境内图 · 点击放大 ⤢</span></button><p class="onsite-caption">${id==='philosopher'?'保胜会全段案内图；本次只走南端。':'境内图用于认地标；以名称对照下方步骤，按现场开放范围行走。'}</p>`:g.mapkey?mapMarkup(g.mapkey,g.name)+'<p class="onsite-caption">虚线为地标顺序；请沿实际道路走。</p>':`<div class="onsite-schematic"><small>游览顺序示意 · 非方位地图</small>${g.steps.map((s,i)=>`<div><b>${i+1}</b><span>${esc(s.name)}</span></div>`).join('')}</div>`}${g.map?onsiteSequence(g):''}<div class="onsite-short"><b>想轻松一点</b><p>${esc(g.short)}</p></div></div><ol class="onsite-steps">${g.steps.map((s,i)=>`<li><div class="onsite-step-head"><b>${i+1}</b><h4>${esc(s.name)}</h4><span>${esc(s.time)}</span></div><p><strong>怎么走</strong>${esc(s.walk)}</p><p><strong>看什么</strong>${esc(s.look)}</p><p class="onsite-photo"><strong>停留 / 拍摄</strong>${esc(s.photo)}</p></li>`).join('')}</ol></div><div class="onsite-note">${esc(g.note)}</div><div class="onsite-sources"><span>依据 · ${esc(g.checked||'11/27')}核对</span>${g.sources.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)} ↗</a>`).join('')}</div></div></details>`}
 function renderOnsiteDay(day){const ids=ONSITE_DAYS[day];if(!ids)return '';return `<section class="onsite-day"><div class="section-top"><div><p class="kicker">INSIDE THE SIGHTS</p><h3>到景点后，照着这条顺路逛</h3></div><button class="btn" data-view="onsite">全部景内导览 ↗</button></div><p class="onsite-intro">打开下面的景点，查看境内图、每一站怎么走、看什么和停多久。</p>${ids.map((id,i)=>renderOnsiteGuide(id,i===0)).join('')}</section>`}
 function renderOnsite(){const g=ONSITE_GUIDES[onsiteSelected];$('#content').innerHTML=`<section class="onsite-hub"><div class="section-top"><div><p class="kicker">POCKET WALKING GUIDE</p><h2>景内导览</h2><p class="onsite-intro">进门之后怎么逛：对照地标，逐站看庭园、红叶与建筑。</p></div></div><div class="onsite-picker" role="group" aria-label="选择景内导览">${Object.entries(ONSITE_GUIDES).map(([id,g])=>`<button class="filter ${id===onsiteSelected?'active':''}" data-onsite="${id}" aria-pressed="${id===onsiteSelected}">${esc(g.name)}</button>`).join('')}</div>${renderOnsiteGuide(onsiteSelected)}<p class="onsite-footer-note">停留时间含一般步行，排队与人流会增加用时。官方底图用于认地标，按现场箭头和开放范围通行。</p></section>`}
-function showOnsiteMap(id){const g=ONSITE_GUIDES[id];if(!g?.map)return;let d=document.querySelector('#onsite-map-dialog');if(!d){d=document.createElement('dialog');d.id='onsite-map-dialog';d.innerHTML='<div class="onsite-viewer-bar"><h2></h2><button class="btn" data-onsitezoom="out" aria-label="缩小境内图">−</button><button class="btn" data-onsitezoom="fit">适应</button><button class="btn" data-onsitezoom="in" aria-label="放大境内图">＋</button><button class="btn" data-onsiteclose="true" aria-label="关闭境内图">关闭 ×</button></div><p class="onsite-viewer-help">放大后可向四周滑动查看；也可用浏览器双指缩放。原图建筑编号与本页步骤号不同。</p><div class="onsite-map-scroll" tabindex="0" aria-label="可滑动的官方境内图"><img alt=""></div><a class="onsite-original" target="_blank" rel="noopener noreferrer">查看官方来源 ↗</a>';document.body.append(d);d.addEventListener('click',e=>{if(e.target===d)d.close()})}d.querySelector('h2').textContent=g.name+' · 境内图';const img=d.querySelector('img');img.src='assets/onsite/'+g.map+'.webp';img.alt=g.name+'境内图（官方来源，真如堂附中文标注）';img.style.width='100%';d.dataset.scale='1';d.querySelector('a').href=g.sources[0].url;d.showModal();d.querySelector('.onsite-map-scroll').scrollTo(0,0)}
-document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.onsite){onsiteSelected=b.dataset.onsite;renderOnsite();return}if(b.dataset.onsitemap){showOnsiteMap(b.dataset.onsitemap);return}if(b.dataset.onsiteclose){b.closest('dialog').close();return}if(b.dataset.onsitezoom){const d=b.closest('dialog'),a=b.dataset.onsitezoom;let n=Number(d.dataset.scale)||1;n=a==='fit'?1:Math.max(1,Math.min(4,n+(a==='in'?.5:-.5)));d.dataset.scale=String(n);d.querySelector('img').style.width=(n*100)+'%'}});
+function showOnsiteMap(id){const g=ONSITE_GUIDES[id];if(!g?.map)return;let d=document.querySelector('#onsite-map-dialog');if(!d){d=document.createElement('dialog');d.id='onsite-map-dialog';d.innerHTML='<div class="onsite-viewer-bar"><h2></h2><button class="btn" data-onsitezoom="out" aria-label="缩小境内图">−</button><button class="btn" data-onsitezoom="fit">适应</button><button class="btn" data-onsitezoom="in" aria-label="放大境内图">＋</button><button class="btn" data-onsiteclose="true" aria-label="关闭境内图">关闭 ×</button></div><p class="onsite-viewer-help">放大后可向四周滑动查看；也可用浏览器双指缩放。原图建筑编号与本页步骤号不同。</p><div class="onsite-map-scroll" tabindex="0" aria-label="可滑动的官方境内图"><img alt=""></div><a class="onsite-original" target="_blank" rel="noopener noreferrer">查看官方来源 ↗</a>';document.body.append(d);d.addEventListener('click',e=>{if(e.target===d)d.close()})}d.querySelector('h2').textContent=g.name+' · 境内图';const img=d.querySelector('img');img.src='assets/onsite/'+g.map+'.webp';img.alt=g.name+'境内图（官方来源）';img.style.width='100%';d.dataset.scale='1';d.querySelector('a').href=g.sources[0].url;d.showModal();d.querySelector('.onsite-map-scroll').scrollTo(0,0)}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.onsite){onsiteSelected=b.dataset.onsite;renderOnsite();mountMaps();return}if(b.dataset.onsitemap){showOnsiteMap(b.dataset.onsitemap);return}if(b.dataset.onsiteclose){b.closest('dialog').close();return}if(b.dataset.onsitezoom){const d=b.closest('dialog'),a=b.dataset.onsitezoom;let n=Number(d.dataset.scale)||1;n=a==='fit'?1:Math.max(1,Math.min(4,n+(a==='in'?.5:-.5)));d.dataset.scale=String(n);d.querySelector('img').style.width=(n*100)+'%'}});
+
 

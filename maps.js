@@ -4,7 +4,11 @@ const MAP_POINTS={
 PLACES.forEach(p=>MAP_POINTS[p.id]={...p,place:true});
 MAP_POINTS.sagano.name='小火车龟冈站（上车）';
 MAP_POINTS.torsaga={name:'小火车嵯峨站',lat:35.0186,lng:135.6813};
+Object.assign(MAP_POINTS,{naraStation:{name:'近铁奈良站',lat:34.6843,lng:135.8276},naraWest:{name:'大佛殿西侧外围',lat:34.6879,lng:135.8382},nandaimon:{name:'东大寺南大门',lat:34.6853,lng:135.8398},asajigahara:{name:'浅茅原园地',lat:34.6804,lng:135.8391}});
 const MAP_ROUTES={
+ nara29:{points:['naraStation','isuien','narapark','nandaimon','ukimido'],lines:[['naraStation','isuien','naraWest','narapark','naraWest','nandaimon','asajigahara','ukimido','naraStation']]},
+ 'nara-pond':{points:['isuien','naraWest','narapark','nandaimon'],lines:[['isuien','naraWest','narapark'],['narapark','naraWest','nandaimon']]},
+ 'nara-ukimido':{points:['nandaimon','asajigahara','ukimido','naraStation'],lines:[['nandaimon','asajigahara','ukimido'],['ukimido','naraStation']]},
  tofukuji29:{points:['tofust','tofukuji'],lines:[['tofust','tofukuji']]},
  arrive:{points:['kix','namba','tennoji','osaka'],lines:[['kix','namba'],['kix','tennoji','osaka']]},
  osaka:{points:['castle','osaka','doton','namba'],lines:[['castle','osaka','doton','namba']]},
@@ -28,14 +32,14 @@ function makeMap(el,key,full=false){if(!window.L){el.textContent='地图加载�
  L.control.zoom({position:'bottomright',zoomInTitle:'放大地图',zoomOutTitle:'缩小地图'}).addTo(m);
  const layers=L.tileLayer(MAP_SETTINGS.tileUrl,{maxZoom:18,attribution:'<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener noreferrer">国土地理院</a>',updateWhenIdle:true,keepBuffer:1}).addTo(m);
  let loaded=0,errors=0;const network=el.parentElement.querySelector('.map-network');layers.on('tileload',()=>{loaded++;if(network)network.hidden=true});layers.on('tileerror',()=>{errors++;if(!loaded&&errors>=3&&network)network.hidden=false});
- const bounds=L.latLngBounds(config.points.map(id=>{const p=MAP_POINTS[id];return [p.lat,p.lng]}));const fit=()=>m.fitBounds(bounds,{padding:full?[48,48]:[35,38],maxZoom:full?15:14});
+ const bounds=L.latLngBounds(config.points.map(id=>{const p=MAP_POINTS[id];return [p.lat,p.lng]}));const fit=()=>m.fitBounds(bounds,{padding:full?[48,48]:[35,38],maxZoom:key.startsWith('nara')?17:(full?15:14)});
  config.lines.forEach((ids,i)=>L.polyline(ids.map(id=>[MAP_POINTS[id].lat,MAP_POINTS[id].lng]),{color:i?'#2e7773':'#b74632',weight:3,opacity:.8,dashArray:'6 8',interactive:false}).addTo(m));
  let n=0;config.points.forEach(id=>{const p=MAP_POINTS[id];const number=p.place?String(++n):'';const icon=L.divIcon({className:'trip-pin-wrapper',html:`<span class="trip-pin ${p.place?'sight-pin':'station-pin'}">${number||'●'}</span>`,iconSize:[28,28],iconAnchor:[14,14],popupAnchor:[0,-12]});
  const marker=L.marker([p.lat,p.lng],{icon,title:p.name,alt:p.name,keyboard:true}).addTo(m);marker.bindTooltip(p.name,{direction:'top',offset:[0,-11]});
  marker.bindPopup(`<div class="trip-popup"><h3><a href="${mapsUrl(p)}" target="_blank" rel="noopener noreferrer">${esc(p.name)} ↗</a></h3>${p.place?`<p>${esc(p.fee)}</p><p>${esc(p.hours)}</p>`:''}<div class="popup-links"><a href="${mapsUrl(p)}" target="_blank" rel="noopener noreferrer">导航 ↗</a>${p.url?`<a href="${p.url}" target="_blank" rel="noopener noreferrer">官网 ↗</a>`:''}</div></div>`,{maxWidth:255});});
  fit();m.on('click',()=>el.focus({preventScroll:true}));const reset=el.parentElement.querySelector('[data-fit-map]');if(reset)reset.onclick=fit;requestAnimationFrame(()=>{if(el.isConnected&&mapInstances.get(el)===m){m.invalidateSize();fit()}});return m;
 }
-function mountMaps(){document.querySelectorAll('.interactive-map[data-route]').forEach(el=>makeMap(el,el.dataset.route))}
+function mountMaps(){document.querySelectorAll('.interactive-map[data-route]').forEach(el=>{if(el.getClientRects().length)makeMap(el,el.dataset.route)})}
 function showInteractiveMap(key,title){const dialog=document.getElementById('map-dialog');const el=document.getElementById('dialog-live-map');if(mapInstances.has(el)){mapInstances.get(el).remove();mapInstances.delete(el)}el.replaceChildren();document.getElementById('map-title').textContent=title;dialog.showModal();makeMap(el,key,true)}
 const TEXT_LINKS={};Object.values(MAP_POINTS).forEach(p=>TEXT_LINKS[p.name]=mapsUrl(p));
 Object.assign(TEXT_LINKS,{'国际会馆站':mapsUrl(MAP_POINTS.hotel),'铁路模型馆':mapsUrl(MAP_POINTS.torsaga),'小火车嵯峨站':mapsUrl(MAP_POINTS.torsaga),'小火车龟冈站':mapsUrl(MAP_POINTS.torkame),'JR嵯峨岚山':mapsUrl(MAP_POINTS.sagajr),'JR马堀':mapsUrl(MAP_POINTS.umahori),'小火车岚山':mapsUrl(MAP_POINTS.torarashi),'小火车龟冈':mapsUrl(MAP_POINTS.torkame),'京都站':mapsUrl(MAP_POINTS.kyoto),'梅田':mapsUrl(MAP_POINTS.osaka),'蹴上':mapsUrl(MAP_POINTS.keage),'八濑駅前':mapsUrl(MAP_POINTS.yase),'一乘寺':mapsUrl(MAP_POINTS.ichijoji),'三宅八幡':mapsUrl(MAP_POINTS.miyake),'京都巴士':'https://www.kyotobus.jp/','HARUKA':'https://www.westjr.co.jp/travel-information/en/tickets-passes/oneway/haruka/','南海':'https://www.nankai.co.jp/tc_railway/access-timetable'});
@@ -43,3 +47,6 @@ function linkifyTravelText(){const names=Object.keys(TEXT_LINKS).sort((a,b)=>b.l
  document.querySelectorAll('.event-detail,.detail-section p,.access p,.travel-row .rail,.travel-row p,.airport-time span:last-child,.airport-rail b,.route-chips b,.day-head p:not(.kicker),.utility p').forEach(el=>{const walker=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);const nodes=[];while(walker.nextNode())if(!walker.currentNode.parentElement.closest('a,button'))nodes.push(walker.currentNode);nodes.forEach(node=>{const text=node.textContent;pattern.lastIndex=0;const matches=[...text.matchAll(pattern)];if(!matches.length)return;const f=document.createDocumentFragment();let last=0;matches.forEach(match=>{f.append(document.createTextNode(text.slice(last,match.index)));const a=document.createElement('a');a.href=TEXT_LINKS[match[0]];a.textContent=match[0];a.target='_blank';a.rel='noopener noreferrer';a.className='inline-travel-link';f.append(a);last=match.index+match[0].length});f.append(document.createTextNode(text.slice(last)));node.replaceWith(f)})});}
 
 
+
+
+document.addEventListener('toggle',e=>{if(e.target.matches?.('.onsite-guide')&&e.target.open)requestAnimationFrame(()=>{e.target.querySelectorAll('.interactive-map[data-route]').forEach(el=>{const m=mapInstances.get(el);if(m){m.remove();mapInstances.delete(el)}});mountMaps()})},true);
