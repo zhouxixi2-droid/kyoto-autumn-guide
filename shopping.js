@@ -28,7 +28,7 @@ const SHOPPING_CATALOG=[
       1
     ],
     "priority": 1,
-    "note": "三条富小路，先于BAL，留30–45分钟；发售日可能排队。",
+    "note": "三条御幸町・1928ビル，先于BAL，留30–45分钟；发售日可能排队。",
     "source": "https://www.humanmade.jp/en/dealers.html",
     "verification": "官网营业信息已核",
     "query": "HUMAN MADE 1928 京都"
@@ -574,7 +574,7 @@ const SHOPPING_CATALOG=[
   {
     "id": "yugen",
     "name": "YUGEN（本店）",
-    "zone": "四条·河原町",
+    "zone": "二条·寺町",
     "kind": "咖啡",
     "hours": "11:00–18:00",
     "closed": "周四",
@@ -582,14 +582,14 @@ const SHOPPING_CATALOG=[
       4
     ],
     "days": [
-      1,
-      3
+      3,
+      4
     ],
     "priority": 3,
-    "note": "原表写有四条分店；导航时确认本店／四条店，不把两店当一个地址。",
-    "source": "",
-    "verification": "按你提供的表格；时刻待复核",
-    "query": "YUGEN（本店） 京都"
+    "note": "本店在御所南、亀屋町146，不能与四条分店混用定位。12/1或12/2若想去，需留额外向北步行。",
+    "source": "https://www.yugen-kyoto.com/ja-us/pages/about",
+    "verification": "官网地址已核",
+    "query": "YUGEN 京都市中京区亀屋町146"
   },
   {
     "id": "stumptown",
@@ -1018,7 +1018,7 @@ const SHOPPING_CATALOG=[
   {
     "id": "ricow",
     "name": "利口. / ricow",
-    "zone": "四条·河原町",
+    "zone": "五条·七条",
     "kind": "购物",
     "hours": "11:00–18:00",
     "closed": "周三、周四",
@@ -1031,15 +1031,15 @@ const SHOPPING_CATALOG=[
       3
     ],
     "priority": 3,
-    "note": "vintage与杂货；12/2、12/3按原表休店，想去选11/29或12/1。",
+    "note": "vintage与杂货；12/2、12/3按原表休店，想去选11/29或12/1。 位于五条附近，不是四条河原町店群的相邻门店。",
     "source": "",
     "verification": "按你提供的表格；时刻待复核",
-    "query": "利口. / ricow 京都"
+    "query": "利口 ricow 京都市下京区本塩竈町534"
   },
   {
     "id": "cite",
     "name": "cité coffee roastery & vintage shop",
-    "zone": "四条·河原町",
+    "zone": "五条·七条",
     "kind": "咖啡",
     "hours": "8:30–12:00、13:00–17:00",
     "closed": "周二、周三",
@@ -1052,10 +1052,10 @@ const SHOPPING_CATALOG=[
       2
     ],
     "priority": 3,
-    "note": "中古Arabia器皿，12–13午休；只能替换当天早段，晚餐后去不了。",
-    "source": "",
-    "verification": "按你提供的表格；时刻待复核",
-    "query": "cité coffee roastery & vintage shop 京都"
+    "note": "中古Arabia器皿，12–13午休；只能替换当天早段，晚餐后去不了。 位于七条附近，与四条相隔一段路，列为专程替换线。",
+    "source": "https://cite-kyoto.myshopify.com/pages/about-us",
+    "verification": "官网地址已核；营业时刻沿用原表",
+    "query": "cité coffee 京都市下京区紺屋町375-4"
   },
   {
     "id": "bluebottle",
@@ -1145,10 +1145,7 @@ const SHOPPING_ROUTES=[
       "kyukyodo",
       "45rkyoto",
       "45rtakashimaya",
-      "ricow",
-      "cite",
       "nanaya",
-      "yugen",
       "maruman"
     ],
     "note": "10:30酒店出发，约12:00到东福寺；14:30左右离寺，京阪到祇园四条。先去19点关门的路面店，BAL留后面。寿大厦两店若想去，安排在18点前，替换部分逛店时间。",
@@ -1181,6 +1178,12 @@ const SHOPPING_ROUTES=[
       "COCON KARASUMA 京都",
       "リスン 京都 COCON",
       "アクタス 京都店"
+    ],
+    "mapIds": [
+      "lisn",
+      "actus",
+      "weekendersshin",
+      "goodman"
     ]
   },
   {
@@ -1204,6 +1207,15 @@ const SHOPPING_ROUTES=[
     "walk": [
       "新風館 京都",
       "TRAVELERS FACTORY KYOTO 新風館"
+    ],
+    "mapIds": [
+      "shinpuhkan",
+      "travelers",
+      "stumptown",
+      "tasuki",
+      "kamitowa",
+      "weekendersshin",
+      "goodman"
     ]
   },
   {
@@ -1230,7 +1242,8 @@ const SHOPPING_ROUTES=[
       "kyukyodo",
       "mina",
       "tobichi",
-      "45risetan"
+      "45risetan",
+      "yugen"
     ],
     "note": "14:56小火车到嵯峨后，JR嵯峨岚山→二条，换地下铁东西线至京都市役所前。清单全保留，实际建议任选2–3家：HIN与二葉家具18点前、yamahon18:30前，其余较晚。若逛到18:30，约20:00到大阪酒店；行李早上已寄存。",
     "walk": [
@@ -1238,6 +1251,23 @@ const SHOPPING_ROUTES=[
       "京都やまほん 榎木町95",
       "APFR KYOTO",
       "cozyca products shop HIRAETH"
+    ],
+    "mapIds": [
+      "artshin",
+      "yamahon",
+      "apfr",
+      "hiraeth",
+      "artskyoto",
+      "artsshop",
+      "artsaneya",
+      "futaba",
+      "kurasu",
+      "blend",
+      "schoolbus",
+      "nanaya",
+      "kyukyodo",
+      "45rkyoto",
+      "yugen"
     ]
   },
   {
@@ -1266,6 +1296,17 @@ const SHOPPING_ROUTES=[
       "恵文社一乗寺店 京都",
       "keiokairai building 一乗寺高槻町28-2",
       "マヤルカ古書店 京都"
+    ],
+    "mapIds": [
+      "keibunsha",
+      "keiokairai",
+      "tsubame",
+      "mayaruka",
+      "bastet",
+      "bookapartment",
+      "woodnote",
+      "pannochi",
+      "montique"
     ]
   },
   {
@@ -1291,6 +1332,51 @@ const SHOPPING_ROUTES=[
       "鴨川デルタ",
       "河合神社 京都",
       "下鴨神社 京都"
+    ],
+    "mapRecommended": [
+      "demachi",
+      "delta",
+      "kawai",
+      "shimogamo"
+    ]
+  },
+  {
+    "id": "eastcoffee",
+    "day": 2,
+    "title": "11/30 · 东山咖啡分布：南禅寺与清水一带",
+    "window": "按当天体力选一家；地图显示两片区域",
+    "core": [],
+    "all": [
+      "bluebottle",
+      "gokago",
+      "herekiyomizu",
+      "arabica"
+    ],
+    "note": "Blue Bottle在南禅寺附近；其余三家在清水、东山片区。地图用于看距离，不代表四家要连喝。17:30清水寺夜场入场缓冲优先。",
+    "walk": [
+      "Blue Bottle Coffee 京都 南禅寺草川町64",
+      "here Kyoto Kiyomizu 清水2-226",
+      "GOKAGO 京都 清水2-258"
+    ]
+  },
+  {
+    "id": "southshops",
+    "day": 1,
+    "title": "自选支线 · 五条与七条",
+    "window": "只能替换部分四条逛店，不能视作相邻店铺",
+    "core": [],
+    "all": [
+      "cite",
+      "ricow"
+    ],
+    "mapRecommended": [
+      "cite",
+      "ricow"
+    ],
+    "note": "cité在七条附近、ricow在五条附近；若想去，可从东福寺北上时选择这一支线，再往四条。cité约17点结束，须排在前面；其他店铺停留相应减少。",
+    "walk": [
+      "cité coffee 京都 紺屋町375-4",
+      "利口 ricow 京都 本塩竈町534"
     ]
   }
 ];
@@ -1302,9 +1388,9 @@ function shopMapUrl(s){return 'https://www.google.com/maps/search/?api=1&query='
 function shopWalkUrl(r){const a=r.walk;return 'https://www.google.com/maps/dir/?api=1&origin='+encodeURIComponent(a[0])+'&destination='+encodeURIComponent(a[a.length-1])+(a.length>2?'&waypoints='+encodeURIComponent(a.slice(1,-1).join('|')):'')+'&travelmode=walking'}
 function shopClosed(s,day){if(day==='all')return '';const i=Number(day),week=[6,0,1,2,3,4,5,6][i];return s.closedDays.includes(week)?'该日按常规休店；保留参考':''}
 function shopCard(s,day='all'){const selected=!!shopChoices[s.id],closed=shopClosed(s,day);const priority=s.priority===1?'你点名的优先店':s.priority===2?'顺路推荐':s.priority===4?'旧址避坑':'按兴趣自选';return `<article class="shop-card ${selected?'shop-selected':''} ${closed?'shop-closed':''}" data-shop-id="${s.id}"><div class="shop-card-top"><span class="shop-priority priority-${s.priority}">${priority}</span><button class="shop-save" data-shop-save="${s.id}" aria-pressed="${selected}">${selected?'♥ 已选想去':'♡ 想去'}</button></div><h3><a href="${shopMapUrl(s)}" target="_blank" rel="noopener noreferrer">${esc(s.name)} ↗</a></h3><p class="shop-meta">${esc(s.zone)} · ${esc(s.kind)}</p><dl><div><dt>营业</dt><dd>${esc(s.hours)}</dd></div><div><dt>休息</dt><dd>${esc(s.closed)}</dd></div></dl>${closed?`<p class="shop-warning">${closed}</p>`:''}<p class="shop-note">${esc(s.note)}</p><div class="shop-card-bottom"><small>${esc(s.verification)}</small><a href="${shopMapUrl(s)}" target="_blank" rel="noopener noreferrer">定位导航 ↗</a>${s.source?`<a href="${esc(s.source)}" target="_blank" rel="noopener noreferrer">来源 ↗</a>`:''}</div></article>`}
-function shopRoute(r){return `<article class="shop-route"><p class="kicker">${esc(r.window)}</p><h3>${esc(r.title)}</h3><div class="shop-route-stops">${(r.core.length?r.core:r.all).map(id=>`<a href="${shopMapUrl(shopById(id))}" target="_blank" rel="noopener noreferrer">${esc(shopById(id).name)} ↗</a>`).join('<span>→</span>')}</div><p>${esc(r.note)}</p><a class="btn" href="${shopWalkUrl(r)}" target="_blank" rel="noopener noreferrer">打开局部步行路线 ↗</a></article>`}
+function shopRoute(r){return `<article class="shop-route"><p class="kicker">${esc(r.window)}</p><h3>${esc(r.title)}</h3><div class="shop-route-stops">${(r.core.length?r.core:r.all).map(id=>`<a href="${shopMapUrl(shopById(id))}" target="_blank" rel="noopener noreferrer">${esc(shopById(id).name)} ↗</a>`).join('<span>→</span>')}</div><p>${esc(r.note)}</p>${shopMiniMap(r)}<a class="btn" href="${shopWalkUrl(r)}" target="_blank" rel="noopener noreferrer">打开局部步行路线 ↗</a></article>`}
 function renderShoppingDay(i){const rs=SHOPPING_ROUTES.filter(r=>r.day===i);if(!rs.length)return '';const rows=SHOPPING_CATALOG.filter(s=>s.days.includes(i));return `<section class="shopping-day"><div class="section-top"><div><p class="kicker">CHOOSE YOUR OWN STOPS</p><h3>顺路逛店 · 由你决定去不去</h3></div><button class="btn" data-shop-showday="${i}">当天完整清单 · ${rows.length}项 ↗</button></div>${rs.map(shopRoute).join('')}<details class="shop-day-list"><summary>展开当天全部店铺／散步候选（${rows.length}项，休店也保留）</summary><div class="shop-grid">${rows.map(s=>shopCard(s,String(i))).join('')}</div></details></section>`}
-function renderShopping(){const zones=[...new Set(SHOPPING_CATALOG.map(s=>s.zone))];const selected=Object.keys(shopChoices).filter(k=>shopChoices[k]).length;const rows=SHOPPING_CATALOG.filter(s=>(shopDay==='all'||s.days.includes(Number(shopDay)))&&(shopZone==='all'||s.zone===shopZone)&&(shopOnly==='all'||shopOnly==='saved'&&shopChoices[s.id]||shopOnly==='priority'&&s.priority===1)&&(!shopQuery||(s.name+s.zone+s.kind+s.note).toLowerCase().includes(shopQuery.toLowerCase())));$('#content').innerHTML=`<section class="shopping-hub"><div class="section-top"><div><p class="kicker">KYOTO / SHOPS, BOOKS & COFFEE</p><h2>逛店·咖啡·散步</h2><p>你的整份清单全部保留，共${SHOPPING_CATALOG.length}项；优先级只是建议。点“想去”收藏，由你决定当天去哪里。</p></div><span class="pill">♥ 已选 ${selected} 项</span></div><div class="shop-notice">咖啡店是休息候选，店铺是自选停留，并非要求全部打卡。7家点名店已核官网营业信息；其他条目逐项标注“官网已核／部分已核／原表待复核”。“该日休店”按常规休息日计算，临时营业仍看店方公告。</div><div class="shop-filters"><label>日期<select aria-label="日期" data-shop-filter="day"><option value="all">全部日期</option>${[1,2,3,4,5].map(i=>`<option value="${i}" ${shopDay===String(i)?'selected':''}>${DAYS[i].date} · ${DAYS[i].week}</option>`).join('')}</select></label><label>区域<select aria-label="区域" data-shop-filter="zone"><option value="all">全部区域</option>${zones.map(z=>`<option ${shopZone===z?'selected':''}>${esc(z)}</option>`).join('')}</select></label><label>选择<select aria-label="选择" data-shop-filter="only"><option value="all" ${shopOnly==='all'?'selected':''}>完整清单</option><option value="priority" ${shopOnly==='priority'?'selected':''}>7家优先店</option><option value="saved" ${shopOnly==='saved'?'selected':''}>我选的想去</option></select></label><form class="shop-search"><label>搜索<input name="shop-query" value="${esc(shopQuery)}" placeholder="店名、区域、文具、咖啡…"></label><button class="btn" type="submit">搜索</button></form><button class="btn" data-shop-reset="true">显示全部</button></div><details class="shop-plan" ${shopOnly==='all'&&!shopQuery?'open':''}><summary>建议路线与时间窗口 · 可自由取舍</summary><div class="shop-route-grid">${SHOPPING_ROUTES.filter(r=>shopDay==='all'||r.day===Number(shopDay)).map(shopRoute).join('')}</div></details><p class="shop-count">显示 ${rows.length} / ${SHOPPING_CATALOG.length} 项 · ${shopDay==='all'?'选择日期可查看常规休店提示':'休店项目仍保留在清单内'}</p><div class="shop-grid">${rows.map(s=>shopCard(s,shopDay)).join('')}</div>${rows.length?'':'<p class="shop-empty">当前筛选没有项目，可点“显示全部”。</p>'}<p class="shop-footnote">营业资料核对：2026/11/29日本时间。标“按你提供”的条目保留原表信息，尚未独立核实营业时间；咖啡与小店的临时休息、展览换展另看当期公告。收藏保存在当前浏览器，不会同步到另一设备或另一个网页版。</p></section>`}
+function renderShopping(){const zones=[...new Set(SHOPPING_CATALOG.map(s=>s.zone))];const selected=Object.keys(shopChoices).filter(k=>shopChoices[k]).length;const rows=SHOPPING_CATALOG.filter(s=>(shopDay==='all'||s.days.includes(Number(shopDay)))&&(shopZone==='all'||s.zone===shopZone)&&(shopOnly==='all'||shopOnly==='saved'&&shopChoices[s.id]||shopOnly==='priority'&&s.priority===1)&&(!shopQuery||(s.name+s.zone+s.kind+s.note).toLowerCase().includes(shopQuery.toLowerCase())));$('#content').innerHTML=`<section class="shopping-hub"><div class="section-top"><div><p class="kicker">KYOTO / SHOPS, BOOKS & COFFEE</p><h2>逛店·咖啡·散步</h2><p>你的整份清单全部保留，共${SHOPPING_CATALOG.length}项；优先级只是建议。点“想去”收藏，由你决定当天去哪里。</p></div><span class="pill">♥ 已选 ${selected} 项</span></div><div class="shop-notice">咖啡店是休息候选，店铺是自选停留，并非要求全部打卡。7家点名店已核官网营业信息；其他条目逐项标注“官网已核／部分已核／原表待复核”。“该日休店”按常规休息日计算，临时营业仍看店方公告。</div><div class="shop-filters"><label>日期<select aria-label="日期" data-shop-filter="day"><option value="all">全部日期</option>${[1,2,3,4,5].map(i=>`<option value="${i}" ${shopDay===String(i)?'selected':''}>${DAYS[i].date} · ${DAYS[i].week}</option>`).join('')}</select></label><label>区域<select aria-label="区域" data-shop-filter="zone"><option value="all">全部区域</option>${zones.map(z=>`<option ${shopZone===z?'selected':''}>${esc(z)}</option>`).join('')}</select></label><label>选择<select aria-label="选择" data-shop-filter="only"><option value="all" ${shopOnly==='all'?'selected':''}>完整清单</option><option value="priority" ${shopOnly==='priority'?'selected':''}>7家优先店</option><option value="saved" ${shopOnly==='saved'?'selected':''}>我选的想去</option></select></label><form class="shop-search"><label>搜索<input name="shop-query" value="${esc(shopQuery)}" placeholder="店名、区域、文具、咖啡…"></label><button class="btn" type="submit">搜索</button></form><button class="btn" data-shop-reset="true">显示全部</button></div>${shopOverviewMap(rows)}<details class="shop-plan" ${shopOnly==='all'&&!shopQuery?'open':''}><summary>建议路线与时间窗口 · 可自由取舍</summary><div class="shop-route-grid">${SHOPPING_ROUTES.filter(r=>shopDay==='all'||r.day===Number(shopDay)).map(shopRoute).join('')}</div></details><p class="shop-count">显示 ${rows.length} / ${SHOPPING_CATALOG.length} 项 · ${shopDay==='all'?'选择日期可查看常规休店提示':'休店项目仍保留在清单内'}</p><div class="shop-grid">${rows.map(s=>shopCard(s,shopDay)).join('')}</div>${rows.length?'':'<p class="shop-empty">当前筛选没有项目，可点“显示全部”。</p>'}<p class="shop-footnote">营业资料核对：2026/11/29日本时间。标“按你提供”的条目保留原表信息，尚未独立核实营业时间；咖啡与小店的临时休息、展览换展另看当期公告。收藏保存在当前浏览器，不会同步到另一设备或另一个网页版。</p></section>`}
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.shopSave){const id=b.dataset.shopSave;shopChoices[id]=!shopChoices[id];try{localStorage.setItem('kyoto-shop-choices-v1',JSON.stringify(shopChoices))}catch{}b.setAttribute('aria-pressed',String(!!shopChoices[id]));b.textContent=shopChoices[id]?'♥ 已选想去':'♡ 想去';b.closest('.shop-card').classList.toggle('shop-selected',!!shopChoices[id]);if(view==='shopping')renderShopping();return}if(b.dataset.shopShowday!==undefined){shopDay=b.dataset.shopShowday;shopZone='all';shopOnly='all';shopQuery='';view='shopping';history.replaceState(null,'','#shopping');render();return}if(b.dataset.shopReset){shopDay='all';shopZone='all';shopOnly='all';shopQuery='';render();}});
 document.addEventListener('change',e=>{const k=e.target.dataset.shopFilter;if(!k)return;if(k==='day')shopDay=e.target.value;if(k==='zone')shopZone=e.target.value;if(k==='only')shopOnly=e.target.value;render();});
 document.addEventListener('submit',e=>{if(!e.target.matches('.shop-search'))return;e.preventDefault();shopQuery=e.target.querySelector('input').value.trim();render();});
