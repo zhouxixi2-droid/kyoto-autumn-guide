@@ -14,6 +14,7 @@ try {
 try{if(localStorage.getItem('kyoto-osaka-revision')!=='20261127'){for(const k of Object.keys(checked))if(/^[234]-/.test(k))delete checked[k];localStorage.setItem('kyoto-trip-checks',JSON.stringify(checked));localStorage.setItem('kyoto-osaka-revision','20261127')}}catch{}
 try{if(localStorage.getItem('kyoto-tofukuji-revision')!=='20261128'){for(const k of Object.keys(checked))if(/^[16]-/.test(k))delete checked[k];localStorage.setItem('kyoto-trip-checks',JSON.stringify(checked));localStorage.setItem('kyoto-tofukuji-revision','20261128')}}catch{}
 try{if(localStorage.getItem('kyoto-nara-revision')!=='20261128-nara'){for(const k of Object.keys(checked))if(/^[16]-/.test(k))delete checked[k];localStorage.setItem('kyoto-trip-checks',JSON.stringify(checked));localStorage.setItem('kyoto-nara-revision','20261128-nara')}}catch{}
+try{if(localStorage.getItem('kyoto-final-days-revision')!=='20261128-tofukuji-shopping'){for(const k of Object.keys(checked))if(/^[16]-/.test(k))delete checked[k];localStorage.setItem('kyoto-trip-checks',JSON.stringify(checked));localStorage.setItem('kyoto-final-days-revision','20261128-tofukuji-shopping')}}catch{}
 const areas=['全部','洛东','东山','岚山','洛北','京都南部','奈良'];const site=id=>PLACES.find(p=>p.id===id);const sourceLink=(p,label='官网')=>`<a class="btn" href="${p.url}" target="_blank" rel="noopener noreferrer">${label} ↗</a>`;
 const mapButton=(key,title)=>mapMarkup(key,title);
 const pill=(text)=>`<span class="pill ${text.includes('已预约')?'booked':text.includes('待出票')?'pending':''}">${esc(text)}</span>`;

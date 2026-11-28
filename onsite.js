@@ -530,8 +530,8 @@ const ONSITE_GUIDES = {
   },
   "tofukuji": {
     "name": "东福寺",
-    "date": "12/04 · 上午",
-    "duration": "两区约150–165分钟（含排队余量）",
+    "date": "11/29 · 午后",
+    "duration": "约150分钟，含两区与一般排队",
     "entry": "普通日间通天桥拝观受付",
     "exit": "依秋季单向出口；方丈须另到其受付",
     "steps": [
@@ -572,7 +572,7 @@ const ONSITE_GUIDES = {
       }
     ],
     "short": "约75–90分钟：只走通天桥、开山堂及当日开放顺路，省略另收费的方丈。",
-    "note": "11/29改奈良，东福寺移回12/4上午，目标09:00到寺。通天桥、方丈分别购票，按现场导流；叶量临近复核。",
+    "note": "目标13:30到寺，通天桥、方丈分票；16:00停止受付、16:30闭门。16:00左右离寺回梅田逛街；14:00后才到先保通天桥，方丈按时间决定。",
     "sources": [
       {
         "label": "东福寺官方境内图",
@@ -588,7 +588,8 @@ const ONSITE_GUIDES = {
       }
     ],
     "map": "tofukuji",
-    "mapkey": null
+    "mapkey": null,
+    "checked": "11/28"
   },
   "nanzenji": {
     "name": "南禅寺 · 外观短线",
@@ -639,7 +640,7 @@ const ONSITE_GUIDES = {
   },
   "isuien": {
     "name": "依水园",
-    "date": "11/29 · 午后",
+    "date": "12/04 · 日间",
     "duration": "55–65分钟",
     "entry": "庭园入口及受付",
     "exit": "回到原入口",
@@ -686,12 +687,12 @@ const ONSITE_GUIDES = {
       }
     ],
     "short": "约35–40分钟：前园10分钟＋后园池畔20分钟＋进出；美术馆不展开。",
-    "note": "官方境内图为透视地标图，不是等比例导航。13:20左右入园；16:00停止入园、16:30闭园。按实际开放路段回游。",
+    "note": "官方境内图为透视地标图，不是等比例导航。10:30左右入园；16:00停止入园、16:30闭园。按实际开放路段回游。",
     "checked": "11/28"
   },
   "narapark": {
     "name": "大仏池与南大门",
-    "date": "11/29 · 午后",
+    "date": "12/04 · 日间",
     "duration": "约75–90分钟，含与依水园衔接",
     "entry": "依水园出口，接东大寺西侧外围公共道路",
     "exit": "南大门南侧参道",
@@ -743,7 +744,7 @@ const ONSITE_GUIDES = {
   },
   "ukimido": {
     "name": "浮见堂与鹭池",
-    "date": "11/29 · 午后",
+    "date": "12/04 · 日间",
     "duration": "25–35分钟，前站步行另约20–25分钟",
     "entry": "浅茅原园地通往鹭池的公共步道",
     "exit": "池西侧，往近铁奈良方向",
@@ -786,13 +787,13 @@ const ONSITE_GUIDES = {
       }
     ],
     "short": "约15–20分钟：只在开放池岸拍亭与倒影，省略上桥。",
-    "note": "本次不延伸春日大社、若草山。晚到优先保留依水园、大仏池，本处可省。地图是地标示意，步行请沿实际道路。",
+    "note": "本次不延伸春日大社、若草山，下午回大阪整理行李。晚到优先保留依水园、大仏池，本处可省。地图是地标示意，步行请沿实际道路。",
     "checked": "11/28"
   }
 };
 
-const ONSITE_DAYS={1:['isuien','narapark','ukimido'],2:['shinnyodo','tenjuan','kiyomizu'],3:['eikando','philosopher'],4:['jojakkoji','houkyoin'],5:['rurikoin','rengeji','enkoji'],6:['tofukuji']};
-let onsiteSelected='isuien';
+const ONSITE_DAYS={1:['tofukuji'],2:['shinnyodo','tenjuan','kiyomizu'],3:['eikando','philosopher'],4:['jojakkoji','houkyoin'],5:['rurikoin','rengeji','enkoji'],6:['isuien','narapark','ukimido']};
+let onsiteSelected='tofukuji';
 function onsiteSequence(g){return `<div class="onsite-sequence" aria-label="建议游览顺序">${g.steps.map((s,i)=>`<span><b>${i+1}</b>${esc(s.name)}</span>`).join('')}</div><p class="onsite-caption">编号是本页建议顺序；境内图用于对照地标。无底图时仅示意先后，不代表比例或方位。</p>`}
 function renderOnsiteGuide(id,expanded=true){const g=ONSITE_GUIDES[id];if(!g)return '';return `<details class="onsite-guide" ${expanded?'open':''}><summary><span><small>${esc(g.date)}</small><strong>${esc(g.name)} · 景内怎么走</strong></span><span class="onsite-duration">${esc(g.duration)}<i>展开 / 收起</i></span></summary><div class="onsite-body"><div class="onsite-entry"><p><b>进入</b>${esc(g.entry)}</p><p><b>离开</b>${esc(g.exit)}</p></div><div class="onsite-layout"><div class="onsite-map-col">${g.map?`<button class="onsite-map-preview" data-onsitemap="${id}" aria-label="放大${esc(g.name)}官方境内图"><img src="assets/onsite/${g.map}.webp" alt="${esc(g.name)}境内图（官方来源），可放大；与下方步骤对照" loading="lazy"><span>境内图 · 点击放大 ⤢</span></button><p class="onsite-caption">${id==='philosopher'?'保胜会全段案内图；本次只走南端。':'境内图用于认地标；以名称对照下方步骤，按现场开放范围行走。'}</p>`:g.mapkey?mapMarkup(g.mapkey,g.name)+'<p class="onsite-caption">虚线为地标顺序；请沿实际道路走。</p>':`<div class="onsite-schematic"><small>游览顺序示意 · 非方位地图</small>${g.steps.map((s,i)=>`<div><b>${i+1}</b><span>${esc(s.name)}</span></div>`).join('')}</div>`}${g.map?onsiteSequence(g):''}<div class="onsite-short"><b>想轻松一点</b><p>${esc(g.short)}</p></div></div><ol class="onsite-steps">${g.steps.map((s,i)=>`<li><div class="onsite-step-head"><b>${i+1}</b><h4>${esc(s.name)}</h4><span>${esc(s.time)}</span></div><p><strong>怎么走</strong>${esc(s.walk)}</p><p><strong>看什么</strong>${esc(s.look)}</p><p class="onsite-photo"><strong>停留 / 拍摄</strong>${esc(s.photo)}</p></li>`).join('')}</ol></div><div class="onsite-note">${esc(g.note)}</div><div class="onsite-sources"><span>依据 · ${esc(g.checked||'11/27')}核对</span>${g.sources.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)} ↗</a>`).join('')}</div></div></details>`}
 function renderOnsiteDay(day){const ids=ONSITE_DAYS[day];if(!ids)return '';return `<section class="onsite-day"><div class="section-top"><div><p class="kicker">INSIDE THE SIGHTS</p><h3>到景点后，照着这条顺路逛</h3></div><button class="btn" data-view="onsite">全部景内导览 ↗</button></div><p class="onsite-intro">打开下面的景点，查看境内图、每一站怎么走、看什么和停多久。</p>${ids.map((id,i)=>renderOnsiteGuide(id,i===0)).join('')}</section>`}

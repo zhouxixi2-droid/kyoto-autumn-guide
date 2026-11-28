@@ -41,16 +41,18 @@ const FOLIAGE = [
   {
     "id": "tofukuji",
     "name": "东福寺",
-    "visit": "12/04",
-    "observed": "11/26",
-    "status": "已见頃",
+    "visit": "11/29",
+    "observed": "11/27",
+    "status": "见頃 · 七至八成变色",
     "start": null,
-    "fall": null,
+    "fall": "12/06",
     "tone": "watch",
-    "tag": "移回12/4上午",
-    "advice": "11/26已见頃为观察记录。11/29改奈良后，安排12/4上午；须临近复核叶量，不把当前高峰保证到12/4。",
-    "url": "https://kisetsu.jr-odekake.net/result/MMJ/A1005?lang=ja",
-    "provider": "JR西日本·红叶报道"
+    "tag": "明天午后先看",
+    "advice": "与奈良公园在同一来源均为七至八成变色；东福寺预测12/6前后开始落叶，窗口略靠前属推断。安排11/29午后，之后回梅田逛街。",
+    "url": "https://weathernews.jp/koyo/spot/26111/",
+    "provider": "Weathernews",
+    "forecastUrl": "https://weathernews.jp/koyo/spot/26111/",
+    "forecastChecked": "11/28"
   },
   {
     "id": "tenjuan",
@@ -191,14 +193,14 @@ const FOLIAGE = [
   {
     "id": "osakacastle",
     "name": "大阪城公园",
-    "visit": "12/04可选",
+    "visit": "大阪空闲时可选",
     "observed": "11/24",
     "status": "已见頃 · 约七至八成",
     "start": null,
     "fall": "12/02",
     "tone": "steady",
     "tag": "大阪机动",
-    "advice": "大阪自由时段按体力选择；12/4上午东福寺，午后回大阪。11/24叶况不保证延续。",
+    "advice": "11/29午后东福寺和梅田，12/4奈良；大阪城公园仅在其他空闲时按体力选择，旧叶况不保证延续。",
     "url": "https://weathernews.jp/koyo/spot/26207/",
     "provider": "Weathernews",
     "forecastUrl": "https://weathernews.jp/koyo/spot/26207/",
@@ -207,30 +209,32 @@ const FOLIAGE = [
   {
     "id": "isuien",
     "name": "依水园",
-    "visit": "11/29",
+    "visit": "12/04",
     "observed": "11/27",
     "status": "五分至见頃",
     "start": null,
     "fall": null,
     "tone": "steady",
-    "tag": "午后顺路赏叶",
-    "advice": "奈良市观光协会最新报告。园内树种、位置有差异，不代表全部红透；依水园看两庭，公园选大仏池和浮见堂周边。",
+    "tag": "改至12/4",
+    "advice": "12/4上午游奈良，下午返回大阪。11/27叶况仅为当时记录，出发前复核；公园各区和不同树种进度不一。",
     "url": "https://narashikanko.or.jp/feature/naraautumnleaves",
     "provider": "奈良市观光协会"
   },
   {
     "id": "narapark",
     "name": "奈良公园",
-    "visit": "11/29",
+    "visit": "12/04",
     "observed": "11/27",
-    "status": "五分至见頃",
+    "status": "见頃 · 七至八成变色",
     "start": null,
-    "fall": null,
+    "fall": "12/09",
     "tone": "steady",
-    "tag": "午后顺路赏叶",
-    "advice": "奈良市观光协会最新报告。园内树种、位置有差异，不代表全部红透；依水园看两庭，公园选大仏池和浮见堂周边。",
-    "url": "https://narashikanko.or.jp/feature/naraautumnleaves",
-    "provider": "奈良市观光协会"
+    "tag": "改至12/4",
+    "advice": "12/4上午游奈良，下午返回大阪。11/27叶况仅为当时记录，出发前复核；公园各区和不同树种进度不一。",
+    "url": "https://weathernews.jp/koyo/spot/26402/",
+    "provider": "Weathernews",
+    "forecastUrl": "https://weathernews.jp/koyo/spot/26402/",
+    "forecastChecked": "11/28"
   }
 ];
 const DAY_CONDITIONS = {
@@ -239,32 +243,32 @@ const DAY_CONDITIONS = {
     "weather": "气象厅11/28 11:00：大阪市／府（抵达参考） 19/—°C，降雨概率30%（晚间）。18–24时30%；西风偏强。市区温度不等同机场实测。"
   },
   "11.29": {
-    "leaf": "奈良公园与依水园11/27均为五分至见頃；午后串联两庭、池景与鹿。",
-    "weather": "气象厅11/28 17:00：奈良13/7°C，06–12时20%、12–18时10%、18–24时10%；午后多云，石径注意防滑。"
+    "leaf": "东福寺11/27七至八成变色；明天午后先看通天桥与方丈，傍晚回梅田逛街。",
+    "weather": "气象厅11/28 17:00：京都市／南部 → 大阪 11/6°C，降雨30%（京都午后）。京都06–12时60%、12–18时30%、18–24时10%；梅田14/9°C，午后与晚间10%。"
   },
   "11.30": {
     "leaf": "真如堂、天授庵11/26仍为见頃，清水寺11/25见頃。保留夜场末日。",
-    "weather": "气象厅11/28 11:00：京都市／南部 16/4°C，降雨概率10%。晴间多云；清水寺夜场注意保暖。"
+    "weather": "气象厅11/28 17:00：京都市／南部 16/4°C，降雨10%。晴间多云；清水寺夜场注意保暖。"
   },
   "12.01": {
     "leaf": "永观堂11/26已见頃，建议提前一天；下午留给换酒店与休息。",
-    "weather": "气象厅11/28 11:00：京都市／南部 19/8°C，降雨概率20%（A）。晴间多云；永观堂与哲学之道南段保留。"
+    "weather": "气象厅11/28 17:00：京都市／南部 19/8°C，降雨20%（A）。晴间多云；永观堂与哲学之道南段。"
   },
   "12.02": {
     "leaf": "常寂光寺、宝筐院仍报见頃；两座庭园与14:30小火车合并，减少东西横穿。",
-    "weather": "气象厅11/28 11:00：京都市／南部 18/9°C，降雨概率20%（A）。晴间多云；此温度不是龟冈点位预报，14:00前到小火车龟冈站。"
+    "weather": "气象厅11/28 17:00：京都市／南部 18/9°C，降雨20%（A）。晴间多云；非龟冈点位温度，14:00前到小火车龟冈站。"
   },
   "12.03": {
     "leaf": "瑠璃光院、莲华寺、圆光寺11/26均报见頃；保留两场预约。",
-    "weather": "气象厅11/28 11:00：京都市／南部 17/9°C，降雨概率40%（B）。多云；两场预约保留，若下雨省略圆光寺后山。"
+    "weather": "气象厅11/28 17:00：京都市／南部 17/9°C，降雨40%（B）。多云；保留预约，下雨时省略后山。"
   },
   "12.04": {
-    "leaf": "东福寺移回今天上午；11/26已见頃只是当时记录，临近复核叶量，午后回大阪。",
-    "weather": "气象厅11/28 17:00：京都18/10°C，降雨30%（B），多云；看临近小时预报调整。"
+    "leaf": "奈良公园11/27七至八成变色、依水园为五分至见頃合并档；12/4临近复核，上午游览、下午回大阪。",
+    "weather": "气象厅11/28 17:00：奈良市／县 18/9°C，降雨30%（B）。多云间晴；全天概率，不是小时预报。下午回大阪。"
   },
   "12.05": {
     "leaf": "大阪退房，直接前往关西机场。",
-    "weather": "气象厅11/28 11:00：大阪市／府（返程参考） 18/12°C，降雨概率50%（C）。阴间有雨；较远期仍可变化，市区温度不等同机场点位。"
+    "weather": "气象厅11/28 17:00：大阪市／府（返程参考） 18/12°C，降雨50%（C）。阴间有雨；仍可变化，不等同机场点位。"
   }
 };
 const TRIP_WEATHER = {
@@ -277,12 +281,12 @@ const TRIP_WEATHER = {
     "18–24时30%；西风偏强。市区温度不等同机场实测。"
   ],
   "11.29": [
-    "奈良市／北部",
-    13,
-    7,
-    10,
-    "午后",
-    "06–12时20%、12–18时10%、18–24时10%；多云，防风外套与小伞。"
+    "京都市／南部 → 大阪",
+    11,
+    6,
+    30,
+    "京都午后",
+    "京都06–12时60%、12–18时30%、18–24时10%；梅田14/9°C，午后与晚间10%。"
   ],
   "11.30": [
     "京都市／南部",
@@ -298,7 +302,7 @@ const TRIP_WEATHER = {
     8,
     20,
     "A",
-    "晴间多云；永观堂与哲学之道南段保留。"
+    "晴间多云；永观堂与哲学之道南段。"
   ],
   "12.02": [
     "京都市／南部",
@@ -306,7 +310,7 @@ const TRIP_WEATHER = {
     9,
     20,
     "A",
-    "晴间多云；此温度不是龟冈点位预报，14:00前到小火车龟冈站。"
+    "晴间多云；非龟冈点位温度，14:00前到小火车龟冈站。"
   ],
   "12.03": [
     "京都市／南部",
@@ -314,15 +318,15 @@ const TRIP_WEATHER = {
     9,
     40,
     "B",
-    "多云；两场预约保留，若下雨省略圆光寺后山。"
+    "多云；保留预约，下雨时省略后山。"
   ],
   "12.04": [
-    "京都市／南部",
+    "奈良市／县",
     18,
-    10,
+    9,
     30,
     "B",
-    "上午东福寺，午后回大阪；临近复核叶量与小时天气。"
+    "多云间晴；全天概率，不是小时预报。下午回大阪。"
   ],
   "12.05": [
     "大阪市／府（返程参考）",
@@ -330,7 +334,7 @@ const TRIP_WEATHER = {
     12,
     50,
     "C",
-    "阴间有雨；较远期仍可变化，市区温度不等同机场点位。"
+    "阴间有雨；仍可变化，不等同机场点位。"
   ]
 };
 const TEMPLE_NOTICES = [
@@ -394,8 +398,8 @@ const TEMPLE_NOTICES = [
     "id": "tofukuji",
     "name": "东福寺",
     "type": "普通日间现场购票",
-    "date": "12/04 上午",
-    "text": "普通日间无需预约；12/4目标09:00到寺，通天桥与方丈分开购票，16:00停止受付、16:30闭门。临近复核叶量。",
+    "date": "11/29 午后",
+    "text": "普通日间无需预约；目标13:30到寺，通天桥与方丈分票，16:00停止受付、16:30闭门。16:00左右离寺，回梅田逛街。",
     "url": "https://tofukuji.jp/guide/"
   },
   {
@@ -462,11 +466,11 @@ function renderConditions() {
   $('#content').innerHTML = `
     <section class="conditions-page" aria-labelledby="conditions-title">
       <div class="section-top"><div><p class="kicker">AUTUMN WATCH / 2026</p><h2 id="conditions-title">红叶与天气</h2></div><time class="snapshot-date" datetime="${CONDITIONS_UPDATED}">11 月 28 日更新</time></div>
-      <p class="conditions-intro">11/29奈良午后 · 京都11/30—12/4 · 全程大阪住宿 · 天气11/28核对；红叶实况日期见各行</p>
+      <p class="conditions-intro">11/29东福寺＋梅田 · 京都11/30—12/3 · 12/4奈良 · 全程大阪住宿 · 天气11/28核对；红叶实况日期见各行</p>
       <div class="conditions-highlights">
         <article class="condition-card tone-steady"><h3>11/30 · 洛东与清水寺</h3><p>真如堂、天授庵、清水寺已报见頃。保留日间两寺和清水寺夜间末场。</p><button data-goday="2">查看当天 ↗</button></article>
         <article class="condition-card tone-steady"><h3>12/1 · 永观堂</h3><p>11/26仍报见頃。建议提前一天，岚山两寺并到12/2，与小火车衔接。</p><button data-goday="3">查看当天 ↗</button></article>
-        <article class="condition-card tone-watch"><h3>11/29 · 午后奈良</h3><p>依水园与奈良公园11/27为五分至见頃。气象厅17:00预报午后10%；东福寺移回12/4上午。</p><button data-goday="1">查看当天 ↗</button></article>
+        <article class="condition-card tone-watch"><h3>11/29 · 东福寺＋梅田</h3><p>13:30到寺，16:00左右离寺后回大阪逛街。京都午后30%，梅田午后与晚间10%；奈良改为12/4。</p><button data-goday="1">查看当天 ↗</button></article>
       </div>
       <details class="conditions-details" open><summary>12/2 · 岚山小火车</summary>
         <p>12/2 14:30龟冈 → 14:56嵯峨，普通单程票成人2位已确认。保津峡11/26见頃；气象厅11/28预报京都市18/9°C、20%，不作为龟冈点位温度。上午两座庭园，13:00前后从JR嵯峨岚山经马堀步行到小火车龟冈，14:00前到站。</p>
@@ -476,16 +480,16 @@ function renderConditions() {
       <div class="foliage-scroll"><table class="foliage-table"><caption class="visually-hidden">景点红叶实况、预测和到访建议</caption><thead><tr><th>景点 / 到访</th><th>最新实况</th><th>日期预测</th><th>行程建议</th></tr></thead><tbody>${FOLIAGE.map(p => `<tr><th scope="row">${PLACES.some(x=>x.id===p.id)?`<button data-place="${p.id}">${esc(p.name)} ↗</button>`:esc(p.name)}<small>${esc(p.visit)} 到访</small></th><td><strong>${esc(p.status)}</strong><small>${esc(p.observed)} · ${conditionsSource(p.url,p.provider)}</small></td><td>${esc(foliageForecast(p))}<small>${p.forecastUrl ? conditionsSource(p.forecastUrl,'Weathernews · '+p.forecastChecked+'复核') : '以现场照片与官网复核'}</small></td><td><span class="condition-tag tone-${p.tone}">${esc(p.tag)}</span><p>${esc(p.advice)}</p></td></tr>`).join('')}</tbody></table></div>
       <p class="conditions-footnote">实况日期见各行。落叶起点为预估，各庭园与坡向进度不同。景点配图为往年实拍。</p>
       <div class="conditions-section-head section-top"><h3>天气</h3><span class="subtle">日本当地时间</span></div>
-      <div class="weather-grid"><article class="weather-card"><h3>奈良 · 11/29午后</h3><p>气象厅11/28 17:00发布：奈良13/7°C，多云；06–12时20%、12–18时10%、18–24时10%。先游依水园，再到公园池畔。</p><small>${conditionsSource('https://www.jma.go.jp/bosai/forecast/data/forecast/290000.json','气象厅 · 奈良')}</small></article>
+      <div class="weather-grid"><article class="weather-card"><h3>奈良 · 12/4</h3><p>气象厅11/28 17:00发布：奈良18/9°C，多云间晴，全天降雨30%（B）；尚无当天小时概率。上午先游依水园，下午回大阪。</p><small>${conditionsSource('https://www.jma.go.jp/bosai/forecast/data/forecast/290000.json','气象厅 · 奈良')}</small></article>
         <article class="weather-card"><h3>京都 · 气象厅新版预报</h3><p>11/28 17:00日本时间发布：11/29京都11/6°C，午后降雨30%；11/30晴间多云16/4°C、10%；12/1晴间多云19/8°C、20%；12/2晴间多云18/9°C、20%；12/3阴17/9°C、40%。</p><small>${conditionsSource(FOLIAGE_SOURCES.jma,'气象厅 · 京都')}</small></article>
-        <article class="weather-card"><h3>大阪与返程 · 气象厅</h3><p>11/28 11:00发布：今晚大阪府18–24时30%；12/4大阪19/12°C、30%；12/5大阪18/12°C、50%，可信度C、仍可变化。这里是大阪市／府数据，不是关西机场逐小时点位预报。</p><small>${conditionsSource('https://www.jma.go.jp/bosai/forecast/data/forecast/270000.json','气象厅 · 大阪')}</small></article>
+        <article class="weather-card"><h3>大阪与返程 · 气象厅</h3><p>11/28 17:00发布：11/29大阪14/9°C，午后与晚间10%；12/5大阪18/12°C、50%，可信度C、仍可变化。这里是大阪市／府数据，不是关西机场逐小时点位预报。</p><small>${conditionsSource('https://www.jma.go.jp/bosai/forecast/data/forecast/270000.json','气象厅 · 大阪')}</small></article>
       </div>
       <details class="conditions-details" open><summary>逐日天气 · 11/28—12/5（气象厅）</summary>
       <div class="foliage-scroll"><table class="weather-table"><thead><tr><th>日期</th><th>地区</th><th>最高 / 最低</th><th>降雨概率</th><th>准备</th></tr></thead><tbody>
       ${Object.entries(TRIP_WEATHER).map(([date,[region,hi,lo,rain,confidence,action]]) => `<tr><td>${esc(date)}</td><td>${esc(region)}</td><td>${hi} / ${lo}°C</td><td>${rain}%${confidence ? ' · '+confidence : ''}</td><td>${esc(action)}</td></tr>`).join('')}
-      </tbody></table></div><p class="conditions-footnote">11/29奈良、12/4京都及京都天气卡取气象厅11/28 17:00；其余表项保留11:00预报。11/29概率取奈良12–18时。11/28和12/5为大阪市／府参考，非机场点位；远期可信度A较高、C较低。</p></details>
+      </tbody></table></div><p class="conditions-footnote">11/29—12/5取气象厅11/28 17:00；11/28抵达参考保留11:00预报。11/29表中概率取京都12–18时，12/4取奈良全天。11/28和12/5为大阪市／府参考，非机场点位；远期可信度A较高、C较低。</p></details>
       <details class="conditions-details"><summary>旅行期常年气温 · 打包参考</summary><div class="foliage-scroll"><table class="weather-table"><thead><tr><th>地区</th><th>时段</th><th>平均日最高</th><th>平均日最低</th></tr></thead><tbody><tr><td>京都</td><td>11 月下旬</td><td>15.3°C</td><td>6.5°C</td></tr><tr><td>京都</td><td>12 月上旬</td><td>13.3°C</td><td>4.7°C</td></tr><tr><td>大阪</td><td>11 月下旬</td><td>15.9°C</td><td>8.4°C</td></tr><tr><td>大阪</td><td>12 月上旬</td><td>13.9°C</td><td>6.7°C</td></tr></tbody></table></div><p class="conditions-footnote">1991—2020 常年值，非本次旅行逐日预报。${conditionsSource(FOLIAGE_SOURCES.kyoto,'京都')} · ${conditionsSource(FOLIAGE_SOURCES.osaka,'大阪')}</p></details>
-      <div class="utility-grid conditions-utilities"><div class="utility"><div class="label">随身</div><p>保暖中层＋防风外套；夜枫、峡谷加围巾，书院带厚袜。小伞与防滑步行鞋。</p></div><div class="utility"><div class="label">风雨 / 叶量不足</div><p>强风雨前优先看树上红叶；雨后看落叶与池景。晚红叶备选：下鸭神社糺之森、建仁寺潮音庭；先看当期照片再决定。</p></div><div class="utility"><div class="label">复核时间</div><p>出门前查逐小时降雨。11/29重点看奈良午后天气；12/4复核东福寺叶量与小时降雨；12/5重点看关西机场上午。</p></div></div>
+      <div class="utility-grid conditions-utilities"><div class="utility"><div class="label">随身</div><p>保暖中层＋防风外套；夜枫、峡谷加围巾，书院带厚袜。小伞与防滑步行鞋。</p></div><div class="utility"><div class="label">风雨 / 叶量不足</div><p>强风雨前优先看树上红叶；雨后看落叶与池景。晚红叶备选：下鸭神社糺之森、建仁寺潮音庭；先看当期照片再决定。</p></div><div class="utility"><div class="label">复核时间</div><p>出门前查逐小时降雨。11/29重点看东福寺午后天气与入场；12/4复核奈良叶量与小时降雨；12/5重点看关西机场上午。</p></div></div>
       ${renderTempleAnnouncements()}
       <div class="conditions-links conditions-bottom-links">${conditionsSource(FOLIAGE_SOURCES.jr,'JR 东海·现场照片与晚红叶参考')}${conditionsSource(FOLIAGE_SOURCES.west,'JR 西日本·保津峡')}${conditionsSource('https://www.sagano-kanko.co.jp/','小火车运行公告')}</div>
     </section>`;
