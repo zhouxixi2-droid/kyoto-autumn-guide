@@ -7,7 +7,11 @@ MAP_POINTS.torsaga={name:'小火车嵯峨站',lat:35.0186,lng:135.6813};
 Object.assign(MAP_POINTS,{naraStation:{name:'近铁奈良站',lat:34.6843,lng:135.8276},naraWest:{name:'大佛殿西侧外围',lat:34.6879,lng:135.8382},nandaimon:{name:'东大寺南大门',lat:34.6853,lng:135.8398},asajigahara:{name:'浅茅原园地',lat:34.6804,lng:135.8391}});
 MAP_POINTS.lucua={name:'LUCUA大阪',lat:34.7034,lng:135.4957,url:'https://www.lucua.jp/information/'};
 MAP_POINTS.hankyu={name:'阪急梅田本店',lat:34.703,lng:135.4988,url:'https://www.hankyu-dept.co.jp/index.html'};
+Object.assign(MAP_POINTS,{cocon:{name:'COCON烏丸 · LISN／ACTUS',lat:35.0028,lng:135.7598,url:'https://coconkarasuma.com/'},shinpuhkan:{name:'新风馆 · TN／咖啡',lat:35.0084,lng:135.7596,url:'https://shinpuhkan.jp/access/'}});
 const MAP_ROUTES={
+ 'tofukuji-shijo':{points:['tofust','tofukuji','gion'],lines:[['tofust','tofukuji'],['tofust','gion']]},
+ 'd3-shopping':{points:['shinnyodo','tenjuan','cocon','kiyomizu'],lines:[['shinnyodo','tenjuan'],['tenjuan','cocon','kiyomizu']]},
+ 'd4-shopping':{points:['eikando','philosopher','shinpuhkan'],lines:[['eikando','philosopher'],['philosopher','shinpuhkan']]},
  'tofukuji-shop':{points:['tofust','tofukuji','osaka','hankyu','lucua'],lines:[['tofust','tofukuji'],['osaka','hankyu','lucua']]},
  nara29:{points:['naraStation','isuien','narapark','nandaimon','ukimido'],lines:[['naraStation','isuien','naraWest','narapark','naraWest','nandaimon','asajigahara','ukimido','naraStation']]},
  'nara-pond':{points:['isuien','naraWest','narapark','nandaimon'],lines:[['isuien','naraWest','narapark'],['narapark','naraWest','nandaimon']]},

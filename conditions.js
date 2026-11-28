@@ -47,8 +47,8 @@ const FOLIAGE = [
     "start": null,
     "fall": "12/06",
     "tone": "watch",
-    "tag": "明天午后先看",
-    "advice": "与奈良公园在同一来源均为七至八成变色；东福寺预测12/6前后开始落叶，窗口略靠前属推断。安排11/29午后，之后回梅田逛街。",
+    "tag": "11/29午间先看",
+    "advice": "与奈良公园在同一来源均为七至八成变色；东福寺预测12/6前后开始落叶，窗口略靠前属推断。安排11/29午后，之后到京都四条逛店。",
     "url": "https://weathernews.jp/koyo/spot/26111/",
     "provider": "Weathernews",
     "forecastUrl": "https://weathernews.jp/koyo/spot/26111/",
@@ -243,7 +243,7 @@ const DAY_CONDITIONS = {
     "weather": "气象厅11/28 11:00：大阪市／府（抵达参考） 19/—°C，降雨概率30%（晚间）。18–24时30%；西风偏强。市区温度不等同机场实测。"
   },
   "11.29": {
-    "leaf": "东福寺11/27七至八成变色；明天午后先看通天桥与方丈，傍晚回梅田逛街。",
+    "leaf": "东福寺11/27七至八成变色；11/29午间先看通天桥与方丈，下午留京都四条逛店与晚餐。",
     "weather": "气象厅11/28 17:00：京都市／南部 → 大阪 11/6°C，降雨30%（京都午后）。京都06–12时60%、12–18时30%、18–24时10%；梅田14/9°C，午后与晚间10%。"
   },
   "11.30": {
@@ -252,7 +252,7 @@ const DAY_CONDITIONS = {
   },
   "12.01": {
     "leaf": "永观堂11/26已见頃，建议提前一天；下午留给换酒店与休息。",
-    "weather": "气象厅11/28 17:00：京都市／南部 19/8°C，降雨20%（A）。晴间多云；永观堂与哲学之道南段。"
+    "weather": "气象厅11/28 17:00：京都市／南部 19/8°C，降雨20%（A）。晴间多云；永观堂、哲学之道南段与新风馆。"
   },
   "12.02": {
     "leaf": "常寂光寺、宝筐院仍报见頃；两座庭园与14:30小火车合并，减少东西横穿。",
@@ -302,7 +302,7 @@ const TRIP_WEATHER = {
     8,
     20,
     "A",
-    "晴间多云；永观堂与哲学之道南段。"
+    "晴间多云；永观堂、哲学之道南段与新风馆。"
   ],
   "12.02": [
     "京都市／南部",
@@ -399,7 +399,7 @@ const TEMPLE_NOTICES = [
     "name": "东福寺",
     "type": "普通日间现场购票",
     "date": "11/29 午后",
-    "text": "普通日间无需预约；目标13:30到寺，通天桥与方丈分票，16:00停止受付、16:30闭门。16:00左右离寺，回梅田逛街。",
+    "text": "普通日间无需预约；目标12:00左右到寺，通天桥与方丈分票，16:00停止受付、16:30闭门。14:30左右离寺，去京都四条逛店。",
     "url": "https://tofukuji.jp/guide/"
   },
   {
@@ -466,11 +466,11 @@ function renderConditions() {
   $('#content').innerHTML = `
     <section class="conditions-page" aria-labelledby="conditions-title">
       <div class="section-top"><div><p class="kicker">AUTUMN WATCH / 2026</p><h2 id="conditions-title">红叶与天气</h2></div><time class="snapshot-date" datetime="${CONDITIONS_UPDATED}">11 月 28 日更新</time></div>
-      <p class="conditions-intro">11/29东福寺＋梅田 · 京都11/30—12/3 · 12/4奈良 · 全程大阪住宿 · 天气11/28核对；红叶实况日期见各行</p>
+      <p class="conditions-intro">11/29东福寺＋四条 · 京都11/30—12/3 · 12/4奈良 · 全程大阪住宿 · 天气11/28核对；红叶实况日期见各行</p>
       <div class="conditions-highlights">
         <article class="condition-card tone-steady"><h3>11/30 · 洛东与清水寺</h3><p>真如堂、天授庵、清水寺已报见頃。保留日间两寺和清水寺夜间末场。</p><button data-goday="2">查看当天 ↗</button></article>
         <article class="condition-card tone-steady"><h3>12/1 · 永观堂</h3><p>11/26仍报见頃。建议提前一天，岚山两寺并到12/2，与小火车衔接。</p><button data-goday="3">查看当天 ↗</button></article>
-        <article class="condition-card tone-watch"><h3>11/29 · 东福寺＋梅田</h3><p>13:30到寺，16:00左右离寺后回大阪逛街。京都午后30%，梅田午后与晚间10%；奈良改为12/4。</p><button data-goday="1">查看当天 ↗</button></article>
+        <article class="condition-card tone-watch"><h3>11/29 · 东福寺＋四条</h3><p>10:30酒店出发，约12:00到东福寺，14:30左右转京都四条逛店、晚餐。京都午后30%，奈良仍为12/4。</p><button data-goday="1">查看当天 ↗</button></article>
       </div>
       <details class="conditions-details" open><summary>12/2 · 岚山小火车</summary>
         <p>12/2 14:30龟冈 → 14:56嵯峨，普通单程票成人2位已确认。保津峡11/26见頃；气象厅11/28预报京都市18/9°C、20%，不作为龟冈点位温度。上午两座庭园，13:00前后从JR嵯峨岚山经马堀步行到小火车龟冈，14:00前到站。</p>
