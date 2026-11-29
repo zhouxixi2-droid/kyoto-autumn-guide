@@ -592,11 +592,11 @@ const ONSITE_GUIDES = {
     "checked": "11/28"
   },
   "nanzenji": {
-    "name": "南禅寺 · 外观短线",
-    "date": "可选 · 不与哲学之道南段叠加赶路",
-    "duration": "40–50 分钟",
+    "name": "南禅寺",
+    "date": "11/30 · 天授庵之前",
+    "duration": "45–55分钟；付费区另加",
     "entry": "中门 → 三门前",
-    "exit": "原路经三门、中门离开",
+    "exit": "回三门附近，按路牌去天授庵独立入口",
     "steps": [
       {
         "name": "中门 → 三门外观",
@@ -620,23 +620,32 @@ const ONSITE_GUIDES = {
         "photo": "等通道有空再拍一张，不长期占拱洞。"
       },
       {
-        "name": "回主轴 → 中门",
-        "time": "5–10 分钟",
-        "walk": "原路回到法堂、三门一带，再经中门离开；方丈庭园与天授庵均另购票。",
-        "look": "回望三门。",
-        "photo": "不再追加付费庭园，避免拖延回程。"
+        "name": "回三门附近 → 天授庵入口",
+        "time": "10–15分钟",
+        "walk": "从水路阁沿开放通道回法堂、三门一带，找天授庵路牌及独立受付，不用离开南禅寺片区再绕回来。",
+        "look": "三门另一侧景观与天授庵入口位置。",
+        "photo": "要进南禅院、方丈或登三门时，只选一处，减少后续购物时间。"
       }
     ],
-    "short": "约25–30分钟：三门外观 → 水路阁 → 回中门。",
-    "note": "这是可选替换项。12/1已加入哲学之道南段，默认不再追加南禅寺；若临时更喜欢水路阁，可用本线替换散步。",
+    "short": "约25–30分钟：中门 → 三门外观 → 水路阁 → 天授庵；不加付费区。",
+    "note": "已正式加入11/30。默认境内散步不买三门或方丈票；三门、方丈各¥600。南禅院11/30特开末日，若想进另加25–35分钟并减少COCON购物；法堂内阵特开11/29结束，本次只看外观。",
     "sources": [
       {
         "label": "南禅寺官方境内图",
         "url": "https://www.nanzenji.or.jp/equipment"
+      },
+      {
+        "label": "普通拝观时间与费用",
+        "url": "https://www.nanzenji.or.jp/about_rinzaishu/visit"
+      },
+      {
+        "label": "2026南禅院及法堂特开公告",
+        "url": "https://www.nanzenji.or.jp/information/202609024"
       }
     ],
     "map": "nanzenji",
-    "mapkey": null
+    "mapkey": null,
+    "checked": "11/29"
   },
   "isuien": {
     "name": "依水园",
@@ -789,10 +798,66 @@ const ONSITE_GUIDES = {
     "short": "约15–20分钟：只在开放池岸拍亭与倒影，省略上桥。",
     "note": "本次不延伸春日大社、若草山，下午回大阪整理行李。晚到优先保留依水园、大仏池，本处可省。地图是地标示意，步行请沿实际道路。",
     "checked": "11/28"
+  },
+  "tenryuji": {
+    "name": "天龙寺",
+    "date": "12/02 · 小火车之后",
+    "duration": "60–75分钟",
+    "entry": "长辻通侧正门 → 庭园受付；买诸堂票才走库里入口",
+    "exit": "默认回庭园受付及正门，步行至JR嵯峨岚山站",
+    "map": "tenryuji",
+    "mapkey": null,
+    "checked": "11/29",
+    "sources": [
+      {
+        "label": "天龙寺官方境内图",
+        "url": "https://www.tenryuji.com/precincts/"
+      },
+      {
+        "label": "开放时间与门票",
+        "url": "https://www.tenryuji.com/visit/"
+      },
+      {
+        "label": "云龙图秋季每日特开",
+        "url": "https://www.tenryuji.com/unryuzu/"
+      }
+    ],
+    "steps": [
+      {
+        "name": "正门 → 库里外观与庭园受付",
+        "time": "10分钟",
+        "walk": "从长辻通侧正门沿参道入内，认清库里、法堂和庭园受付。只看庭园买¥500票；诸堂需另加¥300。",
+        "look": "库里的三角白壁与寺院轴线；不要误把法堂票当庭园票。",
+        "photo": "先买票，入口少停；本次约15:15到达。"
+      },
+      {
+        "name": "庭园入口 → 曹源池前",
+        "time": "20分钟",
+        "walk": "从庭园入口沿开放步道到大方丈西侧的池前，先看池、山石与对岸，不进入建筑未购票区域。",
+        "look": "曹源池倒影与嵐山、亀山借景，主景留最多时间。",
+        "photo": "先拍横幅大景，再拍水面与枝叶；不是当日叶况保证。"
+      },
+      {
+        "name": "曹源池 → 百花苑开放苑路",
+        "time": "20–25分钟",
+        "walk": "顺指示往池侧及百花苑方向缓步，坡道与台阶按开放范围走；不是每条小径都要走完。",
+        "look": "高低层次、秋叶和林间小径；不要把多宝殿室内当庭园票包含。",
+        "photo": "湿台阶慢走，在宽处短停；要轻松就缩短这一段。"
+      },
+      {
+        "name": "回庭园受付 → 正门",
+        "time": "10–15分钟",
+        "walk": "本次为回JR站，回庭园受付、正门离寺最直接。北门通向竹林，只有要去竹林才改从北门出，不必特意绕一圈。",
+        "look": "回望池庭与库里；离寺后往JR嵯峨岚山。",
+        "photo": "约16:25离寺；不在最后受付时间才折返排云龙图。"
+      }
+    ],
+    "short": "约40–45分钟：正门 → 庭园受付 → 曹源池 → 原路回正门；省略百花苑长线与另收费建筑。",
+    "note": "庭园08:30–17:00，16:50停止受付。诸堂16:30停止受付；法堂云龙图16:20停止受付、16:30关闭。云龙图每日特开至12/6，若想看，15:15到达后先去法堂西侧受付，留15–20分钟，再走庭园；减少二条逛店。11月早朝7:30开放已结束，12/2按常规时间。"
   }
 };
 
-const ONSITE_DAYS={1:['tofukuji'],2:['shinnyodo','tenjuan','kiyomizu'],3:['eikando','philosopher'],4:['jojakkoji','houkyoin'],5:['rurikoin','rengeji','enkoji'],6:['isuien','narapark','ukimido']};
+const ONSITE_DAYS={1:['tofukuji'],2:['shinnyodo','nanzenji','tenjuan','kiyomizu'],3:['eikando','philosopher'],4:['jojakkoji','houkyoin','tenryuji'],5:['rurikoin','rengeji','enkoji'],6:['isuien','narapark','ukimido']};
 let onsiteSelected='tofukuji';
 function onsiteSequence(g){return `<div class="onsite-sequence" aria-label="建议游览顺序">${g.steps.map((s,i)=>`<span><b>${i+1}</b>${esc(s.name)}</span>`).join('')}</div><p class="onsite-caption">编号是本页建议顺序；境内图用于对照地标。无底图时仅示意先后，不代表比例或方位。</p>`}
 function renderOnsiteGuide(id,expanded=true){const g=ONSITE_GUIDES[id];if(!g)return '';return `<details class="onsite-guide" ${expanded?'open':''}><summary><span><small>${esc(g.date)}</small><strong>${esc(g.name)} · 景内怎么走</strong></span><span class="onsite-duration">${esc(g.duration)}<i>展开 / 收起</i></span></summary><div class="onsite-body"><div class="onsite-entry"><p><b>进入</b>${esc(g.entry)}</p><p><b>离开</b>${esc(g.exit)}</p></div><div class="onsite-layout"><div class="onsite-map-col">${g.map?`<button class="onsite-map-preview" data-onsitemap="${id}" aria-label="放大${esc(g.name)}官方境内图"><img src="assets/onsite/${g.map}.webp" alt="${esc(g.name)}境内图（官方来源），可放大；与下方步骤对照" loading="lazy"><span>境内图 · 点击放大 ⤢</span></button><p class="onsite-caption">${id==='philosopher'?'保胜会全段案内图；本次只走南端。':'境内图用于认地标；以名称对照下方步骤，按现场开放范围行走。'}</p>`:g.mapkey?mapMarkup(g.mapkey,g.name)+'<p class="onsite-caption">虚线为地标顺序；请沿实际道路走。</p>':`<div class="onsite-schematic"><small>游览顺序示意 · 非方位地图</small>${g.steps.map((s,i)=>`<div><b>${i+1}</b><span>${esc(s.name)}</span></div>`).join('')}</div>`}${g.map?onsiteSequence(g):''}<div class="onsite-short"><b>想轻松一点</b><p>${esc(g.short)}</p></div></div><ol class="onsite-steps">${g.steps.map((s,i)=>`<li><div class="onsite-step-head"><b>${i+1}</b><h4>${esc(s.name)}</h4><span>${esc(s.time)}</span></div><p><strong>怎么走</strong>${esc(s.walk)}</p><p><strong>看什么</strong>${esc(s.look)}</p><p class="onsite-photo"><strong>停留 / 拍摄</strong>${esc(s.photo)}</p></li>`).join('')}</ol></div><div class="onsite-note">${esc(g.note)}</div><div class="onsite-sources"><span>依据 · ${esc(g.checked||'11/27')}核对</span>${g.sources.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)} ↗</a>`).join('')}</div></div></details>`}

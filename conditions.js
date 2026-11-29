@@ -419,11 +419,11 @@ const TEMPLE_NOTICES = [
     "url": "https://www.kiyomizudera.or.jp/event/yakan.php"
   },
   {
-    "id": "nanzen",
+    "id": "nanzenji",
     "name": "南禅寺",
     "type": "普通日间现场购票",
-    "date": "12/1",
-    "text": "12月08:40–16:30，16:10停止受付；方丈、三门各¥600。南禅院仅11/1–11/30临时开放，法堂内阵仅11/16–11/29（11/26除外），12/2不列入游览范围。",
+    "date": "11/30",
+    "text": "已加入11/30天授庵之前，默认三门外观→法堂外观→水路阁，约50分钟。普通付费拝观08:40–17:00，16:40停止受付；三门、方丈各¥600。南禅院限时公开11/30结束，想进须另加25–35分钟并减少购物；法堂内阵特开已结束。",
     "url": "https://www.nanzenji.or.jp/information/202609024"
   },
   {
@@ -441,6 +441,14 @@ const TEMPLE_NOTICES = [
     "date": "11/18–12/8",
     "text": "JR东海夜间专场17:30–19:30，19:00停止受付，¥1,200/人。11/30已安排清水寺末场，不叠加；若另一天选择夜场，须先核对余位和返程交通。",
     "url": "https://souda-kyoto.jp/plan/autumn_sp/index.html"
+  },
+  {
+    "id": "tenryuji",
+    "name": "天龙寺",
+    "type": "普通个人现场购票",
+    "date": "12/2",
+    "text": "庭园¥500，08:30–17:00，16:50停止受付；诸堂加¥300，16:30停止受付。云龙图秋季每日特开至12/6，另¥500，16:20停止受付。安排15:15入寺，早朝7:30开放不适用本日。",
+    "url": "https://www.tenryuji.com/visit/"
   }
 ];
 function conditionsSource(url, label) {

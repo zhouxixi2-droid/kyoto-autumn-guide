@@ -10,7 +10,7 @@ MAP_POINTS.hankyu={name:'阪急梅田本店',lat:34.703,lng:135.4988,url:'https:
 Object.assign(MAP_POINTS,{cocon:{name:'COCON烏丸 · LISN／ACTUS',lat:35.0028,lng:135.7598,url:'https://coconkarasuma.com/'},shinpuhkan:{name:'新风馆 · TN／咖啡',lat:35.0084,lng:135.7596,url:'https://shinpuhkan.jp/access/'}});
 const MAP_ROUTES={
  'tofukuji-shijo':{points:['tofust','tofukuji','gion'],lines:[['tofust','tofukuji'],['tofust','gion']]},
- 'd3-shopping':{points:['shinnyodo','tenjuan','cocon','kiyomizu'],lines:[['shinnyodo','tenjuan'],['tenjuan','cocon','kiyomizu']]},
+ 'd3-shopping':{points:['shinnyodo','nanzenji','tenjuan','cocon','kiyomizu'],lines:[['shinnyodo','nanzenji','tenjuan'],['tenjuan','cocon','kiyomizu']]},
  'd4-shopping':{points:['eikando','philosopher','shinpuhkan'],lines:[['eikando','philosopher'],['philosopher','shinpuhkan']]},
  'tofukuji-shop':{points:['tofust','tofukuji','osaka','hankyu','lucua'],lines:[['tofust','tofukuji'],['osaka','hankyu','lucua']]},
  nara29:{points:['naraStation','isuien','narapark','nandaimon','ukimido'],lines:[['naraStation','isuien','naraWest','narapark','naraWest','nandaimon','asajigahara','ukimido','naraStation']]},
@@ -21,7 +21,7 @@ const MAP_ROUTES={
  osaka:{points:['castle','osaka','doton','namba'],lines:[['castle','osaka','doton','namba']]},
  d3:{points:['shinnyodo','tenjuan','kiyomizu'],lines:[['shinnyodo','tenjuan','kiyomizu']]},
  d4:{points:['osaka','keage','eikando','philosopher'],lines:[['osaka','keage','eikando','philosopher']]},
- d5:{points:['sagajr','jojakkoji','houkyoin','umahori','sagano','torsaga'],lines:[['sagajr','jojakkoji','houkyoin','sagajr'],['sagajr','umahori','sagano'],['sagano','torsaga']]},
+ d5:{points:['sagajr','jojakkoji','houkyoin','umahori','sagano','torsaga','tenryuji'],lines:[['sagajr','jojakkoji','houkyoin','sagajr'],['sagajr','umahori','sagano'],['sagano','torsaga'],['torsaga','tenryuji','sagajr']]},
  d6:{points:['rurikoin','rengeji','miyake','enkoji','ichijoji'],lines:[['rurikoin','rengeji','miyake','ichijoji','enkoji']]},
  d7:{points:['kyoto','tofust','tofukuji','inari'],lines:[['kyoto','tofust','tofukuji'],['tofust','inari']]},
  base:{points:['hotel','oike','keage','kyoto','rurikoin','enkoji','sagajr','tofukuji'],lines:[['hotel','oike','kyoto'],['oike','keage'],['kyoto','sagajr'],['kyoto','tofukuji'],['hotel','rurikoin']]},
