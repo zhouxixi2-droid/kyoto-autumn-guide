@@ -463,7 +463,7 @@ function foliageForecast(p) {
 function renderDayConditions(day) {
   const note = DAY_CONDITIONS[day.date];
   if (!note) return '';
-  return `<aside class="day-conditions"><div class="conditions-label"><strong>红叶 · 天气</strong><button data-view="conditions">${esc(CONDITIONS_UPDATED.slice(5).replace('-', '/'))} 更新 ↗</button></div><p><span>红叶</span>${esc(note.leaf)}</p><p><span>天气</span>${esc(note.weather)}</p></aside>`;
+  return `<aside class="day-conditions"><div class="conditions-label"><strong>红叶 · 天气</strong><button data-view="conditions">${esc(CONDITIONS_UPDATED.slice(5).replace('-', '/'))} 更新 ↗</button></div><p><span>红叶</span>${esc(note.leaf)}</p><p><span>天气</span>${esc(weatherSummary(day.date)||note.weather)}</p></aside>${renderDetailedWeather(day.date)}`;
 }
 function renderPlaceConditions(id) {
   const p = FOLIAGE.find(x => x.id === (id === 'sagano' ? 'hozukyo' : id));
@@ -473,8 +473,8 @@ function renderPlaceConditions(id) {
 function renderConditions() {
   $('#content').innerHTML = `
     <section class="conditions-page" aria-labelledby="conditions-title">
-      <div class="section-top"><div><p class="kicker">AUTUMN WATCH / 2026</p><h2 id="conditions-title">红叶与天气</h2></div><time class="snapshot-date" datetime="${CONDITIONS_UPDATED}">11 月 28 日更新</time></div>
-      <p class="conditions-intro">11/29东福寺＋四条 · 京都11/30—12/3 · 12/4奈良 · 全程大阪住宿 · 天气11/28核对；红叶实况日期见各行</p>
+      <div class="section-top"><div><p class="kicker">AUTUMN WATCH / 2026</p><h2 id="conditions-title">红叶与天气</h2></div><time class="snapshot-date" datetime="${CONDITIONS_UPDATED}">红叶11/28 · 天气${esc(weatherStamp(weatherSnapshot.updatedAt))}</time></div>
+      <p class="conditions-intro">11/29东福寺＋四条 · 京都11/30—12/3 · 12/4奈良 · 全程大阪住宿 · 天气${esc(weatherStamp(weatherSnapshot.updatedAt))}核对；红叶实况日期见各行</p>
       <div class="conditions-highlights">
         <article class="condition-card tone-steady"><h3>11/30 · 洛东与清水寺</h3><p>真如堂、天授庵、清水寺已报见頃。保留日间两寺和清水寺夜间末场。</p><button data-goday="2">查看当天 ↗</button></article>
         <article class="condition-card tone-steady"><h3>12/1 · 永观堂</h3><p>11/26仍报见頃。建议提前一天，岚山两寺并到12/2，与小火车衔接。</p><button data-goday="3">查看当天 ↗</button></article>
@@ -487,15 +487,7 @@ function renderConditions() {
       <div class="section-top conditions-section-head"><h3>逐景点近况</h3><span class="subtle">实况日期见各行 · 行程判断为本手册建议</span></div>
       <div class="foliage-scroll"><table class="foliage-table"><caption class="visually-hidden">景点红叶实况、预测和到访建议</caption><thead><tr><th>景点 / 到访</th><th>最新实况</th><th>日期预测</th><th>行程建议</th></tr></thead><tbody>${FOLIAGE.map(p => `<tr><th scope="row">${PLACES.some(x=>x.id===p.id)?`<button data-place="${p.id}">${esc(p.name)} ↗</button>`:esc(p.name)}<small>${esc(p.visit)} 到访</small></th><td><strong>${esc(p.status)}</strong><small>${esc(p.observed)} · ${conditionsSource(p.url,p.provider)}</small></td><td>${esc(foliageForecast(p))}<small>${p.forecastUrl ? conditionsSource(p.forecastUrl,'Weathernews · '+p.forecastChecked+'复核') : '以现场照片与官网复核'}</small></td><td><span class="condition-tag tone-${p.tone}">${esc(p.tag)}</span><p>${esc(p.advice)}</p></td></tr>`).join('')}</tbody></table></div>
       <p class="conditions-footnote">实况日期见各行。落叶起点为预估，各庭园与坡向进度不同。景点配图为往年实拍。</p>
-      <div class="conditions-section-head section-top"><h3>天气</h3><span class="subtle">日本当地时间</span></div>
-      <div class="weather-grid"><article class="weather-card"><h3>奈良 · 12/4</h3><p>气象厅11/28 17:00发布：奈良18/9°C，多云间晴，全天降雨30%（B）；尚无当天小时概率。上午先游依水园，下午回大阪。</p><small>${conditionsSource('https://www.jma.go.jp/bosai/forecast/data/forecast/290000.json','气象厅 · 奈良')}</small></article>
-        <article class="weather-card"><h3>京都 · 气象厅新版预报</h3><p>11/28 17:00日本时间发布：11/29京都11/6°C，午后降雨30%；11/30晴间多云16/4°C、10%；12/1晴间多云19/8°C、20%；12/2晴间多云18/9°C、20%；12/3阴17/9°C、40%。</p><small>${conditionsSource(FOLIAGE_SOURCES.jma,'气象厅 · 京都')}</small></article>
-        <article class="weather-card"><h3>大阪与返程 · 气象厅</h3><p>11/28 17:00发布：11/29大阪14/9°C，午后与晚间10%；12/5大阪18/12°C、50%，可信度C、仍可变化。这里是大阪市／府数据，不是关西机场逐小时点位预报。</p><small>${conditionsSource('https://www.jma.go.jp/bosai/forecast/data/forecast/270000.json','气象厅 · 大阪')}</small></article>
-      </div>
-      <details class="conditions-details" open><summary>逐日天气 · 11/28—12/5（气象厅）</summary>
-      <div class="foliage-scroll"><table class="weather-table"><thead><tr><th>日期</th><th>地区</th><th>最高 / 最低</th><th>降雨概率</th><th>准备</th></tr></thead><tbody>
-      ${Object.entries(TRIP_WEATHER).map(([date,[region,hi,lo,rain,confidence,action]]) => `<tr><td>${esc(date)}</td><td>${esc(region)}</td><td>${hi} / ${lo}°C</td><td>${rain}%${confidence ? ' · '+confidence : ''}</td><td>${esc(action)}</td></tr>`).join('')}
-      </tbody></table></div><p class="conditions-footnote">11/29—12/5取气象厅11/28 17:00；11/28抵达参考保留11:00预报。11/29表中概率取京都12–18时，12/4取奈良全天。11/28和12/5为大阪市／府参考，非机场点位；远期可信度A较高、C较低。</p></details>
+      ${renderWeatherHub()}
       <details class="conditions-details"><summary>旅行期常年气温 · 打包参考</summary><div class="foliage-scroll"><table class="weather-table"><thead><tr><th>地区</th><th>时段</th><th>平均日最高</th><th>平均日最低</th></tr></thead><tbody><tr><td>京都</td><td>11 月下旬</td><td>15.3°C</td><td>6.5°C</td></tr><tr><td>京都</td><td>12 月上旬</td><td>13.3°C</td><td>4.7°C</td></tr><tr><td>大阪</td><td>11 月下旬</td><td>15.9°C</td><td>8.4°C</td></tr><tr><td>大阪</td><td>12 月上旬</td><td>13.9°C</td><td>6.7°C</td></tr></tbody></table></div><p class="conditions-footnote">1991—2020 常年值，非本次旅行逐日预报。${conditionsSource(FOLIAGE_SOURCES.kyoto,'京都')} · ${conditionsSource(FOLIAGE_SOURCES.osaka,'大阪')}</p></details>
       <div class="utility-grid conditions-utilities"><div class="utility"><div class="label">随身</div><p>保暖中层＋防风外套；夜枫、峡谷加围巾，书院带厚袜。小伞与防滑步行鞋。</p></div><div class="utility"><div class="label">风雨 / 叶量不足</div><p>强风雨前优先看树上红叶；雨后看落叶与池景。晚红叶备选：下鸭神社糺之森、建仁寺潮音庭；先看当期照片再决定。</p></div><div class="utility"><div class="label">复核时间</div><p>出门前查逐小时降雨。11/29重点看东福寺午后天气与入场；12/4复核奈良叶量与小时降雨；12/5重点看关西机场上午。</p></div></div>
       ${renderTempleAnnouncements()}
