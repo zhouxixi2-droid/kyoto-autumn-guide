@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T10:23:18+09:00",
+  "updatedAt": "2026-11-30T08:13:22+09:00",
   "timezone": "Asia/Tokyo",
   "days": {
     "11.29": {
@@ -44,18 +44,18 @@
             "weather": "多云",
             "temp": 7.5,
             "pop": null,
-            "rain": 0.0,
+            "rain": 0,
             "wind": "西",
-            "speed": 2.0
+            "speed": 2
           },
           {
             "time": "10:00",
             "weather": "小雨",
-            "temp": 8.0,
+            "temp": 8,
             "pop": null,
             "rain": 0.1,
             "wind": "北西",
-            "speed": 2.0
+            "speed": 2
           },
           {
             "time": "11:00",
@@ -64,7 +64,7 @@
             "pop": 50,
             "rain": 0.3,
             "wind": "北西",
-            "speed": 3.0
+            "speed": 3
           },
           {
             "time": "12:00",
@@ -73,7 +73,7 @@
             "pop": 50,
             "rain": 0.3,
             "wind": "北北西",
-            "speed": 3.0
+            "speed": 3
           },
           {
             "time": "13:00",
@@ -82,7 +82,7 @@
             "pop": 50,
             "rain": 0.4,
             "wind": "北北西",
-            "speed": 3.0
+            "speed": 3
           },
           {
             "time": "14:00",
@@ -91,79 +91,79 @@
             "pop": 50,
             "rain": 0.2,
             "wind": "北北西",
-            "speed": 3.0
+            "speed": 3
           },
           {
             "time": "15:00",
             "weather": "晴",
-            "temp": 11.0,
+            "temp": 11,
             "pop": 40,
-            "rain": 0.0,
+            "rain": 0,
             "wind": "北西",
-            "speed": 3.0
+            "speed": 3
           },
           {
             "time": "16:00",
             "weather": "晴",
             "temp": 10.5,
             "pop": 20,
-            "rain": 0.0,
+            "rain": 0,
             "wind": "北西",
-            "speed": 3.0
+            "speed": 3
           },
           {
             "time": "17:00",
             "weather": "晴",
-            "temp": 9.0,
+            "temp": 9,
             "pop": 10,
-            "rain": 0.0,
+            "rain": 0,
             "wind": "北西",
-            "speed": 2.0
+            "speed": 2
           },
           {
             "time": "18:00",
             "weather": "晴",
             "temp": 8.5,
             "pop": 20,
-            "rain": 0.0,
+            "rain": 0,
             "wind": "西北西",
-            "speed": 1.0
+            "speed": 1
           },
           {
             "time": "19:00",
             "weather": "晴",
             "temp": 7.9,
             "pop": 10,
-            "rain": 0.0,
+            "rain": 0,
             "wind": "西北西",
-            "speed": 1.0
+            "speed": 1
           },
           {
             "time": "20:00",
             "weather": "晴",
             "temp": 7.2,
             "pop": 10,
-            "rain": 0.0,
+            "rain": 0,
             "wind": "北北西",
-            "speed": 1.0
+            "speed": 1
           },
           {
             "time": "21:00",
             "weather": "晴",
             "temp": 6.5,
             "pop": 10,
-            "rain": 0.0,
+            "rain": 0,
             "wind": "北北西",
-            "speed": 1.0
+            "speed": 1
           },
           {
             "time": "22:00",
             "weather": "晴",
             "temp": 6.2,
             "pop": 10,
-            "rain": 0.0,
+            "rain": 0,
             "wind": "北西",
-            "speed": 1.0
+            "speed": 1
           }
         ],
         "sunrise": "06:44",
@@ -183,17 +183,13 @@
       "primary": {
         "source": "日本气象厅",
         "url": "https://www.jma.go.jp/bosai/forecast/data/forecast/260000.json",
-        "issuedAt": "2026-11-29T05:00:00+09:00",
-        "weather": "晴",
+        "issuedAt": "2026-11-30T05:00:00+09:00",
+        "weather": "晴，局部上午有雾",
         "high": "15",
-        "low": "4",
+        "low": null,
         "pop": null,
         "confidence": null,
         "periods": [
-          {
-            "time": "00–06",
-            "pop": "0"
-          },
           {
             "time": "06–12",
             "pop": "0"
@@ -214,145 +210,164 @@
       "hourly": {
         "source": "日本气象协会 tenki.jp",
         "url": "https://tenki.jp/forecast/6/29/6110/26100/1hour.html",
-        "issuedAt": "2026-11-29T10:00:00+09:00",
+        "issuedAt": "2026-11-30T07:00:00+09:00",
         "interval": "1小时",
         "rows": [
           {
+            "time": "07:00",
+            "weather": "晴",
+            "temp": 3.2,
+            "pop": null,
+            "rain": 0,
+            "wind": "北北西",
+            "speed": 1
+          },
+          {
+            "time": "08:00",
+            "weather": "晴",
+            "temp": 4.5,
+            "pop": 10,
+            "rain": 0,
+            "wind": "北北西",
+            "speed": 1
+          },
+          {
             "time": "09:00",
             "weather": "晴",
-            "temp": 7.1,
+            "temp": 6.4,
             "pop": 0,
-            "rain": 0.0,
-            "wind": "南南西",
-            "speed": 1.0
+            "rain": 0,
+            "wind": "南東",
+            "speed": 1
           },
           {
             "time": "10:00",
             "weather": "晴",
-            "temp": 9.3,
+            "temp": 8.9,
             "pop": 0,
-            "rain": 0.0,
+            "rain": 0,
             "wind": "南",
-            "speed": 1.0
+            "speed": 1
           },
           {
             "time": "11:00",
             "weather": "晴",
-            "temp": 11.3,
+            "temp": 11,
             "pop": 0,
-            "rain": 0.0,
+            "rain": 0,
             "wind": "南南西",
-            "speed": 1.0
+            "speed": 1
           },
           {
             "time": "12:00",
             "weather": "晴",
-            "temp": 12.9,
+            "temp": 12.6,
             "pop": 0,
-            "rain": 0.0,
+            "rain": 0,
             "wind": "南南西",
-            "speed": 2.0
+            "speed": 2
           },
           {
             "time": "13:00",
             "weather": "晴",
-            "temp": 14.4,
+            "temp": 14.2,
             "pop": 0,
-            "rain": 0.0,
+            "rain": 0,
             "wind": "南南西",
-            "speed": 2.0
+            "speed": 2
           },
           {
             "time": "14:00",
             "weather": "晴",
-            "temp": 15.4,
+            "temp": 15.2,
             "pop": 0,
-            "rain": 0.0,
+            "rain": 0,
             "wind": "南南西",
-            "speed": 3.0
+            "speed": 3
           },
           {
             "time": "15:00",
             "weather": "晴",
-            "temp": 15.6,
+            "temp": 15.4,
             "pop": 0,
-            "rain": 0.0,
+            "rain": 0,
             "wind": "南南西",
-            "speed": 2.0
+            "speed": 2
           },
           {
             "time": "16:00",
             "weather": "晴",
             "temp": 14.7,
             "pop": 0,
-            "rain": 0.0,
+            "rain": 0,
             "wind": "南南西",
-            "speed": 2.0
+            "speed": 2
           },
           {
             "time": "17:00",
             "weather": "晴",
-            "temp": 12.7,
+            "temp": 12.6,
             "pop": 0,
-            "rain": 0.0,
+            "rain": 0,
             "wind": "南",
-            "speed": 1.0
+            "speed": 1
           },
           {
             "time": "18:00",
             "weather": "晴",
-            "temp": 11.8,
+            "temp": 11.7,
             "pop": 10,
-            "rain": 0.0,
+            "rain": 0,
             "wind": "南東",
-            "speed": 1.0
+            "speed": 1
           },
           {
             "time": "19:00",
             "weather": "晴",
-            "temp": 11.3,
-            "pop": 10,
-            "rain": 0.0,
-            "wind": "東北東",
-            "speed": 1.0
+            "temp": 11.5,
+            "pop": 20,
+            "rain": 0,
+            "wind": "北東",
+            "speed": 1
           },
           {
             "time": "20:00",
             "weather": "晴",
-            "temp": 11.0,
-            "pop": 20,
-            "rain": 0.0,
-            "wind": "東北東",
-            "speed": 1.0
+            "temp": 11.1,
+            "pop": 10,
+            "rain": 0,
+            "wind": "北東",
+            "speed": 1
           },
           {
             "time": "21:00",
             "weather": "晴",
-            "temp": 10.8,
+            "temp": 10.9,
             "pop": 10,
-            "rain": 0.0,
+            "rain": 0,
             "wind": "北東",
-            "speed": 1.0
+            "speed": 1
           },
           {
             "time": "22:00",
             "weather": "晴",
-            "temp": 10.5,
-            "pop": 10,
-            "rain": 0.0,
-            "wind": "北東",
-            "speed": 1.0
+            "temp": 10.6,
+            "pop": 0,
+            "rain": 0,
+            "wind": "東北東",
+            "speed": 1
           }
         ],
         "sunrise": "06:45",
         "sunset": "16:46",
-        "note": "与气象厅为不同机构预报，分别列示；降水概率按该小时，雨量为mm/h。空概率表示源站未列，不等于0%。"
+        "note": "07–22时京都市分时预报；与气象厅为不同机构，分别列示。雨量mm/h，风速m/s；空概率表示源站未列，不等于0%。日出日落为京都市点位。"
       },
       "advice": [
-        "清晨较冷，真如堂开始时别只穿薄外套；午后可分层增减。",
-        "南禅寺、天授庵照原计划；17:30清水寺夜场带防风层和厚袜。"
+        "真如堂→南禅寺→天授庵、17:30清水寺夜场照原计划。气象厅11/30 05:00预报晴、局部上午有雾，06–24时各时段降雨概率均0%。本次气象厅未提供今日最低温，保持空值，不把重复最高温误作最低温。",
+        "气象协会11/30 07:00：09时6.4°C、15时15.4°C、18时11.7°C、21时10.9°C，所列小时雨量0mm/h、风1–3m/s。保暖中层加防风外套，午后减一层，夜枫重新穿上，书院备厚袜；小折伞备用。",
+        "警报核实：气象协会京都警报页截至11/29 23:49显示京都市未发布、龟冈市浓雾注意报（https://tenki.jp/bousai/warn/6/29/）。这是有时间戳的旧状态，不代表此刻或12/2状态；本次未确认气象厅实时警报，出发前再查。"
       ],
-      "scope": "市区／区域预报；不是寺院或山谷的实测温度。"
+      "scope": "京都市／府南部区域参考，并非寺院庭园、岚山坡地或八濑山谷的实测天气。"
     },
     "12.01": {
       "date": "2026-12-01",
@@ -360,11 +375,206 @@
       "primary": {
         "source": "日本气象厅",
         "url": "https://www.jma.go.jp/bosai/forecast/data/forecast/260000.json",
-        "issuedAt": "2026-11-28T17:00:00+09:00",
+        "issuedAt": "2026-11-30T05:00:00+09:00",
         "weather": "晴间多云",
         "high": "19",
-        "low": "8",
-        "pop": "20",
+        "low": "9",
+        "pop": null,
+        "confidence": null,
+        "periods": [
+          {
+            "time": "00–06",
+            "pop": "0"
+          },
+          {
+            "time": "06–12",
+            "pop": "0"
+          },
+          {
+            "time": "12–18",
+            "pop": "10"
+          },
+          {
+            "time": "18–24",
+            "pop": "10"
+          }
+        ],
+        "wind": "南西の風 後 北の風",
+        "rangeHigh": null,
+        "rangeLow": null
+      },
+      "hourly": {
+        "source": "日本气象协会 tenki.jp",
+        "url": "https://tenki.jp/forecast/6/29/6110/26100/1hour.html",
+        "issuedAt": "2026-11-30T07:00:00+09:00",
+        "interval": "1小时",
+        "rows": [
+          {
+            "time": "07:00",
+            "weather": "晴",
+            "temp": 7.5,
+            "pop": 0,
+            "rain": 0,
+            "wind": "北",
+            "speed": 1
+          },
+          {
+            "time": "08:00",
+            "weather": "晴",
+            "temp": 8.9,
+            "pop": 0,
+            "rain": 0,
+            "wind": "北西",
+            "speed": 1
+          },
+          {
+            "time": "09:00",
+            "weather": "晴",
+            "temp": 11.6,
+            "pop": 10,
+            "rain": 0,
+            "wind": "西南西",
+            "speed": 1
+          },
+          {
+            "time": "10:00",
+            "weather": "晴",
+            "temp": 13.7,
+            "pop": 10,
+            "rain": 0,
+            "wind": "南南西",
+            "speed": 1
+          },
+          {
+            "time": "11:00",
+            "weather": "晴",
+            "temp": 15.7,
+            "pop": 10,
+            "rain": 0,
+            "wind": "南南西",
+            "speed": 2
+          },
+          {
+            "time": "12:00",
+            "weather": "晴",
+            "temp": 17.2,
+            "pop": 20,
+            "rain": 0,
+            "wind": "南西",
+            "speed": 2
+          },
+          {
+            "time": "13:00",
+            "weather": "多云",
+            "temp": 19.5,
+            "pop": 20,
+            "rain": 0,
+            "wind": "南西",
+            "speed": 3
+          },
+          {
+            "time": "14:00",
+            "weather": "晴",
+            "temp": 19.8,
+            "pop": 20,
+            "rain": 0,
+            "wind": "西南西",
+            "speed": 3
+          },
+          {
+            "time": "15:00",
+            "weather": "晴",
+            "temp": 19.6,
+            "pop": 20,
+            "rain": 0,
+            "wind": "西南西",
+            "speed": 2
+          },
+          {
+            "time": "16:00",
+            "weather": "晴",
+            "temp": 17.8,
+            "pop": 20,
+            "rain": 0,
+            "wind": "西南西",
+            "speed": 2
+          },
+          {
+            "time": "17:00",
+            "weather": "多云",
+            "temp": 16.3,
+            "pop": 20,
+            "rain": 0,
+            "wind": "西南西",
+            "speed": 1
+          },
+          {
+            "time": "18:00",
+            "weather": "多云",
+            "temp": 15.2,
+            "pop": 20,
+            "rain": 0,
+            "wind": "北西",
+            "speed": 1
+          },
+          {
+            "time": "19:00",
+            "weather": "多云",
+            "temp": 14.6,
+            "pop": 20,
+            "rain": 0,
+            "wind": "北西",
+            "speed": 1
+          },
+          {
+            "time": "20:00",
+            "weather": "晴",
+            "temp": 13.9,
+            "pop": 10,
+            "rain": 0,
+            "wind": "北北西",
+            "speed": 1
+          },
+          {
+            "time": "21:00",
+            "weather": "晴",
+            "temp": 13.4,
+            "pop": 10,
+            "rain": 0,
+            "wind": "北北西",
+            "speed": 2
+          },
+          {
+            "time": "22:00",
+            "weather": "晴",
+            "temp": 12.8,
+            "pop": 0,
+            "rain": 0,
+            "wind": "北北西",
+            "speed": 1
+          }
+        ],
+        "sunrise": "06:46",
+        "sunset": "16:45",
+        "note": "07–22时京都市分时预报；与气象厅为不同机构，分别列示。雨量mm/h，风速m/s；空概率表示源站未列，不等于0%。日出日落为京都市点位。"
+      },
+      "advice": [
+        "永观堂→哲学之道南段→新风馆照原计划，保留午后大阪酒店安排。气象厅11/30 05:00预报19/9°C，午后及晚间各时段10%；不同机构的小时概率另列，不相互覆盖。",
+        "早晚加外套，中午步行可减层，轻便折伞备用；分时雨量暂为0mm/h，不等于全天绝无阵雨。当天警报需临行核实。"
+      ],
+      "scope": "京都市／府南部区域参考，并非寺院庭园、岚山坡地或八濑山谷的实测天气。"
+    },
+    "12.02": {
+      "date": "2026-12-02",
+      "region": "京都市／府南部",
+      "primary": {
+        "source": "日本气象厅",
+        "url": "https://www.jma.go.jp/bosai/forecast/data/forecast/260000.json",
+        "issuedAt": "2026-11-29T17:00:00+09:00",
+        "weather": "晴间多云",
+        "high": "19",
+        "low": "9",
+        "pop": "10",
         "confidence": "A",
         "periods": [],
         "wind": null,
@@ -373,160 +583,209 @@
           "21"
         ],
         "rangeLow": [
-          "7",
-          "9"
+          "6",
+          "10"
         ]
       },
       "hourly": {
         "source": "日本气象协会 tenki.jp",
         "url": "https://tenki.jp/forecast/6/29/6110/26100/1hour.html",
-        "issuedAt": "2026-11-29T10:00:00+09:00",
+        "issuedAt": "2026-11-30T07:00:00+09:00",
         "interval": "1小时",
         "rows": [
           {
+            "time": "07:00",
+            "weather": "多云",
+            "temp": 7.4,
+            "pop": 20,
+            "rain": 0,
+            "wind": "北",
+            "speed": 1
+          },
+          {
+            "time": "08:00",
+            "weather": "多云",
+            "temp": 8.7,
+            "pop": 20,
+            "rain": 0,
+            "wind": "北",
+            "speed": 1
+          },
+          {
             "time": "09:00",
-            "weather": "晴",
-            "temp": 11.2,
-            "pop": 0,
-            "rain": 0.0,
-            "wind": "南西",
-            "speed": 1.0
+            "weather": "多云",
+            "temp": 10.5,
+            "pop": 20,
+            "rain": 0,
+            "wind": "南東",
+            "speed": 1
           },
           {
             "time": "10:00",
             "weather": "晴",
-            "temp": 13.3,
-            "pop": 0,
-            "rain": 0.0,
-            "wind": "南南西",
-            "speed": 1.0
+            "temp": 12.4,
+            "pop": 10,
+            "rain": 0,
+            "wind": "南東",
+            "speed": 1
           },
           {
             "time": "11:00",
             "weather": "晴",
-            "temp": 15.3,
+            "temp": 14.9,
             "pop": 0,
-            "rain": 0.0,
-            "wind": "南南西",
-            "speed": 1.0
+            "rain": 0,
+            "wind": "南",
+            "speed": 1
           },
           {
             "time": "12:00",
             "weather": "晴",
-            "temp": 17.0,
+            "temp": 16.5,
             "pop": 0,
-            "rain": 0.0,
-            "wind": "南西",
-            "speed": 2.0
+            "rain": 0,
+            "wind": "南",
+            "speed": 1
           },
           {
             "time": "13:00",
             "weather": "晴",
-            "temp": 18.9,
-            "pop": 10,
-            "rain": 0.0,
-            "wind": "南西",
-            "speed": 3.0
+            "temp": 18.4,
+            "pop": 0,
+            "rain": 0,
+            "wind": "南",
+            "speed": 1
           },
           {
             "time": "14:00",
             "weather": "晴",
-            "temp": 19.2,
-            "pop": 10,
-            "rain": 0.0,
-            "wind": "西南西",
-            "speed": 3.0
+            "temp": 19,
+            "pop": 0,
+            "rain": 0,
+            "wind": "南",
+            "speed": 1
           },
           {
             "time": "15:00",
             "weather": "晴",
-            "temp": 19.0,
-            "pop": 10,
-            "rain": 0.0,
-            "wind": "西南西",
-            "speed": 2.0
+            "temp": 18.9,
+            "pop": 0,
+            "rain": 0,
+            "wind": "南",
+            "speed": 1
           },
           {
             "time": "16:00",
             "weather": "晴",
-            "temp": 17.4,
-            "pop": 10,
-            "rain": 0.0,
-            "wind": "西南西",
-            "speed": 2.0
+            "temp": 17.5,
+            "pop": 0,
+            "rain": 0,
+            "wind": "南",
+            "speed": 1
           },
           {
             "time": "17:00",
             "weather": "晴",
-            "temp": 15.9,
-            "pop": 10,
-            "rain": 0.0,
-            "wind": "西",
-            "speed": 1.0
+            "temp": 15.7,
+            "pop": 0,
+            "rain": 0,
+            "wind": "南東",
+            "speed": 1
           },
           {
             "time": "18:00",
             "weather": "晴",
-            "temp": 14.9,
-            "pop": 10,
-            "rain": 0.0,
-            "wind": "北西",
-            "speed": 1.0
+            "temp": 14.7,
+            "pop": 0,
+            "rain": 0,
+            "wind": "東北東",
+            "speed": 1
           },
           {
             "time": "19:00",
             "weather": "晴",
-            "temp": 14.1,
-            "pop": 20,
-            "rain": 0.0,
-            "wind": "北西",
-            "speed": 1.0
+            "temp": 13.9,
+            "pop": 0,
+            "rain": 0,
+            "wind": "北東",
+            "speed": 1
           },
           {
             "time": "20:00",
             "weather": "晴",
-            "temp": 13.3,
-            "pop": 20,
-            "rain": 0.0,
-            "wind": "北北西",
-            "speed": 1.0
+            "temp": 13,
+            "pop": 0,
+            "rain": 0,
+            "wind": "北東",
+            "speed": 1
           },
           {
             "time": "21:00",
             "weather": "晴",
-            "temp": 12.9,
-            "pop": 10,
-            "rain": 0.0,
-            "wind": "北北西",
-            "speed": 1.0
+            "temp": 12.3,
+            "pop": 0,
+            "rain": 0,
+            "wind": "北北東",
+            "speed": 1
           },
           {
             "time": "22:00",
             "weather": "晴",
-            "temp": 12.3,
-            "pop": 10,
-            "rain": 0.0,
-            "wind": "北北西",
-            "speed": 1.0
+            "temp": 11.9,
+            "pop": 0,
+            "rain": 0,
+            "wind": "北北東",
+            "speed": 1
           }
         ],
-        "sunrise": "06:46",
+        "sunrise": "06:47",
         "sunset": "16:45",
-        "note": "与气象厅为不同机构预报，分别列示；降水概率按该小时，雨量为mm/h。空概率表示源站未列，不等于0%。"
+        "note": "07–22时京都市分时预报；与气象厅为不同机构，分别列示。雨量mm/h，风速m/s；空概率表示源站未列，不等于0%。日出日落为京都市点位。"
       },
       "advice": [
-        "永观堂与哲学之道南段以晴间多云为主，上午偏凉、中午回暖。",
-        "新风馆午餐后回大阪；早晚与午间温差大。"
+        "常寂光寺→宝筐院，14:30龟冈→14:56嵯峨小火车、15:15天龙寺保留，建议14:00抵达小火车龟冈站。气象厅周预报19/9°C、降雨10%、可信度A。",
+        "龟冈站周边补充参考：气象协会龟冈市11/30 07:00发布，12/2的13时19.1°C／南风1m/s、14时19.6°C／南风2m/s、15时19.3°C／南风1m/s，均晴、降雨0%、雨量0mm/h。来源：https://tenki.jp/forecast/6/29/6110/26206/1hour.html 。这是龟冈市预报，并非保津峡车厢或峡谷实测风温。",
+        "早晨寺院步行加中层，小火车备防风外套；带小折伞、防滑鞋。11/29的龟冈浓雾注意报不能外推至12/2，乘车当日再核实警报与运行信息。"
       ],
-      "scope": "市区／区域预报；不是寺院或山谷的实测温度。"
+      "scope": "京都市／府南部区域参考，并非寺院庭园、岚山坡地或八濑山谷的实测天气。"
     },
-    "12.02": {
-      "date": "2026-12-02",
+    "12.03": {
+      "date": "2026-12-03",
       "region": "京都市／府南部",
       "primary": {
         "source": "日本气象厅",
         "url": "https://www.jma.go.jp/bosai/forecast/data/forecast/260000.json",
-        "issuedAt": "2026-11-28T17:00:00+09:00",
+        "issuedAt": "2026-11-29T17:00:00+09:00",
+        "weather": "多云",
+        "high": "17",
+        "low": "10",
+        "pop": "40",
+        "confidence": "C",
+        "periods": [],
+        "wind": null,
+        "rangeHigh": [
+          "14",
+          "19"
+        ],
+        "rangeLow": [
+          "8",
+          "12"
+        ]
+      },
+      "hourly": null,
+      "advice": [
+        "保留瑠璃光院10:00、莲华寺及圆光寺15:00的现有行程与预约。气象厅周预报17/10°C、降雨40%，可信度由B转为C，具体降雨时段尚不确定。",
+        "带折伞或轻便雨衣、防滑鞋和保暖层；八濑山谷体感可能比市区冷。若实际下雨，缩短无预约的露天坡路段，预约场次不作变更。无逐小时雨量、风速及当日警报结论，临近再补。"
+      ],
+      "scope": "本次仅核实到日预报；尚无可核实的逐小时气温、降雨量、风速及该日点位日出日落，临近再补。"
+    },
+    "12.04": {
+      "date": "2026-12-04",
+      "region": "奈良市／县",
+      "primary": {
+        "source": "日本气象厅",
+        "url": "https://www.jma.go.jp/bosai/forecast/data/forecast/290000.json",
+        "issuedAt": "2026-11-29T17:00:00+09:00",
         "weather": "晴间多云",
         "high": "18",
         "low": "9",
@@ -536,38 +795,7 @@
         "wind": null,
         "rangeHigh": [
           "16",
-          "20"
-        ],
-        "rangeLow": [
-          "7",
-          "10"
-        ]
-      },
-      "hourly": null,
-      "advice": [
-        "上午常寂光寺、宝筐院；14:30小火车、15:15天龙寺保留。",
-        "这里是京都市／府南部预报，不是龟冈与保津峡点位；峡谷另查风雨，备防风外套。",
-        "二条逛店为天龙寺后自选，约17:20起；不挤占小火车到站缓冲。"
-      ],
-      "scope": "市区／区域预报；不是寺院或山谷的实测温度。"
-    },
-    "12.03": {
-      "date": "2026-12-03",
-      "region": "京都市／府南部",
-      "primary": {
-        "source": "日本气象厅",
-        "url": "https://www.jma.go.jp/bosai/forecast/data/forecast/260000.json",
-        "issuedAt": "2026-11-28T17:00:00+09:00",
-        "weather": "多云",
-        "high": "17",
-        "low": "9",
-        "pop": "40",
-        "confidence": "B",
-        "periods": [],
-        "wind": null,
-        "rangeHigh": [
-          "15",
-          "19"
+          "21"
         ],
         "rangeLow": [
           "7",
@@ -576,40 +804,10 @@
       },
       "hourly": null,
       "advice": [
-        "瑠璃光院10:00、圆光寺15:00预约保留；预计阴天，带折伞。",
-        "雨天省略陡坡、后山和额外散步，优先书院看庭；洛北实际比市中心更冷的可能性需临近复核。"
+        "奈良依水园→大仏池→南大门→浮见堂、下午返回大阪照原安排。气象厅奈良周预报18/9°C、降雨20%、可信度A，较原30%／B更稳定。",
+        "早晨及池边保留外套，步行可分层增减，折伞备用。远期逐小时气温、雨量、风速、日出日落和当日警报尚未核实，不用京都小时预报代替奈良。"
       ],
-      "scope": "市区／区域预报；不是寺院或山谷的实测温度。"
-    },
-    "12.04": {
-      "date": "2026-12-04",
-      "region": "奈良市／县",
-      "primary": {
-        "source": "日本气象厅",
-        "url": "https://www.jma.go.jp/bosai/forecast/data/forecast/290000.json",
-        "issuedAt": "2026-11-28T17:00:00+09:00",
-        "weather": "多云间晴",
-        "high": "18",
-        "low": "9",
-        "pop": "30",
-        "confidence": "B",
-        "periods": [],
-        "wind": null,
-        "rangeHigh": [
-          "16",
-          "21"
-        ],
-        "rangeLow": [
-          "6",
-          "10"
-        ]
-      },
-      "hourly": null,
-      "advice": [
-        "奈良上午依水园、大仏池与公园，午后返回大阪。",
-        "仍是远期日预报；池边风、分时降雨等到短期预报发布后再更新。"
-      ],
-      "scope": "区域预报，具体点位与风口可能不同。"
+      "scope": "本次仅核实到日预报；尚无可核实的逐小时气温、降雨量、风速及该日点位日出日落，临近再补。"
     },
     "12.05": {
       "date": "2026-12-05",
@@ -617,29 +815,29 @@
       "primary": {
         "source": "日本气象厅",
         "url": "https://www.jma.go.jp/bosai/forecast/data/forecast/270000.json",
-        "issuedAt": "2026-11-28T17:00:00+09:00",
-        "weather": "多云时有雨",
+        "issuedAt": "2026-11-29T17:00:00+09:00",
+        "weather": "多云",
         "high": "18",
         "low": "12",
-        "pop": "50",
-        "confidence": "C",
+        "pop": "40",
+        "confidence": "B",
         "periods": [],
         "wind": null,
         "rangeHigh": [
-          "16",
+          "17",
           "21"
         ],
         "rangeLow": [
-          "8",
-          "14"
+          "9",
+          "13"
         ]
       },
       "hourly": null,
       "advice": [
-        "大阪退房至关西机场，目标10:30左右抵达。",
-        "大阪市／府参考不能代替机场点位；出发前核对KIX风雨及HARUKA运行。"
+        "最后旅行日：保留大阪→关西机场、目标10:30到机场、13:45航班。气象厅大阪周预报多云18/12°C、降雨40%、可信度B；这是大阪区域参考，不是关西机场点位预报。",
+        "机场逐小时降雨量、风速、日出日落及当日警报尚未核实。带便携雨具和外套，前一晚及出发早晨复核机场天气、铁路与航班运行，避免临时增加市区停留。"
       ],
-      "scope": "区域预报，具体点位与风口可能不同。"
+      "scope": "本次仅核实到日预报；尚无可核实的逐小时气温、降雨量、风速及该日点位日出日落，临近再补。 大阪市／府仅作机场行程的区域参考，不能据此判断关西机场风况。"
     }
   }
 }
