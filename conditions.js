@@ -32,7 +32,7 @@ const FOLIAGE = [
     "fall": "12/05",
     "tone": "steady",
     "tag": "窗口较合适",
-    "advice": "较旧记录已推进到11/27，仍为见頃、七至八成变色；预测12/5左右开始落叶不变。11/30夜场末日继续保留。",
+    "advice": "较旧记录已推进到11/27，仍为见頃、七至八成变色；预测12/5左右开始落叶不变。11/30清水寺已移出本次路线；该红叶记录仅保留参考。",
     "url": "https://weathernews.jp/koyo/spot/26112/",
     "provider": "Weathernews",
     "forecastUrl": "https://weathernews.jp/koyo/spot/26112/",
@@ -282,7 +282,7 @@ const FOLIAGE = [
     "provider": "JR东海·现场实拍"
   }
 ];
-const DAY_CONDITIONS = {
+const DAY_CONDITIONS={
   "11.28": {
     "leaf": "晚间抵达，入住大阪休息。",
     "weather": "气象厅11/28 11:00：大阪市／府（抵达参考） 19/—°C，降雨概率30%（晚间）。18–24时30%；西风偏强。市区温度不等同机场实测。"
@@ -292,12 +292,12 @@ const DAY_CONDITIONS = {
     "weather": "气象厅11/28 17:00：京都市／南部 → 大阪 11/6°C，降雨30%（京都午后）。京都06–12时60%、12–18时30%、18–24时10%；梅田14/9°C，午后与晚间10%。"
   },
   "11.30": {
-    "leaf": "真如堂、南禅寺、天授庵的JR实拍仍截至11/26见頃；清水寺有11/27七至八成变色记录。保留夜场末日。",
-    "weather": "气象厅11/28 17:00：京都市／南部 16/4°C，降雨10%。晴间多云；清水寺夜场注意保暖。"
+    "leaf": "真如堂、南禅寺、天授庵与永观堂合并11/30；沿用各景点原来源日期，未冒充新增红叶实拍。清水寺不去。",
+    "weather": "气象厅11/28 17:00：京都市／南部 16/4°C，降雨10%。晴间多云；永观堂后按体力自选逛店。"
   },
   "12.01": {
-    "leaf": "永观堂11/26已见頃，建议提前一天；下午留给换酒店与休息。",
-    "weather": "气象厅11/28 17:00：京都市／南部 19/8°C，降雨20%（A）。晴间多云；永观堂、哲学之道南段与新风馆。"
+    "leaf": "换酒店后改赴神户看海与市中心逛街，今天不安排京都红叶景点。",
+    "weather": "气象厅11/30 11:00：兵库南部／神户18/11°C，晴间多云，12–18及18–24时各10%；海边带防风层。"
   },
   "12.02": {
     "leaf": "宝筐院新记录为11/28七至八成变色，常寂光寺JR实拍为11/27见頃；天龙寺记录仍截至11/26。保留三寺与14:30小火车。",
@@ -316,7 +316,7 @@ const DAY_CONDITIONS = {
     "weather": "气象厅11/28 17:00：大阪市／府（返程参考） 18/12°C，降雨50%（C）。阴间有雨；仍可变化，不等同机场点位。"
   }
 };
-const TRIP_WEATHER = {
+const TRIP_WEATHER={
   "11.28": [
     "大阪市／府（抵达参考）",
     19,
@@ -339,15 +339,15 @@ const TRIP_WEATHER = {
     4,
     10,
     "",
-    "晴间多云；清水寺夜场注意保暖。"
+    "晴间多云；永观堂后按体力自选逛店。"
   ],
   "12.01": [
-    "京都市／南部",
-    19,
-    8,
-    20,
-    "A",
-    "晴间多云；永观堂、哲学之道南段与新风馆。"
+    "神户市／兵库南部",
+    18,
+    11,
+    "分时",
+    "",
+    "晴间多云；先海边后市中心，日落16:48。"
   ],
   "12.02": [
     "京都市／南部",
@@ -484,7 +484,7 @@ const TEMPLE_NOTICES = [
     "name": "真如堂夜场 · 可选",
     "type": "需另行预约 · 未预订",
     "date": "11/18–12/8",
-    "text": "JR东海夜间专场17:30–19:30，19:00停止受付，¥1,200/人。11/30已安排清水寺末场，不叠加；若另一天选择夜场，须先核对余位和返程交通。",
+    "text": "JR东海夜间专场17:30–19:30，19:00停止受付，¥1,200/人。11/30已取消清水寺，夜间专场仍不作为必去；若另一天选择夜场，须先核对余位和返程交通。",
     "url": "https://souda-kyoto.jp/plan/autumn_sp/index.html"
   },
   {
@@ -521,8 +521,8 @@ function renderConditions() {
       <div class="section-top"><div><p class="kicker">AUTUMN WATCH / 2026</p><h2 id="conditions-title">红叶与天气</h2></div><time class="snapshot-date" datetime="${CONDITIONS_UPDATED}">红叶11/29复核 · 天气${esc(weatherStamp(weatherSnapshot.updatedAt))}</time></div>
       <p class="conditions-intro">红叶11/29复核：宝筐院／圆光寺更新至11/28，机构分级与游客报告分列。11/29东福寺＋四条 · 12/4奈良 · 天气${esc(weatherStamp(weatherSnapshot.updatedAt))}核对；红叶实况日期见各行</p>
       <div class="conditions-highlights">
-        <article class="condition-card tone-steady"><h3>11/30 · 洛东与清水寺</h3><p>真如堂、天授庵、清水寺已报见頃。南禅寺、天授庵及清水寺夜间末场继续保留；实拍日期见各行。</p><button data-goday="2">查看当天 ↗</button></article>
-        <article class="condition-card tone-steady"><h3>12/1 · 永观堂</h3><p>11/26仍报见頃。建议提前一天，岚山三寺放12/2，与小火车衔接。</p><button data-goday="3">查看当天 ↗</button></article>
+        <article class="condition-card tone-steady"><h3>11/30 · 洛东与永观堂</h3><p>真如堂、天授庵与永观堂沿用原红叶记录。南禅寺、天授庵及永观堂日间顺路游览；实拍日期见各行。</p><button data-goday="2">查看当天 ↗</button></article>
+        <article class="condition-card tone-steady"><h3>12/1 · 神户看海与逛街</h3><p>永观堂已移到11/30；换酒店后去神户海边，元町、旧居留地与三宫自选。</p><button data-goday="3">查看当天 ↗</button></article>
         <article class="condition-card tone-watch"><h3>11/29 · 东福寺＋四条</h3><p>10:30酒店出发，约12:00到东福寺，14:30左右转京都四条逛店、晚餐。京都午后30%，奈良仍为12/4。</p><button data-goday="1">查看当天 ↗</button></article>
       </div>
       <details class="conditions-details" open><summary>12/2 · 岚山小火车</summary>
@@ -547,5 +547,6 @@ function renderPlaceAnnouncements(id) {
 function renderTempleAnnouncements(open=false) {
  return `<details class="conditions-details" ${open?'open':''}><summary>寺院公告与预约 · 11/18核对</summary><p class="conditions-footnote">瑠璃光院、圆光寺为本行程须预约项目；普通场与早朝、夜间专场分别核对。未购买任何新增项目。</p><div class="foliage-scroll"><table class="foliage-table"><thead><tr><th>项目 / 日期</th><th>预约要求</th><th>公告与本次安排</th></tr></thead><tbody>${TEMPLE_NOTICES.map(n=>`<tr><th scope="row">${conditionsSource(n.url,n.name)}<small>${esc(n.date)}</small></th><td>${esc(n.type)}</td><td><p>${esc(n.text)}</p></td></tr>`).join('')}</tbody></table></div></details>`;
 }
+
 
 

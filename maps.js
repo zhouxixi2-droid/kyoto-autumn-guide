@@ -8,10 +8,11 @@ Object.assign(MAP_POINTS,{naraStation:{name:'近铁奈良站',lat:34.6843,lng:13
 MAP_POINTS.lucua={name:'LUCUA大阪',lat:34.7034,lng:135.4957,url:'https://www.lucua.jp/information/'};
 MAP_POINTS.hankyu={name:'阪急梅田本店',lat:34.703,lng:135.4988,url:'https://www.hankyu-dept.co.jp/index.html'};
 Object.assign(MAP_POINTS,{cocon:{name:'COCON烏丸 · LISN／ACTUS',lat:35.0028,lng:135.7598,url:'https://coconkarasuma.com/'},shinpuhkan:{name:'新风馆 · TN／咖啡',lat:35.0084,lng:135.7596,url:'https://shinpuhkan.jp/access/'}});
+Object.assign(MAP_POINTS,{"kobestation":{"name":"JR神户站","lat":34.6797,"lng":135.1783},"kobesannost":{"name":"JR三ノ宮／神户三宫","lat":34.6941,"lng":135.1956},"kobeumie":{"name":"Harborland／umie MOSAIC","lat":34.679,"lng":135.1845,"url":"https://umie.jp/static-pages/opening-hours"},"kobemeriken":{"name":"美利坚公园／BE KOBE","lat":34.6826,"lng":135.1887,"url":"https://www.feel-kobe.jp/area-guide/"},"kobenankin":{"name":"南京町／元町","lat":34.6883,"lng":135.1881,"url":"https://www.feel-kobe.jp/area-guide/sannomiya-motomachi/"},"kobekyoryuchi":{"name":"神户旧居留地","lat":34.6874,"lng":135.1915,"url":"https://www.feel-kobe.jp/area-guide/sannomiya-motomachi/"},"kobda":{"name":"大丸神户店","lat":34.6888,"lng":135.1907,"url":"https://www.daimaru.co.jp/kobe/hours.html"},"kobebal":{"name":"BAL神户 & Annex","lat":34.6893,"lng":135.1876,"url":"https://www.bal-bldg.com/kobe/information/"},"kobesannomiya":{"name":"三宫中心街／三宫站区","lat":34.6916,"lng":135.1915,"url":"https://www.feel-kobe.jp/area-guide/sannomiya-motomachi/"}});
 const MAP_ROUTES={
  'tofukuji-shijo':{points:['tofust','tofukuji','gion'],lines:[['tofust','tofukuji'],['tofust','gion']]},
- 'd3-shopping':{points:['shinnyodo','nanzenji','tenjuan','cocon','kiyomizu'],lines:[['shinnyodo','nanzenji','tenjuan'],['tenjuan','cocon','kiyomizu']]},
- 'd4-shopping':{points:['eikando','philosopher','shinpuhkan'],lines:[['eikando','philosopher'],['philosopher','shinpuhkan']]},
+ 'd3-shopping':{points:['shinnyodo','nanzenji','tenjuan','eikando','philosopher','cocon','shinpuhkan'],lines:[['shinnyodo','nanzenji','tenjuan','eikando','philosopher'],['philosopher','shinpuhkan','cocon']]},
+ 'd4-shopping':{"points":["kobestation","kobeumie","kobemeriken","kobenankin","kobekyoryuchi","kobda","kobebal","kobesannomiya","kobesannost"],"lines":[["kobestation","kobeumie","kobemeriken","kobenankin","kobekyoryuchi","kobda","kobebal","kobesannomiya","kobesannost"]]},
  'tofukuji-shop':{points:['tofust','tofukuji','osaka','hankyu','lucua'],lines:[['tofust','tofukuji'],['osaka','hankyu','lucua']]},
  nara29:{points:['naraStation','isuien','narapark','nandaimon','ukimido'],lines:[['naraStation','isuien','naraWest','narapark','naraWest','nandaimon','asajigahara','ukimido','naraStation']]},
  'nara-pond':{points:['isuien','naraWest','narapark','nandaimon'],lines:[['isuien','naraWest','narapark'],['narapark','naraWest','nandaimon']]},
@@ -19,8 +20,8 @@ const MAP_ROUTES={
  tofukuji29:{points:['tofust','tofukuji'],lines:[['tofust','tofukuji']]},
  arrive:{points:['kix','namba','tennoji','osaka'],lines:[['kix','namba'],['kix','tennoji','osaka']]},
  osaka:{points:['castle','osaka','doton','namba'],lines:[['castle','osaka','doton','namba']]},
- d3:{points:['shinnyodo','tenjuan','kiyomizu'],lines:[['shinnyodo','tenjuan','kiyomizu']]},
- d4:{points:['osaka','keage','eikando','philosopher'],lines:[['osaka','keage','eikando','philosopher']]},
+ d3:{points:['shinnyodo','nanzenji','tenjuan','eikando'],lines:[['shinnyodo','nanzenji','tenjuan','eikando']]},
+ d4:{"points":["kobestation","kobeumie","kobemeriken","kobenankin","kobekyoryuchi","kobda","kobebal","kobesannomiya","kobesannost"],"lines":[["kobestation","kobeumie","kobemeriken","kobenankin","kobekyoryuchi","kobda","kobebal","kobesannomiya","kobesannost"]]},
  d5:{points:['sagajr','jojakkoji','houkyoin','umahori','sagano','torsaga','tenryuji'],lines:[['sagajr','jojakkoji','houkyoin','sagajr'],['sagajr','umahori','sagano'],['sagano','torsaga'],['torsaga','tenryuji','sagajr']]},
  d6:{points:['rurikoin','rengeji','miyake','enkoji','ichijoji'],lines:[['rurikoin','rengeji','miyake','ichijoji','enkoji']]},
  d7:{points:['kyoto','tofust','tofukuji','inari'],lines:[['kyoto','tofust','tofukuji'],['tofust','inari']]},
@@ -57,3 +58,4 @@ function linkifyTravelText(){const names=Object.keys(TEXT_LINKS).sort((a,b)=>b.l
 
 
 document.addEventListener('toggle',e=>{if(e.target.matches?.('.onsite-guide')&&e.target.open)requestAnimationFrame(()=>{e.target.querySelectorAll('.interactive-map[data-route]').forEach(el=>{const m=mapInstances.get(el);if(m){m.remove();mapInstances.delete(el)}});mountMaps()})},true);
+
