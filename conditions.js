@@ -1,5 +1,5 @@
 // Manual snapshot: 2026-11-27, Asia/Shanghai. Source observation dates are kept separately.
-const CONDITIONS_UPDATED = '2026-11-29';
+const CONDITIONS_UPDATED = '2026-12-01';
 const FOLIAGE_SOURCES = {
   jr: 'https://souda-kyoto.jp/guide/season/koyo/',
   west: 'https://kisetsu.jr-odekake.net/result/MMJ/A1005?lang=ja',
@@ -7,7 +7,7 @@ const FOLIAGE_SOURCES = {
   kyoto: 'https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_10d.php?block_no=47759&prec_no=61',
   osaka: 'https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_10d.php?block_no=47772&prec_no=62'
 };
-const FOLIAGE = [
+const FOLIAGE=[
   {
     "id": "shinnyodo",
     "name": "真如堂",
@@ -74,14 +74,14 @@ const FOLIAGE = [
   {
     "id": "eikando",
     "name": "永观堂",
-    "visit": "12/01",
+    "visit": "11/30",
     "observed": "11/26",
     "status": "已见頃 · 约七至八成",
     "start": null,
     "fall": "12/05",
     "tone": "steady",
     "tag": "提前一天",
-    "advice": "建议移至12/1上午，避免12/2从洛东横穿到龟冈。寺方11/26报见頃，Weathernews预测12/5前后开始落叶。",
+    "advice": "已并入11/30洛东日间路线；不再安排12/1。",
     "url": "https://souda-kyoto.jp/guide/season/koyo/",
     "provider": "JR东海实拍／寺方供稿Weathernews",
     "forecastUrl": "https://weathernews.jp/koyo/spot/26120/",
@@ -90,14 +90,14 @@ const FOLIAGE = [
   {
     "id": "rurikoin",
     "name": "瑠璃光院",
-    "visit": "12/03",
+    "visit": "本次建议不去",
     "observed": "11/26",
     "status": "已见頃",
     "start": null,
     "fall": null,
     "tone": "review",
-    "tag": "保留预约",
-    "advice": "11/26现场照片仍报见頃。保留12/3 10:00预约；大阪出发需留约110–135分钟，并另留入场缓冲。",
+    "tag": "路线移出 · 未取消预约",
+    "advice": "12/1用户不太想去，已从建议路线移出；原预约未取消，不再作为07点早起的理由。",
     "url": "https://souda-kyoto.jp/guide/season/koyo/",
     "provider": "JR 东海·现场照片"
   },
@@ -119,15 +119,15 @@ const FOLIAGE = [
     "id": "enkoji",
     "name": "圆光寺",
     "visit": "12/03",
-    "observed": "11/28",
-    "status": "见頃 · 七至八成变色",
+    "observed": "12/01",
+    "status": "仍见頃 · 已过最盛期，树上约七成叶",
     "start": null,
     "fall": "12/05",
     "tone": "watch",
     "tag": "保留预约",
-    "advice": "11/28新记录仍为见頃、七至八成变色，比原11/26记录更新；预测12/5左右开始落叶。保留12/3 15:00预约，临近时再核树冠与地毯比例。",
-    "url": "https://weathernews.jp/koyo/spot/26114/",
-    "provider": "圆光寺供稿 · Weathernews",
+    "advice": "12/1更新：树上约七成叶，苔地有敷红叶；保留12/3 15:00，拍摄兼顾树冠与苔地，不保证当天叶量不变。",
+    "url": "https://kisetsu.jr-odekake.net/result/MMJ/A1005?lang=ja",
+    "provider": "JR西日本 红叶だより",
     "forecastUrl": "https://weathernews.jp/koyo/spot/26114/",
     "forecastChecked": "11/29"
   },
@@ -135,15 +135,15 @@ const FOLIAGE = [
     "id": "houkyoin",
     "name": "宝筐院",
     "visit": "12/02",
-    "observed": "11/28",
-    "status": "已见頃 · 约七至八成",
+    "observed": "11/30",
+    "status": "红叶见頃",
     "start": null,
     "fall": "12/05",
     "tone": "steady",
     "tag": "合并岚山日",
-    "advice": "11/28新一轮机构记录仍为见頃、七至八成变色，比原11/26记录新两天；预测12/5左右开始落叶不变。继续放12/2上午，与常寂光寺、小火车、天龙寺同日。",
-    "url": "https://weathernews.jp/koyo/spot/26102/",
-    "provider": "宝筐院供稿 · Weathernews",
+    "advice": "JR最新报告仍为见頃；保留12/2，转住京都后不再返回大阪。",
+    "url": "https://kisetsu.jr-odekake.net/result/MMJ/A1005?lang=ja",
+    "provider": "JR西日本 红叶だより",
     "forecastUrl": "https://weathernews.jp/koyo/spot/26102/",
     "forecastChecked": "11/29"
   },
@@ -151,15 +151,15 @@ const FOLIAGE = [
     "id": "jojakkoji",
     "name": "常寂光寺",
     "visit": "12/02",
-    "observed": "11/27",
-    "status": "已见頃（JR实拍记录）",
+    "observed": "12/01",
+    "status": "红叶见頃",
     "start": null,
     "fall": "12/10",
     "tone": "steady",
     "tag": "合并岚山日",
-    "advice": "JR东海有11/27较新的实拍记录，仍标见頃。Weathernews分级仍截至11/25，预计12/10开始落叶；两来源日期分开。保留12/2 09:00，随后宝筐院。",
-    "url": "https://souda-kyoto.jp/guide/season/koyo/",
-    "provider": "JR东海·11/27实拍",
+    "advice": "JR最新报告仍为见頃；保留12/2，转住京都后不再返回大阪。",
+    "url": "https://kisetsu.jr-odekake.net/result/MMJ/A1005?lang=ja",
+    "provider": "JR西日本 红叶だより",
     "forecastUrl": "https://www.weathernews.jp/koyo/spot/26134/",
     "forecastChecked": "11/29"
   },
@@ -257,15 +257,15 @@ const FOLIAGE = [
     "id": "tenryuji",
     "name": "天龙寺",
     "visit": "12/02",
-    "observed": "11/26",
-    "status": "已见頃（JR实拍记录）",
+    "observed": "12/01",
+    "status": "红叶见頃",
     "start": null,
     "fall": null,
     "tone": "steady",
     "tag": "新增叶况条目",
-    "advice": "JR东海11/26实拍标见頃；未核实到更新的机构观测或单寺落叶起点。保留12/2小火车后曹源池庭园，不把岚山整体预测直接当作寺内状态。",
-    "url": "https://souda-kyoto.jp/guide/season/koyo/",
-    "provider": "JR东海·现场实拍"
+    "advice": "JR最新报告仍为见頃；保留12/2，转住京都后不再返回大阪。",
+    "url": "https://kisetsu.jr-odekake.net/result/MMJ/A1005?lang=ja",
+    "provider": "JR西日本 红叶だより"
   },
   {
     "id": "philosopher",
@@ -300,19 +300,19 @@ const DAY_CONDITIONS={
     "weather": "气象厅11/30 11:00：兵库南部／神户18/11°C，晴间多云，12–18及18–24时各10%；海边带防风层。"
   },
   "12.02": {
-    "leaf": "宝筐院新记录为11/28七至八成变色，常寂光寺JR实拍为11/27见頃；天龙寺记录仍截至11/26。保留三寺与14:30小火车。",
+    "leaf": "JR最新：常寂光寺12/1、天龙寺12/1仍见頃，宝筐院11/30见頃；转住京都后保持三寺和14:30小火车，上午延误可减一寺。",
     "weather": "气象厅11/28 17:00：京都市／南部 18/9°C，降雨20%（A）。晴间多云；非龟冈点位温度，14:00前到小火车龟冈站。"
   },
   "12.03": {
-    "leaf": "圆光寺新记录为11/28七至八成变色；瑠璃光院、莲华寺JR实拍仍截至11/26见頃，两场预约保留。",
+    "leaf": "12/1JR：圆光寺已过最盛期，树上约七成叶，苔地有敷红叶。保留15点预约；瑠璃光院不排路线，莲华寺自选。",
     "weather": "气象厅11/28 17:00：京都市／南部 17/9°C，降雨40%（B）。多云；保留预约，下雨时省略后山。"
   },
   "12.04": {
-    "leaf": "奈良公园11/27七至八成变色、依水园为五分至见頃合并档；12/4临近复核，上午游览、下午回大阪。",
+    "leaf": "奈良原路线保留，改从京都三条出发并返回京都；红叶沿用各行已核日期，不伪称12/1奈良新实拍。",
     "weather": "气象厅11/28 17:00：奈良市／县 18/9°C，降雨30%（B）。多云间晴；全天概率，不是小时预报。下午回大阪。"
   },
   "12.05": {
-    "leaf": "大阪退房，直接前往关西机场。",
+    "leaf": "京都酒店退房，约07:50–08:00出发，首选08:45左右HARUKA，约10:20–10:30到T1值机区。",
     "weather": "气象厅11/28 17:00：大阪市／府（返程参考） 18/12°C，降雨50%（C）。阴间有雨；仍可变化，不等同机场点位。"
   }
 };
@@ -547,6 +547,7 @@ function renderPlaceAnnouncements(id) {
 function renderTempleAnnouncements(open=false) {
  return `<details class="conditions-details" ${open?'open':''}><summary>寺院公告与预约 · 11/18核对</summary><p class="conditions-footnote">瑠璃光院、圆光寺为本行程须预约项目；普通场与早朝、夜间专场分别核对。未购买任何新增项目。</p><div class="foliage-scroll"><table class="foliage-table"><thead><tr><th>项目 / 日期</th><th>预约要求</th><th>公告与本次安排</th></tr></thead><tbody>${TEMPLE_NOTICES.map(n=>`<tr><th scope="row">${conditionsSource(n.url,n.name)}<small>${esc(n.date)}</small></th><td>${esc(n.type)}</td><td><p>${esc(n.text)}</p></td></tr>`).join('')}</tbody></table></div></details>`;
 }
+
 
 
 

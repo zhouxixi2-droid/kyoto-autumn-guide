@@ -9,6 +9,7 @@ MAP_POINTS.lucua={name:'LUCUA大阪',lat:34.7034,lng:135.4957,url:'https://www.l
 MAP_POINTS.hankyu={name:'阪急梅田本店',lat:34.703,lng:135.4988,url:'https://www.hankyu-dept.co.jp/index.html'};
 Object.assign(MAP_POINTS,{cocon:{name:'COCON烏丸 · LISN／ACTUS',lat:35.0028,lng:135.7598,url:'https://coconkarasuma.com/'},shinpuhkan:{name:'新风馆 · TN／咖啡',lat:35.0084,lng:135.7596,url:'https://shinpuhkan.jp/access/'}});
 Object.assign(MAP_POINTS,{"kobestation":{"name":"JR神户站","lat":34.6797,"lng":135.1783},"kobesannost":{"name":"JR三ノ宮／神户三宫","lat":34.6941,"lng":135.1956},"kobeumie":{"name":"Harborland／umie MOSAIC","lat":34.679,"lng":135.1845,"url":"https://umie.jp/static-pages/opening-hours"},"kobemeriken":{"name":"美利坚公园／BE KOBE","lat":34.6826,"lng":135.1887,"url":"https://www.feel-kobe.jp/area-guide/"},"kobenankin":{"name":"南京町／元町","lat":34.6883,"lng":135.1881,"url":"https://www.feel-kobe.jp/area-guide/sannomiya-motomachi/"},"kobekyoryuchi":{"name":"神户旧居留地","lat":34.6874,"lng":135.1915,"url":"https://www.feel-kobe.jp/area-guide/sannomiya-motomachi/"},"kobda":{"name":"大丸神户店","lat":34.6888,"lng":135.1907,"url":"https://www.daimaru.co.jp/kobe/hours.html"},"kobebal":{"name":"BAL神户 & Annex","lat":34.6893,"lng":135.1876,"url":"https://www.bal-bldg.com/kobe/information/"},"kobesannomiya":{"name":"三宫中心街／三宫站区","lat":34.6916,"lng":135.1915,"url":"https://www.feel-kobe.jp/area-guide/sannomiya-motomachi/"}});
+Object.assign(MAP_POINTS,{cityhall:{name:'京都市役所前／住宿片区',lat:35.0109,lng:135.7688,url:'https://www.city.kyoto.lg.jp/kotsu/page/0000009568.html'},sanjo:{name:'京阪三条站',lat:35.009,lng:135.7723},nijo:{name:'JR二条／地铁二条',lat:35.0109,lng:135.7421},demachi:{name:'出町柳站',lat:35.0303,lng:135.7724},tanba:{name:'丹波桥／近铁丹波桥',lat:34.9389,lng:135.7653}});
 const MAP_ROUTES={
  'tofukuji-shijo':{points:['tofust','tofukuji','gion'],lines:[['tofust','tofukuji'],['tofust','gion']]},
  'd3-shopping':{points:['shinnyodo','nanzenji','tenjuan','eikando','philosopher','cocon','shinpuhkan'],lines:[['shinnyodo','nanzenji','tenjuan','eikando','philosopher'],['philosopher','shinpuhkan','cocon']]},
@@ -22,11 +23,11 @@ const MAP_ROUTES={
  osaka:{points:['castle','osaka','doton','namba'],lines:[['castle','osaka','doton','namba']]},
  d3:{points:['shinnyodo','nanzenji','tenjuan','eikando'],lines:[['shinnyodo','nanzenji','tenjuan','eikando']]},
  d4:{"points":["kobestation","kobeumie","kobemeriken","kobenankin","kobekyoryuchi","kobda","kobebal","kobesannomiya","kobesannost"],"lines":[["kobestation","kobeumie","kobemeriken","kobenankin","kobekyoryuchi","kobda","kobebal","kobesannomiya","kobesannost"]]},
- d5:{points:['sagajr','jojakkoji','houkyoin','umahori','sagano','torsaga','tenryuji'],lines:[['sagajr','jojakkoji','houkyoin','sagajr'],['sagajr','umahori','sagano'],['sagano','torsaga'],['torsaga','tenryuji','sagajr']]},
- d6:{points:['rurikoin','rengeji','miyake','enkoji','ichijoji'],lines:[['rurikoin','rengeji','miyake','ichijoji','enkoji']]},
+ d5:{points:['cityhall','nijo','sagajr','jojakkoji','houkyoin','umahori','sagano','torsaga','tenryuji'],lines:[['cityhall','nijo','sagajr','jojakkoji','houkyoin','sagajr'],['sagajr','umahori','sagano'],['sagano','torsaga'],['torsaga','tenryuji','sagajr','nijo','cityhall']]},
+ d6:{points:['cityhall','sanjo','demachi','miyake','rengeji','ichijoji','enkoji'],lines:[['cityhall','sanjo','demachi','miyake','rengeji'],['rengeji','miyake','ichijoji','enkoji'],['enkoji','ichijoji','demachi','sanjo','cityhall']]},
  d7:{points:['kyoto','tofust','tofukuji','inari'],lines:[['kyoto','tofust','tofukuji'],['tofust','inari']]},
  base:{points:['hotel','oike','keage','kyoto','rurikoin','enkoji','sagajr','tofukuji'],lines:[['hotel','oike','kyoto'],['oike','keage'],['kyoto','sagajr'],['kyoto','tofukuji'],['hotel','rurikoin']]},
- return:{points:['osaka','tennoji','kix'],lines:[['osaka','tennoji','kix']]},
+ return:{points:['cityhall','kyoto','kix'],lines:[['cityhall','kyoto','kix']]},
  returnold:{points:['hotel','kyoto','osaka','tennoji','kix'],lines:[['hotel','kyoto','osaka','tennoji','kix']]},
  train:{points:['umahori','sagano','torsaga','sagajr'],lines:[['umahori','sagano'],['sagano','torsaga'],['torsaga','sagajr']]}
 };
@@ -58,4 +59,5 @@ function linkifyTravelText(){const names=Object.keys(TEXT_LINKS).sort((a,b)=>b.l
 
 
 document.addEventListener('toggle',e=>{if(e.target.matches?.('.onsite-guide')&&e.target.open)requestAnimationFrame(()=>{e.target.querySelectorAll('.interactive-map[data-route]').forEach(el=>{const m=mapInstances.get(el);if(m){m.remove();mapInstances.delete(el)}});mountMaps()})},true);
+
 
