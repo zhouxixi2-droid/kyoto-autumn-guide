@@ -123,7 +123,8 @@ const SHOPPING_CATALOG=[
     "closedDays": [],
     "days": [
       1,
-      2
+      2,
+      5
     ],
     "priority": 1,
     "note": "祇园町南侧551，汉字博物馆1F，和四条大桥一线串联。",
@@ -140,7 +141,7 @@ const SHOPPING_CATALOG=[
     "closed": "无",
     "closedDays": [],
     "days": [
-      5
+      6
     ],
     "priority": 3,
     "note": "叡山电铁起点候选；已有洛北预约，勿另设强制打卡。",
@@ -157,7 +158,7 @@ const SHOPPING_CATALOG=[
     "closed": "无",
     "closedDays": [],
     "days": [
-      5
+      6
     ],
     "priority": 3,
     "note": "乌丸线起点候选；与修学院二选一，无须两个都走。",
@@ -174,10 +175,10 @@ const SHOPPING_CATALOG=[
     "closed": "无",
     "closedDays": [],
     "days": [
-      5
+      6
     ],
     "priority": 3,
-    "note": "留30–45分钟；只能替换午间逛店，不能挤占圆光寺15:00预约。",
+    "note": "留30–45分钟；仅作午间替换，13:00左右需开始前往八濑，不挤占14:20瑠璃光院预约。",
     "source": "",
     "verification": "按你提供的表格；时刻待复核",
     "query": "松ヶ崎桥 → 高野川堤岸 → 马桥 京都"
@@ -193,10 +194,10 @@ const SHOPPING_CATALOG=[
       2
     ],
     "days": [
-      5
+      6
     ],
     "priority": 2,
-    "note": "官网比原表晚关门一小时；艺术、古着、黑胶，适合圆光寺之后。",
+    "note": "艺术、古着、黑胶；14:00开门，12/4午餐窗口赶不上，另择时间，不挤占瑠璃光院预约。",
     "source": "https://keiokairai.co/index.html",
     "verification": "官网营业信息已核",
     "query": "keiokairai building 京都"
@@ -210,7 +211,7 @@ const SHOPPING_CATALOG=[
     "closed": "元旦外无固定休息",
     "closedDays": [],
     "days": [
-      5
+      6
     ],
     "priority": 2,
     "note": "独立选书、文具与小型展览，建议留35–50分钟。",
@@ -230,7 +231,7 @@ const SHOPPING_CATALOG=[
       4
     ],
     "days": [
-      5
+      6
     ],
     "priority": 3,
     "note": "12/3周四按官网休店；保留清单，想去需另选其他日期专程。",
@@ -249,7 +250,7 @@ const SHOPPING_CATALOG=[
       0
     ],
     "days": [
-      5
+      6
     ],
     "priority": 2,
     "note": "一乘寺午餐候选；当前第三方休息日有冲突，出门前看店方公告。",
@@ -268,7 +269,7 @@ const SHOPPING_CATALOG=[
       3
     ],
     "days": [
-      5
+      6
     ],
     "priority": 3,
     "note": "吐司、野菜面包和坚果包，适合外带；不保证傍晚仍有货。",
@@ -287,7 +288,7 @@ const SHOPPING_CATALOG=[
       2
     ],
     "days": [
-      5
+      6
     ],
     "priority": 2,
     "note": "一乘寺大原田町23-12；古书、文学、民艺与版画。",
@@ -307,7 +308,7 @@ const SHOPPING_CATALOG=[
       2
     ],
     "days": [
-      5
+      6
     ],
     "priority": 3,
     "note": "共享格子书架；列入一乘寺书店支线。",
@@ -326,7 +327,7 @@ const SHOPPING_CATALOG=[
       1
     ],
     "days": [
-      5
+      6
     ],
     "priority": 3,
     "note": "一乘寺大原田町23-11，紧邻Mayaruka；官网未列时刻，原表时间待复核。",
@@ -345,7 +346,7 @@ const SHOPPING_CATALOG=[
       2
     ],
     "days": [
-      5
+      6
     ],
     "priority": 3,
     "note": "复古喫茶空间；只是咖啡候选，不与其他咖啡店全部叠加。",
@@ -365,7 +366,7 @@ const SHOPPING_CATALOG=[
       5
     ],
     "priority": 3,
-    "note": "京阪与叡山换乘处；当天经此返回大阪，不代表有充足时间逛完整支线。",
+    "note": "京阪与叡山换乘处；12/4经此往返京都洛北，不代表有充足时间逛完整支线。",
     "source": "",
     "verification": "按你提供的表格；时刻待复核",
     "query": "出町柳站 京都"
@@ -523,7 +524,8 @@ const SHOPPING_CATALOG=[
       3
     ],
     "days": [
-      2
+      2,
+      5
     ],
     "priority": 2,
     "note": "官网确认新町店2026/9/30开业；早于17点，适合替换一次咖啡休息。",
@@ -540,7 +542,8 @@ const SHOPPING_CATALOG=[
     "closed": "无",
     "closedDays": [],
     "days": [
-      4
+      4,
+      5
     ],
     "priority": 3,
     "note": "Hyatt Place Kyoto 1F，位于丸太町方向，晚间可作休息支线。",
@@ -557,7 +560,8 @@ const SHOPPING_CATALOG=[
     "closed": "无",
     "closedDays": [],
     "days": [
-      4
+      4,
+      5
     ],
     "priority": 3,
     "note": "手冲和拼配豆；需要在18点前，咖啡候选选一家即可。",
@@ -574,7 +578,8 @@ const SHOPPING_CATALOG=[
     "closed": "无",
     "closedDays": [],
     "days": [
-      4
+      4,
+      5
     ],
     "priority": 2,
     "note": "手冲、爱乐压、买豆；17点后别再加长距离绕路。",
@@ -594,7 +599,8 @@ const SHOPPING_CATALOG=[
     ],
     "days": [
       2,
-      4
+      4,
+      5
     ],
     "priority": 3,
     "note": "本店在御所南、亀屋町146，不能与四条分店混用定位。12/1或12/2若想去，需留额外向北步行。",
@@ -611,7 +617,8 @@ const SHOPPING_CATALOG=[
     "closed": "无",
     "closedDays": [],
     "days": [
-      2
+      2,
+      5
     ],
     "priority": 2,
     "note": "Ace Hotel Kyoto 1F；与新风馆一起停留，和Tasuki择一。",
@@ -628,7 +635,8 @@ const SHOPPING_CATALOG=[
     "closed": "无",
     "closedDays": [],
     "days": [
-      2
+      2,
+      5
     ],
     "priority": 2,
     "note": "刨冰、茶与酒；和Stumptown同属一次休息的候选。",
@@ -648,7 +656,8 @@ const SHOPPING_CATALOG=[
     ],
     "days": [
       1,
-      4
+      4,
+      5
     ],
     "priority": 3,
     "note": "七档浓度抹茶冰淇淋；12/1周二按原表休店，留11/29或12/2。",
@@ -666,7 +675,8 @@ const SHOPPING_CATALOG=[
     "closedDays": [],
     "days": [
       1,
-      2
+      2,
+      5
     ],
     "priority": 4,
     "note": "官网说明富小路店迁址；保留作避坑记录，去新町店，不导航到停车场旧址。",
@@ -685,7 +695,8 @@ const SHOPPING_CATALOG=[
       2
     ],
     "days": [
-      4
+      4,
+      5
     ],
     "priority": 2,
     "note": "二条御幸町附近，线香、蜡烛与室内香氛；12/1周二休店。",
@@ -704,7 +715,8 @@ const SHOPPING_CATALOG=[
       2
     ],
     "days": [
-      4
+      4,
+      5
     ],
     "priority": 3,
     "note": "设计家具店；18点关闭，放在当日早段。",
@@ -723,7 +735,8 @@ const SHOPPING_CATALOG=[
       1
     ],
     "days": [
-      4
+      4,
+      5
     ],
     "priority": 2,
     "note": "河原町夷川上指物町322；11/30周一休店，12/2可选。",
@@ -742,7 +755,8 @@ const SHOPPING_CATALOG=[
       2
     ],
     "days": [
-      4
+      4,
+      5
     ],
     "priority": 2,
     "note": "东生洲町482-3，和&SHOP同一片区；12/1别扑空。",
@@ -761,7 +775,8 @@ const SHOPPING_CATALOG=[
       2
     ],
     "days": [
-      4
+      4,
+      5
     ],
     "priority": 3,
     "note": "与Kyoto店同片区，想看服饰皮具可连逛。",
@@ -780,7 +795,8 @@ const SHOPPING_CATALOG=[
       2
     ],
     "days": [
-      4
+      4,
+      5
     ],
     "priority": 2,
     "note": "官网：2026/3迁址再开，现樋之口町459；18点关门，优先走。",
@@ -799,7 +815,8 @@ const SHOPPING_CATALOG=[
       2
     ],
     "days": [
-      4
+      4,
+      5
     ],
     "priority": 3,
     "note": "丸屋町334-1；别放12/1新风馆那天，周二休店。",
@@ -816,7 +833,8 @@ const SHOPPING_CATALOG=[
     "closed": "展览更换休廊，以日历为准",
     "closedDays": [],
     "days": [
-      4
+      4,
+      5
     ],
     "priority": 2,
     "note": "延寿堂南馆2F，器皿画廊；不能当作全年无休。",
@@ -855,7 +873,8 @@ const SHOPPING_CATALOG=[
       4
     ],
     "days": [
-      2
+      2,
+      5
     ],
     "priority": 3,
     "note": "官网确认体验金土一二9:30–17预约优先、周日不定休；12/1若想做体验需另留60–90分钟。",
@@ -873,7 +892,8 @@ const SHOPPING_CATALOG=[
     "closedDays": [],
     "days": [
       1,
-      4
+      4,
+      5
     ],
     "priority": 2,
     "note": "寺町通香品与文房，18点前去；和HUMAN MADE相邻商圈互换。",
@@ -891,7 +911,8 @@ const SHOPPING_CATALOG=[
     "closedDays": [],
     "days": [
       1,
-      4
+      4,
+      5
     ],
     "priority": 3,
     "note": "服饰与包；与高岛屋／京都站专柜是不同点，按想看的货选。",
@@ -909,7 +930,8 @@ const SHOPPING_CATALOG=[
     "closedDays": [],
     "days": [
       1,
-      2
+      2,
+      5
     ],
     "priority": 3,
     "note": "四条购物与晚餐的集合点；回天满桥可从祇园四条搭京阪。",
@@ -926,7 +948,8 @@ const SHOPPING_CATALOG=[
     "closed": "商店街列不定休",
     "closedDays": [],
     "days": [
-      1
+      1,
+      5
     ],
     "priority": 2,
     "note": "先确认是否你指的同一家；地址含“四条町／小桥”描述有差异，电话075-221-0927；现金，未代订。",
@@ -946,7 +969,8 @@ const SHOPPING_CATALOG=[
     ],
     "days": [
       1,
-      4
+      4,
+      5
     ],
     "priority": 2,
     "note": "寿大厦1F，服饰；和5F TOBICHI同楼。11/29周日18点关门，想去请提到购物前段。",
@@ -966,7 +990,8 @@ const SHOPPING_CATALOG=[
     ],
     "days": [
       1,
-      4
+      4,
+      5
     ],
     "priority": 2,
     "note": "寿大厦5F，和minä同楼；不要排到18点后的晚餐后。",
@@ -983,7 +1008,8 @@ const SHOPPING_CATALOG=[
     "closed": "无",
     "closedDays": [],
     "days": [
-      2
+      2,
+      5
     ],
     "priority": 3,
     "note": "烏丸休息候选；具体地址导航确认，不把它当河原町门口。",
@@ -1000,7 +1026,8 @@ const SHOPPING_CATALOG=[
     "closed": "随百货",
     "closedDays": [],
     "days": [
-      1
+      1,
+      5
     ],
     "priority": 3,
     "note": "高岛屋3F，路面店逛不够可补；不保证货品相同。",
@@ -1021,7 +1048,7 @@ const SHOPPING_CATALOG=[
       4
     ],
     "priority": 3,
-    "note": "京都站5F，只有走JR回大阪时才顺路；不与四条专柜重复强排。",
+    "note": "京都站5F，只有途经京都站时才顺路；不与四条专柜重复强排。",
     "source": "",
     "verification": "按你提供的表格；时刻待复核",
     "query": "45R JR京都伊势丹专柜 京都"
@@ -1077,7 +1104,8 @@ const SHOPPING_CATALOG=[
     "closed": "无",
     "closedDays": [],
     "days": [
-      2
+      2,
+      5
     ],
     "priority": 2,
     "note": "南禅寺旁町屋；天授庵结束后只选一次咖啡休息。",
@@ -1094,7 +1122,8 @@ const SHOPPING_CATALOG=[
     "closed": "无",
     "closedDays": [],
     "days": [
-      2
+      2,
+      5
     ],
     "priority": 2,
     "note": "清水2丁目抹茶外带；11/30夜枫前可选。",
@@ -1111,7 +1140,8 @@ const SHOPPING_CATALOG=[
     "closed": "无",
     "closedDays": [],
     "days": [
-      2
+      2,
+      5
     ],
     "priority": 3,
     "note": "清水区域较宽敞的休息候选。",
@@ -1128,7 +1158,8 @@ const SHOPPING_CATALOG=[
     "closed": "无",
     "closedDays": [],
     "days": [
-      2
+      2,
+      5
     ],
     "priority": 3,
     "note": "东山首店，若排队长就换here或GOKAGO，三家不用都喝。",
@@ -1401,12 +1432,12 @@ const SHOPPING_ROUTES=[
   },
   {
     "id": "ichijoji",
-    "day": 5,
-    "title": "12/3 · 圆光寺之前：一乘寺自选",
-    "window": "12/3 午前至14:00；圆光寺后可直接回市中心",
+    "day": 6,
+    "title": "12/4 · 两寺之间：一乘寺午餐与自选店",
+    "window": "约11:45–12:50；13:00左右开始移往八濑",
     "core": [
       "keibunsha",
-      "keiokairai"
+      "tsubame"
     ],
     "all": [
       "tsubame",
@@ -1420,7 +1451,7 @@ const SHOPPING_ROUTES=[
       "shugakuin",
       "matsugasaki"
     ],
-    "note": "瑠璃光院已移出路线，上午莲华寺自选，腾出一乘寺午餐与惠文社时间。14:00左右结束逛店，保留15点圆光寺；雨大时寺后直接回京都酒店。montique周四休店仍保留。",
+    "note": "圆光寺后午餐，再选惠文社等已开门的店；14:20瑠璃光院已预约。keiokairai 14:00才开门，不适合午餐前后窗口；若仍想去可另择时间，不将它设为必逛。montique原表周五可营业，临时以门店公告为准，全部候选保留。",
     "walk": [
       "恵文社一乗寺店 京都",
       "keiokairai building 一乗寺高槻町28-2",
@@ -1455,7 +1486,7 @@ const SHOPPING_ROUTES=[
       "stylecoffee",
       "bakeryuki"
     ],
-    "note": "全数保留，由你决定。12/3若想深入这条线，要替换午间的一乘寺逛店，甚至缩短莲华寺；不是圆光寺后顺路再加一整圈。15:00圆光寺预约必须留出返程。12/2小火车后也赶不上16点关闭的河合神社。",
+    "note": "完整候选保留，不要求全部到访。12/3若选京都、雨小且想看出町柳，可替换市中心逛店；12/4仅为往洛北换乘区，不在两个预约间再绕完整下鸭线。",
     "walk": [
       "出町柳駅 京都",
       "鴨川デルタ",
@@ -1552,40 +1583,42 @@ const SHOPPING_ROUTES=[
   {
     "id": "kyoto-hotel-5",
     "day": 5,
-    "title": "12/3 · 圆光寺后自选：三条／河原町",
-    "window": "约17:00–20:00，按雨势与体力取舍",
+    "title": "12/3 · 京都室内闲逛主线：三条／新风馆／四条",
+    "window": "约10:30–18:00或晚餐前，自由删减",
     "core": [
-      "lelabomachiya",
+      "shinpuhkan",
+      "travelers",
       "human1928",
+      "lelabomachiya",
       "bal"
     ],
     "all": [
-      "shinpuhkan",
-      "travelers",
       "lisn",
-      "actus"
+      "actus",
+      "beamsgion"
     ],
     "mapIds": [
-      "lelabomachiya",
-      "human1928",
-      "bal",
       "shinpuhkan",
       "travelers",
+      "human1928",
+      "lelabomachiya",
+      "bal",
       "lisn",
-      "actus"
+      "actus",
+      "beamsgion"
     ],
     "walk": [
       "Le Labo 京都町家",
       "HUMAN MADE 1928 京都",
       "京都BAL"
     ],
-    "note": "路面店想去就排在19点前，BAL20点前收尾；新风馆与COCON烏丸作替换候选，不要求全部打卡。京都完整清单与休店提示全部保留。"
+    "note": "12/3没有新的寺院到访安排；圆光寺与瑠璃光院均在12/4。按街区选店：新风馆／三条、河原町BAL、四条COCON，祇园为替换候选；各店营业和休店提示独立列示。选择奈良则替换整天京都主线。"
   },
   {
     "id": "kyoto-hotel-6",
     "day": 6,
-    "title": "12/4 · 奈良返回后：酒店附近补逛",
-    "window": "约16:30–19:30；次日早出发",
+    "title": "12/4 · 洛北返回后：酒店附近补逛",
+    "window": "约17:00–19:30；次日机场早出发",
     "core": [
       "lelabomachiya",
       "human1928",
@@ -1611,7 +1644,7 @@ const SHOPPING_ROUTES=[
       "HUMAN MADE 1928 京都",
       "京都BAL"
     ],
-    "note": "路面店想去就排在19点前，BAL20点前收尾；新风馆与COCON烏丸作替换候选，不要求全部打卡。京都完整清单与休店提示全部保留。"
+    "note": "瑠璃光院约15:40结束，再经八濑、出町柳回三条；晚间只选附近想去的店，未开或已关就跳过。12/5约08:35出发去机场，晚上留时间整理行李。"
   }
 ];
 

@@ -1,4 +1,4 @@
-const ONSITE_GUIDES = {
+const ONSITE_GUIDES={
   "shinnyodo": {
     "name": "真如堂",
     "date": "11/30",
@@ -371,7 +371,7 @@ const ONSITE_GUIDES = {
   },
   "rurikoin": {
     "name": "瑠璃光院",
-    "date": "剩余路线不安排 · 原预约未取消",
+    "date": "12/4 · 14:20预约",
     "duration": "约75–80分钟",
     "entry": "山门验预约 → 山露路之庭 → 玄关",
     "exit": "按楼内、庭园出口指示离开",
@@ -413,7 +413,7 @@ const ONSITE_GUIDES = {
       }
     ],
     "short": "约60分钟：进场10 → 二楼20 → 一楼15 → 其他开放庭景10 → 离场5。",
-    "note": "先后楼层服从当天导流；这是观赏重点清单，不承诺自由选择上楼路线。预约验票、排队和摄影等待可能增加用时；11:20左右离场衔接莲华寺。",
+    "note": "先后楼层服从当天导流；14:20–14:40是受付窗口，不是参观限时20分钟。计划15:40左右离场，16:45日落前离开溪边与山路；预约验票、排队和摄影等待可能增加用时。",
     "sources": [
       {
         "label": "瑠璃光院官方境内介绍",
@@ -429,7 +429,7 @@ const ONSITE_GUIDES = {
   },
   "rengeji": {
     "name": "莲华寺",
-    "date": "12/3",
+    "date": "另择时间 · 自选",
     "duration": "45–55 分钟",
     "entry": "山门 → 参道 → 受付与书院",
     "exit": "穿鞋后沿指定出口离寺",
@@ -476,7 +476,7 @@ const ONSITE_GUIDES = {
   },
   "enkoji": {
     "name": "圆光寺",
-    "date": "12/3 · 15:00预约",
+    "date": "12/4 · 10:00档，计划10:30到",
     "duration": "约60分钟",
     "entry": "山门及预约受付",
     "exit": "沿境内指示回到山门",
@@ -649,7 +649,7 @@ const ONSITE_GUIDES = {
   },
   "isuien": {
     "name": "依水园",
-    "date": "12/04 · 日间",
+    "date": "12/3 · 奈良自选",
     "duration": "55–65分钟",
     "entry": "庭园入口及受付",
     "exit": "回到原入口",
@@ -696,12 +696,12 @@ const ONSITE_GUIDES = {
       }
     ],
     "short": "约35–40分钟：前园10分钟＋后园池畔20分钟＋进出；美术馆不展开。",
-    "note": "官方境内图为透视地标图，不是等比例导航。10:30左右入园；16:00停止入园、16:30闭园。按实际开放路段回游。",
+    "note": "官方境内图为透视地标图，不是等比例导航。若选奈良，10:30左右入园；16:00停止入园、16:30闭园。按实际开放路段回游。",
     "checked": "11/28"
   },
   "narapark": {
     "name": "大仏池与南大门",
-    "date": "12/04 · 日间",
+    "date": "12/3 · 奈良自选",
     "duration": "约75–90分钟，含与依水园衔接",
     "entry": "依水园出口，接东大寺西侧外围公共道路",
     "exit": "南大门南侧参道",
@@ -753,7 +753,7 @@ const ONSITE_GUIDES = {
   },
   "ukimido": {
     "name": "浮见堂与鹭池",
-    "date": "12/04 · 日间",
+    "date": "12/3 · 奈良自选",
     "duration": "25–35分钟，前站步行另约20–25分钟",
     "entry": "浅茅原园地通往鹭池的公共步道",
     "exit": "池西侧，往近铁奈良方向",
@@ -791,12 +791,12 @@ const ONSITE_GUIDES = {
         "name": "池西侧 → 返回车站",
         "time": "5分钟离场，回站约20–30分钟",
         "walk": "从池西侧接公共道路，按近铁奈良站导航返回；天色暗后不加园内支线。",
-        "look": "保留余裕回大阪。",
+        "look": "保留余裕返回京都酒店。",
         "photo": "脚累可在正规乘车点打车。"
       }
     ],
     "short": "约15–20分钟：只在开放池岸拍亭与倒影，省略上桥。",
-    "note": "本次不延伸春日大社、若草山，下午回大阪整理行李。晚到优先保留依水园、大仏池，本处可省。地图是地标示意，步行请沿实际道路。",
+    "note": "若选奈良，春日大社与浮见堂按雨势、时间取舍，下午返回京都。地图是地标示意，步行沿实际道路。",
     "checked": "11/28"
   },
   "tenryuji": {
@@ -854,10 +854,69 @@ const ONSITE_GUIDES = {
     ],
     "short": "约40–45分钟：正门 → 庭园受付 → 曹源池 → 原路回正门；省略百花苑长线与另收费建筑。",
     "note": "庭园08:30–17:00，16:50停止受付。诸堂16:30停止受付；法堂云龙图16:20停止受付、16:30关闭。云龙图每日特开至12/6，若想看，15:15到达后先去法堂西侧受付，留15–20分钟，再走庭园；减少二条逛店。11月早朝7:30开放已结束，12/2按常规时间。"
+  },
+  "kasuga": {
+    "name": "春日大社",
+    "date": "12/3 · 奈良自选",
+    "duration": "约75–90分钟",
+    "entry": "表参道、二之鸟居至南门及特别参拜受付",
+    "exit": "沿现场指示回南门及表参道",
+    "steps": [
+      {
+        "name": "石灯笼表参道 → 二之鸟居",
+        "time": "15–20分钟"
+      },
+      {
+        "name": "南门 → 受付与参拜",
+        "time": "10–15分钟"
+      },
+      {
+        "name": "开放回廊 → 藤浪之屋",
+        "time": "20–30分钟"
+      },
+      {
+        "name": "回表参道 → 离场",
+        "time": "15–20分钟"
+      }
+    ],
+    "short": "约45–60分钟：缩短表参道散步，集中参拜与开放回廊。",
+    "note": "有料区09:00–16:00，神事可能调整；藤浪之屋和回廊通行听从现场，主殿周边摄影按现场指示。雨大时不叠加远处森林步道。",
+    "sources": [
+      {
+        "label": "春日大社官方境内指南",
+        "url": "https://www.kasugataisha.or.jp/guidance/index/"
+      },
+      {
+        "label": "官方时间及交通",
+        "url": "https://www.kasugataisha.or.jp/about/basic/"
+      }
+    ],
+    "map": null,
+    "mapkey": null
   }
 };
 
-const ONSITE_DAYS={2:['shinnyodo','nanzenji','tenjuan','eikando','philosopher'],4:['jojakkoji','houkyoin','tenryuji'],5:['rengeji','enkoji'],1:['tofukuji'],6:['isuien','narapark','ukimido']};
+const ONSITE_DAYS={
+  "1": [
+    "tofukuji"
+  ],
+  "2": [
+    "shinnyodo",
+    "nanzenji",
+    "tenjuan",
+    "eikando",
+    "philosopher"
+  ],
+  "4": [
+    "jojakkoji",
+    "houkyoin",
+    "tenryuji"
+  ],
+  "6": [
+    "enkoji",
+    "rurikoin"
+  ]
+};
 let onsiteSelected='tofukuji';
 function onsiteSequence(g){return `<div class="onsite-sequence" aria-label="建议游览顺序">${g.steps.map((s,i)=>`<span><b>${i+1}</b>${esc(s.name)}</span>`).join('')}</div><p class="onsite-caption">编号是本页建议顺序；境内图用于对照地标。无底图时仅示意先后，不代表比例或方位。</p>`}
 function renderOnsiteGuide(id,expanded=true){const g=ONSITE_GUIDES[id];if(!g)return '';return `<details class="onsite-guide" ${expanded?'open':''}><summary><span><small>${esc(g.date)}</small><strong>${esc(g.name)} · 景内怎么走</strong></span><span class="onsite-duration">${esc(g.duration)}<i>展开 / 收起</i></span></summary><div class="onsite-body"><div class="onsite-entry"><p><b>进入</b>${esc(g.entry)}</p><p><b>离开</b>${esc(g.exit)}</p></div><div class="onsite-layout"><div class="onsite-map-col">${g.map?`<button class="onsite-map-preview" data-onsitemap="${id}" aria-label="放大${esc(g.name)}官方境内图"><img src="assets/onsite/${g.map}.webp" alt="${esc(g.name)}境内图（官方来源），可放大；与下方步骤对照" loading="lazy"><span>境内图 · 点击放大 ⤢</span></button><p class="onsite-caption">${id==='philosopher'?'保胜会全段案内图；本次只走南端。':'境内图用于认地标；以名称对照下方步骤，按现场开放范围行走。'}</p>`:g.mapkey?mapMarkup(g.mapkey,g.name)+'<p class="onsite-caption">虚线为地标顺序；请沿实际道路走。</p>':`<div class="onsite-schematic"><small>游览顺序示意 · 非方位地图</small>${g.steps.map((s,i)=>`<div><b>${i+1}</b><span>${esc(s.name)}</span></div>`).join('')}</div>`}${g.map?onsiteSequence(g):''}<div class="onsite-short"><b>想轻松一点</b><p>${esc(g.short)}</p></div></div><ol class="onsite-steps">${g.steps.map((s,i)=>`<li><div class="onsite-step-head"><b>${i+1}</b><h4>${esc(s.name)}</h4><span>${esc(s.time)}</span></div><p><strong>怎么走</strong>${esc(s.walk)}</p><p><strong>看什么</strong>${esc(s.look)}</p><p class="onsite-photo"><strong>停留 / 拍摄</strong>${esc(s.photo)}</p></li>`).join('')}</ol></div><div class="onsite-note">${esc(g.note)}</div><div class="onsite-sources"><span>依据 · ${esc(g.checked||'11/27')}核对</span>${g.sources.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)} ↗</a>`).join('')}</div></div></details>`}

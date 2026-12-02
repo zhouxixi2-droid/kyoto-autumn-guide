@@ -56,21 +56,22 @@ const DAY_PASS_ADVICE={
     ]
   },
   "5": {
-    "title": "京都市内刷IC · 不买京阪＋叡山大阪联票",
-    "summary": "京都酒店出发，莲华寺为自选，圆光寺15:00保留；少量轨道与打车按需付。",
-    "detail": "不再有大阪京桥↔出町柳两段，旧¥1,880／¥2,100比较不适用。若莲华寺也不去，交通更少，不为通票增加行程。",
+    "title": "京都逛店少量刷IC；奈良选择后再算",
+    "summary": "12/3京都市中心主线以步行为主，没有圆光寺或瑠璃光院新到访安排；奈良为替换方案。",
+    "detail": "京都少量地铁与按需打车，不为通票增加乘车。若选奈良，京阪三条→丹波桥换近铁→近铁奈良，普通急行可刷IC，特急另付；无需提前购买旧大阪出发通票。",
     "sources": [
-      "eizan",
-      "city"
+      "city",
+      "nara",
+      "naraFare"
     ]
   },
   "6": {
-    "title": "京阪三条＋近铁 · 刷IC／单程普通票",
-    "summary": "三条→丹波桥，步行换近铁丹波桥→近铁奈良，返程反向；不再走大阪鹤桥。",
-    "detail": "急行／快速急行不另加特急费；如果选近铁特急需另外付费。奈良以步行为主，原大阪出发的近铁一日券比较作废，不预买旧路线通票。",
+    "title": "洛北／八濑刷IC，按实际乘车考虑叡山票",
+    "summary": "京阪三条→出町柳换叡山至一乘寺，午后再去八濑，最后返回三条；10:30圆光寺、14:20瑠璃光院。",
+    "detail": "不购买大阪出发的京阪＋叡山联票；只走当前三段叡山时，先用IC即可。若额外往返或临时加入其他叡山站点，再按当天官方票价比较，不沿用旧版大阪往返回本数字。",
     "sources": [
-      "nara",
-      "naraFare"
+      "eizan",
+      "city"
     ]
   },
   "7": {
@@ -83,5 +84,5 @@ const DAY_PASS_ADVICE={
   }
 };
 function passSourceLinks(keys){return keys.map(k=>`<a href="${esc(PASS_SOURCES[k])}" target="_blank" rel="noopener noreferrer">${esc({keihan:'京阪一日券',tenma:'天满桥票价',tofuku:'东福寺票价',kyobashi:'京桥票价',eizan:'叡山票价',combined:'京阪＋叡山联票',city:'京都市交通局',mini:'JR三日券',miniMap:'JR覆盖地图',miniRules:'JR使用规则',nara:'近铁一日券',naraFare:'近铁票价',jrKyoto:'JR京都段查价',jrSaga:'JR岚山段查价',jrKyobashi:'JR京桥段查价',jrUmahori:'JR马堀段查价'}[k])} ↗</a>`).join(' · ');}
-function renderDayPassAdvice(i){const p=DAY_PASS_ADVICE[i];if(!p)return '';return `<aside class="day-conditions"><div class="conditions-label"><strong>当天车票 · ${esc(p.title)}</strong><span>12/1住宿调整 · 每位成人</span></div><p>${esc(p.summary)}</p><details><summary>费用范围与使用提醒</summary><p>${esc(p.detail)}</p><p class="conditions-footnote">${passSourceLinks(p.sources)}</p></details><p><button data-view="transport">全部日期与三日券比较 ↗</button></p></aside>`;}
+function renderDayPassAdvice(i){const p=DAY_PASS_ADVICE[i];if(!p)return '';return `<aside class="day-conditions"><div class="conditions-label"><strong>当天车票 · ${esc(p.title)}</strong><span>12/3预约调整 · 每位成人</span></div><p>${esc(p.summary)}</p><details><summary>费用范围与使用提醒</summary><p>${esc(p.detail)}</p><p class="conditions-footnote">${passSourceLinks(p.sources)}</p></details><p><button data-view="transport">全部日期与三日券比较 ↗</button></p></aside>`;}
 function renderPassOverview(){return '<section class="pass-advice"><h2>当前车票建议</h2><p>最后三晚改住京都后，旧版大阪往返及JR迷你三日券回本金额均作废。当前以刷IC、少量出租车和单独机场票为主，不为通票增加乘车。</p>'+[4,5,6,7].map(i=>'<article class="utility"><h3>'+esc(DAYS[i].date)+' · '+esc(DAY_PASS_ADVICE[i].title)+'</h3><p>'+esc(DAY_PASS_ADVICE[i].summary)+'</p><p>'+esc(DAY_PASS_ADVICE[i].detail)+'</p></article>').join('')+'<p>未代购、改签或启用任何车票；已购14:30小火车保留。</p></section>';}

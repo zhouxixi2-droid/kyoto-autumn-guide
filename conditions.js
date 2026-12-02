@@ -90,42 +90,42 @@ const FOLIAGE=[
   {
     "id": "rurikoin",
     "name": "瑠璃光院",
-    "visit": "本次建议不去",
+    "visit": "12/04",
     "observed": "11/26",
     "status": "已见頃",
     "start": null,
     "fall": null,
     "tone": "review",
-    "tag": "路线移出 · 未取消预约",
-    "advice": "12/1用户不太想去，已从建议路线移出；原预约未取消，不再作为07点早起的理由。",
+    "tag": "14:20新预约已确认",
+    "advice": "12/4 14:20到场，14:20–14:40受付；红叶记录仍为11/26，不代表12/4叶量。旧12/3场次未核实取消。",
     "url": "https://souda-kyoto.jp/guide/season/koyo/",
     "provider": "JR 东海·现场照片"
   },
   {
     "id": "rengeji",
     "name": "莲华寺",
-    "visit": "12/03",
+    "visit": "另择时间 · 自选",
     "observed": "11/26",
     "status": "已见頃",
     "start": null,
     "fall": null,
     "tone": "review",
-    "tag": "顺路保留",
-    "advice": "11/26现场照片报见頃。接瑠璃光院后参拜，再赴一乘寺，避免返回大阪再进京都。",
+    "tag": "不默认叠加12/4",
+    "advice": "保留11/26现场叶况记录；12/4以两处已预约寺院为先，莲华寺另择时间。",
     "url": "https://souda-kyoto.jp/guide/season/koyo/",
     "provider": "JR 东海·现场照片"
   },
   {
     "id": "enkoji",
     "name": "圆光寺",
-    "visit": "12/03",
+    "visit": "12/04",
     "observed": "12/01",
     "status": "仍见頃 · 已过最盛期，树上约七成叶",
     "start": null,
     "fall": "12/05",
     "tone": "watch",
-    "tag": "保留预约",
-    "advice": "12/1更新：树上约七成叶，苔地有敷红叶；保留12/3 15:00，拍摄兼顾树冠与苔地，不保证当天叶量不变。",
+    "tag": "10:00档新预约已确认",
+    "advice": "12/3 15:00旧预约已取消；12/4计划10:30到，10:59前受付。12/1叶况为当时记录，兼顾树冠与苔地落叶。",
     "url": "https://kisetsu.jr-odekake.net/result/MMJ/A1005?lang=ja",
     "provider": "JR西日本 红叶だより",
     "forecastUrl": "https://weathernews.jp/koyo/spot/26114/",
@@ -212,28 +212,28 @@ const FOLIAGE=[
   {
     "id": "isuien",
     "name": "依水园",
-    "visit": "12/04",
+    "visit": "12/03 · 奈良自选",
     "observed": "11/27",
     "status": "五分至见頃",
     "start": null,
     "fall": null,
     "tone": "steady",
-    "tag": "改至12/4",
-    "advice": "12/4上午游奈良，下午返回大阪。11/27叶况仅为当时记录，出发前复核；公园各区和不同树种进度不一。",
+    "tag": "京都闲逛的替换方案",
+    "advice": "若选择奈良，上午到访，下午按雨势返回京都。11/27叶况仅为当时记录；不保证出发当日叶量。",
     "url": "https://narashikanko.or.jp/feature/naraautumnleaves",
     "provider": "奈良市观光协会"
   },
   {
     "id": "narapark",
     "name": "奈良公园",
-    "visit": "12/04",
+    "visit": "12/03 · 奈良自选",
     "observed": "11/27",
     "status": "见頃 · 七至八成变色",
     "start": null,
     "fall": "12/09",
     "tone": "steady",
-    "tag": "改至12/4",
-    "advice": "12/4上午游奈良，下午返回大阪。11/27叶况仅为当时记录，出发前复核；公园各区和不同树种进度不一。",
+    "tag": "京都闲逛的替换方案",
+    "advice": "若选择奈良，公园与春日大社按雨势取舍，下午返回京都；11/27叶况仅为当时记录。",
     "url": "https://weathernews.jp/koyo/spot/26402/",
     "provider": "Weathernews",
     "forecastUrl": "https://weathernews.jp/koyo/spot/26402/",
@@ -304,12 +304,12 @@ const DAY_CONDITIONS={
     "weather": "气象厅11/28 17:00：京都市／南部 18/9°C，降雨20%（A）。晴间多云；非龟冈点位温度，14:00前到小火车龟冈站。"
   },
   "12.03": {
-    "leaf": "12/1JR：圆光寺已过最盛期，树上约七成叶，苔地有敷红叶。保留15点预约；瑠璃光院不排路线，莲华寺自选。",
-    "weather": "气象厅11/28 17:00：京都市／南部 17/9°C，降雨40%（B）。多云；保留预约，下雨时省略后山。"
+    "leaf": "圆光寺与瑠璃光院已移到12/4。今天京都逛店为主，奈良秋色仅为自选；红叶报告保留原采样日期，不伪称今天新实拍。",
+    "weather": "12/3以京都市中心天气为主，午后有雨风险；奈良自选天气在替换方案内分别列示。"
   },
   "12.04": {
-    "leaf": "奈良原路线保留，改从京都三条出发并返回京都；红叶沿用各行已核日期，不伪称12/1奈良新实拍。",
-    "weather": "气象厅11/28 17:00：奈良市／县 18/9°C，降雨30%（B）。多云间晴；全天概率，不是小时预报。下午回大阪。"
+    "leaf": "圆光寺10:00档、瑠璃光院14:20均已确认。圆光寺沿用12/1JR报告：已过最盛期、树上约七成叶及苔地敷红叶；不是12/4叶量保证。",
+    "weather": "今日目的地为京都洛北／八濑，不再使用奈良预报；主表与小时数据见下方。"
   },
   "12.05": {
     "leaf": "京都酒店退房，约08:35出发，09:30 HARUKA，约11:05–11:15到T1值机区。",
@@ -359,19 +359,19 @@ const TRIP_WEATHER={
   ],
   "12.03": [
     "京都市／南部",
-    17,
-    9,
-    40,
-    "B",
-    "多云；保留预约，下雨时省略后山。"
+    18,
+    10,
+    "分时",
+    "午后雨风险",
+    "京都闲逛为主，奈良为替换方案；具体温度与分时降雨以下方气象厅、气象协会数据为准。"
   ],
   "12.04": [
-    "奈良市／县",
-    18,
-    9,
-    30,
-    "B",
-    "多云间晴；全天概率，不是小时预报。下午回大阪。"
+    "京都市／洛北・八濑",
+    17,
+    8,
+    10,
+    "全天",
+    "圆光寺10:00档，计划10:30到；瑠璃光院14:20。全天降雨概率不等于小时预报。"
   ],
   "12.05": [
     "大阪市／府（返程参考）",
@@ -382,13 +382,13 @@ const TRIP_WEATHER={
     "阴间有雨；仍可变化，不等同机场点位。"
   ]
 };
-const TEMPLE_NOTICES = [
+const TEMPLE_NOTICES=[
   {
     "id": "rurikoin",
     "name": "瑠璃光院",
     "type": "必须预约",
     "date": "11/13–12/6",
-    "text": "秋季公开至12/13；11/13–12/6须预约。10:00–17:00，16:30停止受付；成人¥2,000。官网有二次募集入口，余位以日历为准；原预约继续保留。",
+    "text": "新预约12/4 14:20、2位已核实确认邮件；14:20–14:40受付，现场两人¥4,000。临近取消按每人¥2,000；旧12/3场次未核实取消，需单独处理。",
     "url": "https://rurikoin.komyoji.com/"
   },
   {
@@ -396,7 +396,7 @@ const TEMPLE_NOTICES = [
     "name": "圆光寺",
     "type": "必须预约",
     "date": "11/10–12/10",
-    "text": "红叶特别参拜实行日期、时段预约；成人¥1,500。出示确认邮件或打印件，停留约1小时；日期或人数变更须先取消再重订，不直接改动现有预约。",
+    "text": "新预约12/4 10:00档、2位；计划10:30到，10:59前受付。12/3 15:00旧预约已取消。带确认邮件，现场两人¥3,000，停留约1小时。",
     "url": "https://www.enkouji.jp/news/"
   },
   {
@@ -519,14 +519,14 @@ function renderConditions() {
   $('#content').innerHTML = `
     <section class="conditions-page" aria-labelledby="conditions-title">
       <div class="section-top"><div><p class="kicker">AUTUMN WATCH / 2026</p><h2 id="conditions-title">红叶与天气</h2></div><time class="snapshot-date" datetime="${CONDITIONS_UPDATED}">红叶11/29复核 · 天气${esc(weatherStamp(weatherSnapshot.updatedAt))}</time></div>
-      <p class="conditions-intro">红叶11/29复核：宝筐院／圆光寺更新至11/28，机构分级与游客报告分列。11/29东福寺＋四条 · 12/4奈良 · 天气${esc(weatherStamp(weatherSnapshot.updatedAt))}核对；红叶实况日期见各行</p>
+      <p class="conditions-intro">红叶11/29复核：宝筐院／圆光寺更新至11/28，机构分级与游客报告分列。12/3京都闲逛／奈良自选 · 12/4圆光寺＋瑠璃光院 · 天气${esc(weatherStamp(weatherSnapshot.updatedAt))}核对；红叶实况日期见各行</p>
       <div class="conditions-highlights">
         <article class="condition-card tone-steady"><h3>11/30 · 洛东与永观堂</h3><p>真如堂、天授庵与永观堂沿用原红叶记录。南禅寺、天授庵及永观堂日间顺路游览；实拍日期见各行。</p><button data-goday="2">查看当天 ↗</button></article>
         <article class="condition-card tone-steady"><h3>12/1 · 神户看海与逛街</h3><p>永观堂已移到11/30；换酒店后去神户海边，元町、旧居留地与三宫自选。</p><button data-goday="3">查看当天 ↗</button></article>
-        <article class="condition-card tone-watch"><h3>11/29 · 东福寺＋四条</h3><p>10:30酒店出发，约12:00到东福寺，14:30左右转京都四条逛店、晚餐。京都午后30%，奈良仍为12/4。</p><button data-goday="1">查看当天 ↗</button></article>
+        <article class="condition-card tone-watch"><h3>11/29 · 东福寺＋四条</h3><p>10:30酒店出发，约12:00到东福寺，14:30左右转京都四条逛店、晚餐。京都午后30%，奈良改为12/3自选。</p><button data-goday="1">查看当天 ↗</button></article>
       </div>
-      <details class="conditions-details" open><summary>12/2 · 岚山小火车</summary>
-        <p>12/2 14:30龟冈 → 14:56嵯峨，普通单程票成人2位已确认。保津峡11/26见頃；气象厅11/28预报京都市18/9°C、20%，不作为龟冈点位温度。上午两座庭园，13:00前后从JR嵯峨岚山经马堀步行到小火车龟冈，14:00前到站。</p>
+      <details class="conditions-details" open><summary>12/2 · 岚山小火车（历史安排）</summary>
+        <p>12/2 14:30龟冈 → 14:56嵯峨，普通单程票成人2位已确认。保津峡11/26见頃；原天气记录不作为当前预报，逐日天气以下方来源时间为准。上午两座庭园，13:00前后从JR嵯峨岚山经马堀步行到小火车龟冈，14:00前到站。</p>
         <div class="conditions-links">${conditionsSource('https://www.sagano-kanko.co.jp/train-info/','运行时刻')} · ${conditionsSource('https://weathernews.jp/onebox/tenki/kyoto/26206/week.html','龟冈天气')}</div>
       </details>
       <div class="section-top conditions-section-head"><h3>逐景点近况</h3><span class="subtle">实况日期见各行 · 行程判断为本手册建议</span></div>
@@ -534,7 +534,7 @@ function renderConditions() {
       <p class="conditions-footnote">11/29复核不代表每处都有11/29新实拍。实况日期、分级来源与游客报告分别标注；落叶起点为预估，各庭园与坡向进度不同。景点封面配图为往年实拍。</p>
       ${renderWeatherHub()}
       <details class="conditions-details"><summary>旅行期常年气温 · 打包参考</summary><div class="foliage-scroll"><table class="weather-table"><thead><tr><th>地区</th><th>时段</th><th>平均日最高</th><th>平均日最低</th></tr></thead><tbody><tr><td>京都</td><td>11 月下旬</td><td>15.3°C</td><td>6.5°C</td></tr><tr><td>京都</td><td>12 月上旬</td><td>13.3°C</td><td>4.7°C</td></tr><tr><td>大阪</td><td>11 月下旬</td><td>15.9°C</td><td>8.4°C</td></tr><tr><td>大阪</td><td>12 月上旬</td><td>13.9°C</td><td>6.7°C</td></tr></tbody></table></div><p class="conditions-footnote">1991—2020 常年值，非本次旅行逐日预报。${conditionsSource(FOLIAGE_SOURCES.kyoto,'京都')} · ${conditionsSource(FOLIAGE_SOURCES.osaka,'大阪')}</p></details>
-      <div class="utility-grid conditions-utilities"><div class="utility"><div class="label">随身</div><p>保暖中层＋防风外套；夜枫、峡谷加围巾，书院带厚袜。小伞与防滑步行鞋。</p></div><div class="utility"><div class="label">风雨 / 叶量不足</div><p>强风雨前优先看树上红叶；雨后看落叶与池景。晚红叶备选：下鸭神社糺之森、建仁寺潮音庭；先看当期照片再决定。</p></div><div class="utility"><div class="label">复核时间</div><p>出门前查逐小时降雨。11/29重点看东福寺午后天气与入场；12/4复核奈良叶量与小时降雨；12/5重点看关西机场上午。</p></div></div>
+      <div class="utility-grid conditions-utilities"><div class="utility"><div class="label">随身</div><p>保暖中层＋防风外套；夜枫、峡谷加围巾，书院带厚袜。小伞与防滑步行鞋。</p></div><div class="utility"><div class="label">风雨 / 叶量不足</div><p>强风雨前优先看树上红叶；雨后看落叶与池景。晚红叶备选：下鸭神社糺之森、建仁寺潮音庭；先看当期照片再决定。</p></div><div class="utility"><div class="label">复核时间</div><p>出门前查逐小时降雨。12/3关注京都午后降雨；12/4复核洛北／八濑小时预报与两寺受付时间；12/5重点看关西机场上午。</p></div></div>
       ${renderTempleAnnouncements()}
       <div class="conditions-links conditions-bottom-links">${conditionsSource(FOLIAGE_SOURCES.jr,'JR 东海·现场照片与晚红叶参考')}${conditionsSource(FOLIAGE_SOURCES.west,'JR 西日本·保津峡')}${conditionsSource('https://www.sagano-kanko.co.jp/','小火车运行公告')}</div>
     </section>`;
@@ -545,7 +545,7 @@ function renderPlaceAnnouncements(id) {
  return `<section class="detail-section"><h3>公告与预约 · 11/18核对</h3><p><strong>${esc(n.type)}</strong> · ${esc(n.date)}</p><p>${esc(n.text)}</p>${conditionsSource(n.url,'官方信息')}</section>`;
 }
 function renderTempleAnnouncements(open=false) {
- return `<details class="conditions-details" ${open?'open':''}><summary>寺院公告与预约 · 11/18核对</summary><p class="conditions-footnote">瑠璃光院、圆光寺为本行程须预约项目；普通场与早朝、夜间专场分别核对。未购买任何新增项目。</p><div class="foliage-scroll"><table class="foliage-table"><thead><tr><th>项目 / 日期</th><th>预约要求</th><th>公告与本次安排</th></tr></thead><tbody>${TEMPLE_NOTICES.map(n=>`<tr><th scope="row">${conditionsSource(n.url,n.name)}<small>${esc(n.date)}</small></th><td>${esc(n.type)}</td><td><p>${esc(n.text)}</p></td></tr>`).join('')}</tbody></table></div></details>`;
+ return `<details class="conditions-details" ${open?'open':''}><summary>寺院公告与预约 · 12/3安排同步</summary><p class="conditions-footnote">瑠璃光院、圆光寺为本行程须预约项目；普通场与早朝、夜间专场分别核对。圆光寺与瑠璃光院的新预约已核实；未因本次网页同步再购买其他项目。</p><div class="foliage-scroll"><table class="foliage-table"><thead><tr><th>项目 / 日期</th><th>预约要求</th><th>公告与本次安排</th></tr></thead><tbody>${TEMPLE_NOTICES.map(n=>`<tr><th scope="row">${conditionsSource(n.url,n.name)}<small>${esc(n.date)}</small></th><td>${esc(n.type)}</td><td><p>${esc(n.text)}</p></td></tr>`).join('')}</tbody></table></div></details>`;
 }
 
 
